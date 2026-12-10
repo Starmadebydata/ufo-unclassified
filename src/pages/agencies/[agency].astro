@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { documents } from '../../data/documents';
 import { AGENCY_INFO, CATEGORY_INFO } from '../../data/types';
 import type { Agency } from '../../data/types';
-import { fileThumbnailUrl } from '../../config';
+import { fileThumbnailUrl, SITE_NAME } from '../../config';
 
 export function getStaticPaths() {
   return (Object.keys(AGENCY_INFO) as Agency[])
@@ -17,6 +17,69 @@ export function getStaticPaths() {
 const { agencyKey } = Astro.props;
 const agency = AGENCY_INFO[agencyKey as Agency];
 const agencyDocs = documents.filter(d => d.agency === agencyKey);
+
+const totalFiles = agencyDocs.reduce((sum, d) => sum + d.files.length, 0);
+const pdfCount = agencyDocs.reduce((sum, d) => sum + d.files.filter(f => f.type === 'pdf').length, 0);
+const videoCount = agencyDocs.reduce((sum, d) => sum + d.files.filter(f => f.type === 'video').length, 0);
+const imageCount = agencyDocs.reduce((sum, d) => sum + d.files.filter(f => f.type === 'image').length, 0);
+const audioCount = agencyDocs.reduce((sum, d) => sum + d.files.filter(f => f.type === 'audio').length, 0);
+const validYears = agencyDocs.map(d => d.year).filter(y => y > 1900 && y < 2030);
+const yearSpan = validYears.length
+  ? `${Math.min(...validYears)}–${Math.max(...validYears)}`
+  : 'Historical–2026';
+
+const releaseMap = new Map<string, number>();
+for (const doc of agencyDocs) {
+  const rel = doc.releaseLabel || 'Release 01';
+  releaseMap.set(rel, (releaseMap.get(rel) || 0) + 1);
+}
+const releaseBreakdown = [...releaseMap.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+
+const agencyFaqs = [
+  {
+    q: `How many declassified ${agency.name} UFO documents are in the PURSUE archive?`,
+    a: `UFO Declassified currently indexes ${agencyDocs.length} declassified ${agency.fullName} (${agency.name}) records containing ${totalFiles} files (${pdfCount} PDFs, ${videoCount} videos, ${imageCount} images, and ${audioCount} audio files) spanning ${yearSpan} across ${releaseBreakdown.length} PURSUE release batches.`,
+  },
+  {
+    q: `Where do these ${agency.name} UAP files come from?`,
+    a: `Every ${agency.fullName} record on this page originates from the U.S. government's public PURSUE release portal at war.gov/UFO (Releases 01–08, May–November 2026). Each document detail page includes a direct link to the official government source and provenance caveats.`,
+  },
+  {
+    q: `How can I filter or download ${agency.name} UFO records for research?`,
+    a: `Open any card below to inspect the full PDF, video, audio, or image files, or jump to the full Document Database filtered by ${agency.name}. Researchers citing aggregate counts can download the complete CC BY 4.0 CSV dataset from Archive Statistics.`,
+  },
+];
+
+const siteUrl = Astro.site?.href || 'https://ufo-declassified.com/';
+const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href;
+const agencyJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      name: `${agency.fullName} (${agency.name}) Declassified UFO Documents`,
+      url: canonicalUrl,
+      description: `Searchable index of ${agencyDocs.length} declassified ${agency.fullName} UFO documents and UAP files (${yearSpan}) from PURSUE Releases 01–08.`,
+      isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: siteUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
+        { '@type': 'ListItem', position: 2, name: 'Agencies', item: `${siteUrl}agencies/` },
+        { '@type': 'ListItem', position: 3, name: agency.fullName, item: canonicalUrl },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: agencyFaqs.map(item => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
+  ],
+};
 
 function documentPreviewUrl(doc: any): string | undefined {
   const imageFile = doc.files.find((file: any) => file.type === 'image');
@@ -39,7 +102,11 @@ function fileIconClass(type: string): string {
   return 'file-icon-image';
 }
 ---
-<BaseLayout title={`${agency.fullName} Documents`} description={`Browse ${agencyDocs.length} declassified UAP documents from the ${agency.fullName}.`}>
+<BaseLayout
+  title={`${agency.name} Declassified UFO Documents (${agencyDocs.length} Files)`}
+  description={`Browse ${agencyDocs.length} declassified ${agency.fullName} (${agency.name}) UFO documents & UAP files (${yearSpan}): ${pdfCount} PDFs, ${videoCount} videos, ${imageCount} images from PURSUE.`}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(agencyJsonLd)} slot="head" />
   <section class="container-narrow py-12">
     <nav class="flex items-center gap-2 text-[10px] text-space-500 mb-6 font-mono tracking-wider uppercase">
       <a href="/" class="hover:text-cyan-bright transition-colors">Home</a><span>/</span>
@@ -47,14 +114,41 @@ function fileIconClass(type: string): string {
       <span class="text-space-300">{agency.name}</span>
     </nav>
 
-    <div class="flex items-center gap-4 mb-8">
+    <div class="flex flex-wrap items-center gap-4 mb-5">
       <span class={`badge ${agency.badgeClass} text-sm py-1.5 px-4`}>{agency.name}</span>
       <div>
-        <h1 class="font-display text-xl md:text-2xl font-bold text-white uppercase tracking-wider">{agency.fullName}</h1>
-        <p class="text-space-400 text-xs font-mono">{agencyDocs.length} declassified documents</p>
+        <h1 class="font-display text-xl md:text-3xl font-bold text-white uppercase tracking-wider">{agency.fullName} Declassified UFO Documents</h1>
+        <p class="text-space-300 text-xs font-mono mt-1">{agencyDocs.length} indexed records · {totalFiles} files · {yearSpan} · PURSUE Releases 01–08</p>
       </div>
     </div>
 
+    <div class="doc-card p-5 mb-8">
+      <p class="text-xs md:text-sm text-space-200 leading-relaxed mb-4">
+        This agency hub collects all <strong class="text-white">{agencyDocs.length} declassified {agency.fullName} ({agency.name}) UAP records</strong> released through the U.S. government PURSUE archive. Records span <strong class="text-white">{yearSpan}</strong> and comprise <strong class="text-white">{pdfCount} PDFs</strong>, <strong class="text-white">{videoCount} videos</strong>, <strong class="text-white">{imageCount} images</strong>, and <strong class="text-white">{audioCount} audio files</strong>. Use the <a href="/documents/" class="text-cyan-bright hover:underline">Document Database</a> for full-text search or <a href="/tools/stats/" class="text-cyan-bright hover:underline">Archive Statistics</a> for citation-ready totals.
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs font-mono">
+          <thead>
+            <tr class="border-b border-space-700 text-space-400 uppercase">
+              <th class="py-1.5 pr-4">PURSUE Release</th>
+              <th class="py-1.5 pr-4">{agency.name} Records</th>
+              <th class="py-1.5">Share of Agency Total</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-space-800/70 text-space-200">
+            {releaseBreakdown.map(([rel, count]) => (
+              <tr>
+                <td class="py-1.5 pr-4 text-cyan-bright">{rel}</td>
+                <td class="py-1.5 pr-4 text-white">{count}</td>
+                <td class="py-1.5 text-space-400">{Math.round((count / agencyDocs.length) * 100)}%</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2 class="font-display text-base md:text-lg font-bold text-white uppercase tracking-wider mb-4">All {agency.name} Records ({agencyDocs.length})</h2>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
       {agencyDocs.map(doc => {
         const previewUrl = documentPreviewUrl(doc);
@@ -87,6 +181,18 @@ function fileIconClass(type: string): string {
         </a>
         );
       })}
+    </div>
+
+    <div class="mt-10 doc-card p-6">
+      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-4">Frequently Asked Questions About {agency.name} UAP Files</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {agencyFaqs.map(item => (
+          <div class="rounded border border-space-700/60 bg-space-950/50 p-4">
+            <h3 class="text-xs font-semibold text-white mb-2 leading-snug">{item.q}</h3>
+            <p class="text-xs text-space-300 leading-relaxed">{item.a}</p>
+          </div>
+        ))}
+      </div>
     </div>
   </section>
 </BaseLayout>

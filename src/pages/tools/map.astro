@@ -8,42 +8,80 @@ const { locations, unmappableCount, unlocatedCount } = getMapLocations();
 const mappedDocs = locations.reduce((sum, l) => sum + l.docs.length, 0);
 const topLocations = locations.slice(0, 8);
 
+const exactCount = locations.filter(l => l.precision === 'exact').reduce((s, l) => s + l.docs.length, 0);
+const approxCount = locations.filter(l => l.precision === 'approx').reduce((s, l) => s + l.docs.length, 0);
+const regionCount = locations.filter(l => l.precision === 'region').reduce((s, l) => s + l.docs.length, 0);
+
+const mapFaqs = [
+  {
+    q: 'What records are plotted on the UFO Sightings Map?',
+    a: `The UFO Declassified UFO sightings map plots all ${mappedDocs} geographically locatable government records from PURSUE ${RELEASE_RANGE_LABEL} across ${locations.length} distinct sites, countries, and military command regions. Every marker links directly to the underlying declassified document pages, file formats, and official war.gov sources.`,
+  },
+  {
+    q: 'Why do so many declassified UFO sightings cluster in the Middle East and Western U.S.?',
+    a: 'Declassified military UAP sightings reflect where U.S. sensors and aircraft operate most intensively, not necessarily where phenomena occur most often globally. High-density ISR patrols in CENTCOM (Iraq, Syria, UAE, Persian Gulf) and test ranges across the Western United States naturally produce more documented sensor reports.',
+  },
+  {
+    q: 'What is the difference between solid pins and dashed markers on this UFO map?',
+    a: `Solid pins represent exact or site-specific locations (${exactCount} records, such as Tremonton, Utah or Sandia Base, New Mexico). Dashed markers denote broad geographic regions or combatant commands (${regionCount} records) and country-level or sea-area approximations (${approxCount} records) where the official file intentionally omits exact coordinates.`,
+  },
+  {
+    q: 'Why are some PURSUE UFO files omitted from the world map?',
+    a: `${unmappableCount} orbital, lunar, or undisclosed-location records (such as NASA Apollo and Gemini mission transcripts) cannot be placed accurately on a terrestrial world map, and ${unlocatedCount} administrative or policy memos contain no sighting geography. Those records remain searchable in the full Document Database.`,
+  },
+  {
+    q: 'How does this UFO sightings map differ from NUFORC or crowd-sourced maps?',
+    a: 'Crowd-sourced UFO maps aggregate unverified civilian web submissions. The UFO Declassified UFO sightings map plots exclusively official U.S. government records released through PURSUE—spanning Department of War sensor videos, FBI FD-302 witness interviews, CIA intelligence reports, DOE nuclear-site memos, and State Department diplomatic cables.',
+  },
+];
+
 const siteUrl = Astro.site?.href || 'https://ufo-declassified.com/';
 const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href;
 const citationDate = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date());
-const citationText = `UFO Declassified. "UAP Sighting Map." ${mappedDocs} mapped records across PURSUE ${RELEASE_RANGE_LABEL}. ${canonicalUrl}. Accessed ${citationDate}.`;
+const citationText = `UFO Declassified. "UFO & UAP Sightings World Map." ${mappedDocs} mapped records across PURSUE ${RELEASE_RANGE_LABEL}. ${canonicalUrl}. Accessed ${citationDate}.`;
 const mapJsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'WebApplication',
-      name: `UAP & UFO Sightings World Map — ${SITE_NAME}`,
+      name: `UFO Sightings Map — Declassified UAP World Map (${SITE_NAME})`,
       url: canonicalUrl,
       applicationCategory: 'ReferenceApplication',
       operatingSystem: 'Any',
       isAccessibleForFree: true,
-      description: `Interactive world map of ${mappedDocs} declassified U.S. government UFO and UAP document locations across PURSUE ${RELEASE_RANGE_LABEL}.`,
+      description: `Interactive UFO sightings map plotting ${mappedDocs} declassified U.S. government UAP records across PURSUE ${RELEASE_RANGE_LABEL} with location-precision transparency.`,
       publisher: { '@type': 'Organization', name: SITE_NAME, url: siteUrl },
     },
     makeArchiveDatasetSchema(siteUrl),
+    {
+      '@type': 'FAQPage',
+      mainEntity: mapFaqs.map(item => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
   ],
 };
 ---
 <BaseLayout
-  title="UFO & UAP Sightings Map — World Map of Declassified Files"
-  description={`Explore an interactive world map of ${mappedDocs} declassified UFO sightings & UAP records from PURSUE ${RELEASE_RANGE_LABEL}, filterable by release and location precision.`}
+  title="UFO Sightings Map — Declassified UAP Map"
+  description={`Explore our interactive UFO sightings map of ${mappedDocs} declassified U.S. government UAP records (${RELEASE_RANGE_LABEL}), filterable by release and location precision.`}
   ogImage="/blog-assets/tool-og-map.jpg"
 >
   <script type="application/ld+json" set:html={JSON.stringify(mapJsonLd)} slot="head" />
   <section class="container-narrow py-12">
     <div class="section-header">
-      <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider">UAP Sighting Map</h1>
+      <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider">UFO &amp; UAP Sightings World Map</h1>
     </div>
-    <p class="text-space-400 mb-2 text-sm font-mono max-w-3xl">
-      Every mappable record in the PURSUE archive, placed by reported location. Click a marker to open the underlying documents. Filter by release using the buttons above the map.
+    <p class="text-space-300 mb-2 text-sm font-mono max-w-3xl">
+      An interactive <strong class="text-white">UFO sightings map</strong> plotting all {mappedDocs} geographically locatable declassified U.S. government records across PURSUE {RELEASE_RANGE_LABEL}. Click any marker to inspect the underlying PDFs, videos, and official source links, or filter by release batch above the map.
     </p>
     <p class="text-space-500 mb-8 text-xs font-mono max-w-3xl">
-      Caution: many official records only name a broad region (for example "Western United States" or a combatant command area). Dashed markers are indicative positions, not precise coordinates. {unmappableCount} orbital or undisclosed-location records cannot be shown on a ground map.
+      Location-precision notice: many official government files only name a broad operational region (such as "Western United States" or a combatant command area). Dashed markers indicate approximate regional anchors rather than exact GPS pins. {unmappableCount} orbital, lunar, or undisclosed-location records cannot be shown on a ground map.
     </p>
 
     <SightingMap
@@ -55,8 +93,8 @@ const mapJsonLd = {
     />
 
     <div class="mt-12">
-      <h2 class="font-display text-lg font-bold text-white uppercase tracking-wider mb-4">Top Locations by Record Count</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <h2 class="font-display text-lg font-bold text-white uppercase tracking-wider mb-4">Top UFO Sighting Locations in the PURSUE Archive</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
         {topLocations.map(loc => (
           <div class="doc-card p-4">
             <div class="text-2xl font-display font-bold text-cyan-bright">{loc.docs.length}</div>
@@ -67,24 +105,94 @@ const mapJsonLd = {
           </div>
         ))}
       </div>
+
+      <div class="doc-card p-6 overflow-x-auto">
+        <h3 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">Geographic Breakdown by Precision Tier</h3>
+        <table class="w-full text-left border-collapse text-xs font-mono">
+          <thead>
+            <tr class="border-b border-space-700 text-space-300 uppercase">
+              <th class="py-2 pr-4">Location / Theater</th>
+              <th class="py-2 pr-4">Records</th>
+              <th class="py-2 pr-4">Precision</th>
+              <th class="py-2">Releases Represented</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-space-800/80 text-space-200">
+            {locations.slice(0, 12).map(loc => (
+              <tr>
+                <td class="py-2 pr-4 text-white">{loc.name}</td>
+                <td class="py-2 pr-4 text-cyan-bright">{loc.docs.length}</td>
+                <td class="py-2 pr-4 text-space-400">{loc.precision === 'region' ? 'Broad region' : loc.precision === 'approx' ? 'Country / sea' : 'Exact site'}</td>
+                <td class="py-2 text-space-300">{[...new Set(loc.docs.map(d => d.release.replace('Release ', 'R')))].sort().join(', ')}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
 
-    <div class="mt-12 doc-card p-6">
-      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">How to read this map</h2>
-      <ul class="space-y-2 text-xs text-space-300 font-mono leading-relaxed">
-        <li>// Locations come from the official document metadata, not from independent verification.</li>
-        <li>// A large marker means many records name that area — it does not mean the events are related.</li>
-        <li>// Combatant-command areas (CENTCOM, EUCOM…) span millions of square kilometers; the marker is an anchor, not a pin.</li>
-        <li>// {unlocatedCount > 0 ? `${unlocatedCount} records have no usable location and are omitted.` : 'All located records are shown.'}</li>
-      </ul>
-      <p class="text-xs text-space-400 font-mono mt-4">
-        Related reading: <a href="/blog/western-us-orbs-release-03-analysis/" class="text-cyan-bright hover:underline">the Western U.S. orbs analysis</a> and
-        <a href="/blog/war-gov-ufo-release-03-analysis/" class="text-cyan-bright hover:underline">the Release 03 evidence-gap map</a>.
-      </p>
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="doc-card p-6">
+        <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">How to Read This UFO Sightings Map Honestly</h2>
+        <p class="text-xs text-space-300 leading-relaxed mb-3">
+          Most online UFO sighting maps merge unverified civilian reports with imprecise geocoding, creating misleading "hotspots" that simply mirror human population density. This <strong class="text-white">declassified UFO sightings map</strong> follows strict archival provenance rules: every pin derives directly from the location string printed in an official PURSUE government document.
+        </p>
+        <ul class="space-y-2 text-xs text-space-300 font-mono leading-relaxed">
+          <li>// <strong class="text-white">Exact sites ({exactCount} records)</strong>: specific bases, towns, or installations named in the file (e.g., Tremonton, Utah; Sandia Base, New Mexico; Lake Huron).</li>
+          <li>// <strong class="text-white">Country or maritime zones ({approxCount} records)</strong>: national airspaces or bodies of water such as Iraq, Syria, Greece, East China Sea, or the Persian Gulf.</li>
+          <li>// <strong class="text-white">Broad theaters ({regionCount} records)</strong>: combatant commands (CENTCOM, INDOPACOM, EUCOM) or multi-state regions spanning millions of square kilometers—the marker is an indicative anchor, not a crash or sighting pin.</li>
+          <li>// <strong class="text-white">Omitted records</strong>: {unmappableCount} orbital/lunar/undisclosed files and {unlocatedCount} administrative records without sighting geography remain browseable in the <a href="/documents/" class="text-cyan-bright hover:underline">Document Database</a>.</li>
+        </ul>
+      </div>
+
+      <div class="doc-card p-6">
+        <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">Major Geographic Clusters in Declassified UAP Files</h2>
+        <div class="space-y-3 text-xs text-space-300 leading-relaxed">
+          <p>
+            <strong class="text-white">Middle East &amp; CENTCOM Corridor (2016–2026):</strong> The largest cluster of modern military video evidence in the PURSUE archive comes from Iraq, Syria, the UAE, the Persian Gulf, and the Gulf of Oman—including three new CENTCOM electro-optical and infrared clips added in <a href="/blog/war-gov-ufo-release-08-first-look/" class="text-cyan-bright hover:underline">PURSUE Release 08</a>.
+          </p>
+          <p>
+            <strong class="text-white">Western United States &amp; New Mexico Nuclear Sites (1948–2026):</strong> Spans Cold War green-fireball investigations at Sandia Base and Los Alamos (<a href="/topics/green-fireballs-sandia-1948-1951/" class="text-cyan-bright hover:underline">Green Fireballs Case File</a>), the 1952 <a href="/topics/tremonton-utah-ufo-film-1952/" class="text-cyan-bright hover:underline">Tremonton, Utah film</a>, Colorado law-enforcement transcripts, and AARO's 2023 unresolved radar track (<a href="/documents/release-08-file-003-dow-uap-d165-unresolved-radar-detection-north-america-2023/" class="text-cyan-bright hover:underline">DOW-UAP-D165</a>).
+          </p>
+          <p>
+            <strong class="text-white">North America, Mediterranean &amp; Indo-Pacific Airspace:</strong> Includes the 2023 <a href="/blog/lake-huron-uap-video-release-02-analysis/" class="text-cyan-bright hover:underline">Lake Huron UAP video</a>, October 2023 Greece military recordings, and INDOPACOM maritime observations over the East China Sea and Pacific Ocean.
+          </p>
+          <p>
+            <strong class="text-white">Historical International &amp; Diplomatic Cables (1947–1994):</strong> Beyond U.S. military theaters, the map captures State Department and CIA files from Papua New Guinea (1959/1985), Bahia, Brazil (1963), Sary Shagan in the USSR (1973), Harare, Zimbabwe, and Kazakhstan (1994), illustrating how U.S. embassies and intelligence analysts tracked foreign aerial reports across five decades.
+          </p>
+          <p class="font-mono text-space-400 pt-1">
+            Deep dives: <a href="/blog/western-us-orbs-release-03-analysis/" class="text-cyan-bright hover:underline">Western U.S. orbs analysis</a> · <a href="/blog/persian-gulf-2020-uap-cluster/" class="text-cyan-bright hover:underline">Persian Gulf 2020 cluster</a> · <a href="/tools/videos/" class="text-cyan-bright hover:underline">Pentagon UAP Video Browser</a> · <a href="/tools/images/" class="text-cyan-bright hover:underline">Declassified UAP Image Browser</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 doc-card p-6">
+      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">Geocoding Methodology &amp; Data Limitations for UFO Sighting Maps</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs text-space-300 leading-relaxed">
+        <p>
+          Every marker on this <strong class="text-white">UFO sightings map</strong> is built at compile time from our open <a href="/dataset/uap-documents.csv" class="text-cyan-bright hover:underline">PURSUE CSV dataset</a> (archived permanently on Zenodo under CC BY 4.0). When a government document cites an exact installation or municipality—such as Sandia Base, Pantex Plant, Tremonton, or Catalina Island—we assign an <strong class="text-white">exact site</strong> coordinate. When an agency redacts operational coordinates down to a country, sea, or combatant command, we assign a transparent regional anchor and render a dashed ring rather than inventing false precision.
+        </p>
+        <p>
+          Researchers comparing this <strong class="text-white">declassified UFO sightings world map</strong> against civilian databases should account for collection bias. Military UAP reports concentrate over active training ranges, restricted nuclear airspace, and overseas ISR corridors because those environments deploy calibrated infrared pods and radar networks continuously. A dense marker cluster signals sustained sensor coverage and declassification volume—not proof of anomalous origin. Click any marker on the map to verify the primary government PDF, release date, and source-status label directly.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 doc-card p-6">
+      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-4">Frequently Asked Questions About the UFO Sightings Map</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {mapFaqs.map(item => (
+          <div class="rounded border border-space-700/60 bg-space-950/50 p-4">
+            <h3 class="text-xs font-semibold text-white mb-2 leading-snug">{item.q}</h3>
+            <p class="text-xs text-space-300 leading-relaxed">{item.a}</p>
+          </div>
+        ))}
+      </div>
     </div>
 
     <div class="mt-6 glass-panel p-5">
-      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider">How to Cite</h2>
+      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider">How to Cite This UFO Sightings Map</h2>
       <p class="mt-3 text-sm leading-relaxed text-space-100 font-mono">{citationText}</p>
       <a href={canonicalUrl} class="mt-4 block truncate text-xs font-mono text-cyan-bright hover:text-white">{canonicalUrl}</a>
     </div>

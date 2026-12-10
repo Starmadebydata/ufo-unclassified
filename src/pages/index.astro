@@ -8,6 +8,21 @@ import type { Agency } from '../data/types';
 import { fileThumbnailUrl, makeArchiveDatasetSchema, SITE_NAME } from '../config';
 import { cultureItems } from '../data/culture';
 
+const homeFaqs = [
+  {
+    q: 'What declassified UFO documents are in the PURSUE archive?',
+    a: 'The UFO Declassified archive indexes all 394 public records from U.S. government PURSUE Releases 01 through 08 (May–November 2026). These declassified UFO documents and UAP files span 1944 to 2026 across 12 source groups including the Department of War, FBI, NASA, CIA, DOE, State Department, National Archives, and local law enforcement.',
+  },
+  {
+    q: 'How is UFO Declassified different from war.gov/UFO?',
+    a: 'War.gov/UFO publishes raw release packages with inconsistent filenames and no cross-batch filtering. UFO Declassified adds full-text search across all 394 declassified UFO documents, an interactive world sighting map, a video and image browser, source-status provenance labels, and a CC BY 4.0 CSV dataset archived on Zenodo.',
+  },
+  {
+    q: 'Are the Pentagon UAP videos and FBI files raw sensor data?',
+    a: 'No. Most military UAP videos and FBI witness renderings in the PURSUE releases are official public renditions rather than raw sensor telemetry or complete investigative packets. Each record page in UFO Declassified links directly to its government source and flags chain-of-custody caveats and missing context.',
+  },
+];
+
 const siteUrl = Astro.site?.href || 'https://ufo-declassified.com/';
 const homeJsonLd = {
   '@context': 'https://schema.org',
@@ -17,7 +32,7 @@ const homeJsonLd = {
       '@id': `${siteUrl}#website`,
       name: SITE_NAME,
       url: siteUrl,
-      description: 'Searchable public archive of U.S. government declassified UFO and UAP documents released under the PURSUE initiative (Releases 01–08).',
+      description: 'Searchable public archive of 394 U.S. government declassified UFO documents and UAP files released under PURSUE Releases 01–08.',
       potentialAction: {
         '@type': 'SearchAction',
         target: `${siteUrl}documents/?q={search_term_string}`,
@@ -32,6 +47,17 @@ const homeJsonLd = {
       logo: `${siteUrl}favicon.svg`,
     },
     makeArchiveDatasetSchema(siteUrl),
+    {
+      '@type': 'FAQPage',
+      mainEntity: homeFaqs.map(item => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
   ],
 };
 
@@ -85,42 +111,42 @@ const entryPoints = [
     href: '/documents/',
     label: 'Full Database',
     title: 'Search every record',
-    body: `Open the complete archive with ${totalDocs} document records and filters for agency, file type, year, and category.`,
+    body: `Open the complete archive with ${totalDocs} declassified UFO documents and filters for agency, file type, year, and category.`,
     meta: `${totalFiles} files indexed`,
   },
   {
+    href: '/tools/videos/',
+    label: 'Video Browser',
+    title: 'Pentagon UAP videos',
+    body: 'Watch and filter every declassified military and law-enforcement UAP video with direct links to source records and caveats.',
+    meta: `${videoDocs.length} video records`,
+  },
+  {
+    href: '/tools/images/',
+    label: 'Image Browser',
+    title: 'UAP photos & renderings',
+    body: 'Inspect declassified NASA lunar photos, FBI witness digital renderings, and historical aerial imagery in a filterable gallery.',
+    meta: `${imageDocs.length} image records`,
+  },
+  {
+    href: '/tools/map/',
+    label: 'Sighting Map',
+    title: 'UFO sightings world map',
+    body: 'Explore every mappable PURSUE record on an interactive world map with honest regional versus exact-site precision markers.',
+    meta: 'Interactive geo explorer',
+  },
+  {
     href: '/topics/',
-    label: 'Research Topics',
-    title: 'Start from a guide',
-    body: 'Use curated paths for FBI files, NASA Apollo records, Pentagon UAP videos, historical records, and the PURSUE release.',
+    label: 'Case Files',
+    title: 'Living case files & guides',
+    body: 'Start from curated hubs for Triangular UAP, the 1952 Tremonton film, Green Fireballs, FBI files, and NASA Apollo records.',
     meta: 'Citation-ready topic pages',
-  },
-  {
-    href: '/agencies/',
-    label: 'By Agency',
-    title: 'Follow the source',
-    body: 'Start from Department of War, FBI, NASA, DOE, CIA, ODNI, State Department, National Archives, or other public sources.',
-    meta: `${agencyList.length} source groups`,
-  },
-  {
-    href: '/coverage/',
-    label: 'Coverage',
-    title: 'Read the outside reports',
-    body: 'Review media coverage and source commentary around the PURSUE release without leaving the archive flow.',
-    meta: 'Press and public context',
-  },
-  {
-    href: '/culture/',
-    label: 'Films & Reports',
-    title: 'Track the public imagination',
-    body: 'Explore UFO films, TV series, documentaries, journalism, official reports, and public hearings from around the world.',
-    meta: `${cultureItems.length} cultural signals`,
   },
   {
     href: '/timeline/',
     label: 'Timeline',
     title: 'Scan by year',
-    body: 'Move through the archive chronologically to see older case files, space-era material, and recent releases together.',
+    body: 'Move through declassified UFO documents chronologically to compare 1940s flying-disc files with 2020s sensor reports.',
     meta: yearRange,
   },
 ];
@@ -217,12 +243,12 @@ const trendingSearches = [
         </a>
 
         <h1 class="font-display text-3xl md:text-5xl lg:text-6xl font-black text-white leading-[1.12] mb-5 md:mb-6 tracking-wide uppercase glitch-text">
-          Search the UFO Files<br class="hidden sm:block"/>
-          <span class="glow-red">Release 08 Now Indexed</span>
+          Declassified UFO Documents<br class="hidden sm:block"/>
+          <span class="glow-red">394 PURSUE UAP Files</span>
         </h1>
 
         <p class="text-base md:text-lg text-space-100 leading-relaxed mb-6 md:mb-8 max-w-2xl mx-auto font-light">
-          Search <strong class="text-white font-semibold">{totalDocs} document records</strong> and <strong class="text-white font-semibold">{totalFiles} files</strong>, including War.gov's eighth public UAP release from November 20, 2026.
+          Search <strong class="text-white font-semibold">{totalDocs} declassified UFO documents</strong> and <strong class="text-white font-semibold">{totalFiles} official UAP files</strong> from War.gov PURSUE Releases 01–08 across DOW, FBI, NASA, CIA, and DOE.
         </p>
 
         <div class="flex flex-wrap justify-center gap-5 md:gap-10 mb-7 md:mb-9">
@@ -465,18 +491,47 @@ const trendingSearches = [
   <section class="container-narrow py-12">
     <div class="glass-panel p-8 md:p-12">
       <div class="section-header">
-        <h2 class="font-display text-lg md:text-xl font-bold text-white uppercase tracking-wider">What is PURSUE?</h2>
+        <h2 class="font-display text-lg md:text-xl font-bold text-white uppercase tracking-wider">About the Declassified UFO Documents Archive (PURSUE)</h2>
       </div>
       <div class="prose prose-invert max-w-none text-space-100 space-y-4 text-sm">
         <p>
-          The <strong class="text-white">Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)</strong> is a U.S. government initiative launched on May 8, 2026.
+          The <strong class="text-white">Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)</strong> is a U.S. government initiative launched on May 8, 2026 to release declassified UFO documents and official UAP files through <a href="https://war.gov/UFO" target="_blank" rel="noopener" class="text-cyan-bright hover:underline">war.gov/UFO</a>.
         </p>
         <p>
-          It directed agencies including the Department of War, FBI, NASA, State Department, and National Archives to identify, review, and declassify records related to <strong class="text-white">Unidentified Anomalous Phenomena (UAP)</strong>.
+          Across eight tranches published between May and November 2026, agencies including the Department of War (DOW), FBI, NASA, CIA, Department of Energy, State Department, National Archives, and Colorado local law enforcement have released <strong class="text-white">{totalDocs} indexed records</strong> spanning 1944 to 2026. UFO Declassified turns those raw release bundles into a searchable research archive with direct provenance links, source-status labels, an interactive <a href="/tools/map/" class="text-cyan-bright hover:underline">UFO sightings world map</a>, and an open CSV dataset (<a href="/tools/stats/" class="text-cyan-bright hover:underline">Archive Statistics &amp; Citation</a>).
         </p>
-        <p>
-          This site turns the public release batches into a searchable archive, with direct routes into records, agencies, media coverage, and the release timeline.
-        </p>
+      </div>
+
+      <div class="mt-8 overflow-x-auto">
+        <h3 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">PURSUE Declassified UFO Releases at a Glance (2026)</h3>
+        <table class="w-full text-left border-collapse text-xs font-mono">
+          <thead>
+            <tr class="border-b border-space-700 text-space-300 uppercase">
+              <th class="py-2 pr-4">Batch</th>
+              <th class="py-2 pr-4">Release Date</th>
+              <th class="py-2 pr-4">Notable Declassified UFO Documents &amp; Media</th>
+              <th class="py-2">Hub</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-space-800/80 text-space-200">
+            <tr><td class="py-2 pr-4 text-cyan-bright">Release 01–02</td><td class="py-2 pr-4">May 8 &amp; May 22</td><td class="py-2 pr-4">Military UAP videos (PR13–PR67), Apollo 12/17 transcripts, FBI photo files, Sandia green fireballs</td><td class="py-2"><a href="/topics/pursue-release-02/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
+            <tr><td class="py-2 pr-4 text-cyan-bright">Release 03–04</td><td class="py-2 pr-4">Jun 12 &amp; Jul 10</td><td class="py-2 pr-4">CIA Robertson Panel (1953), Blue Book Special Report 14, Gemini 4 debriefings, 32 AARO/DOD videos</td><td class="py-2"><a href="/topics/pursue-release-04/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
+            <tr><td class="py-2 pr-4 text-cyan-bright">Release 05–06</td><td class="py-2 pr-4">Aug 7 &amp; Oct 2</td><td class="py-2 pr-4">FBI FD-302 renderings, 1952 Tremonton Utah film (PR159), Ruppelt audio, AAWSAP DIRD papers, Colorado LLE</td><td class="py-2"><a href="/topics/pursue-release-06/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
+            <tr><td class="py-2 pr-4 text-cyan-bright">Release 07–08</td><td class="py-2 pr-4">Oct 23 &amp; Nov 20</td><td class="py-2 pr-4">AARO Triangular UAP MFR (D176), Utah Ranch/BAASS (D174), Harry Reid 2009 SAP letters (D183/D185), D165 radar slide</td><td class="py-2"><a href="/topics/pursue-release-08/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-space-800/80">
+        <h3 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-4">Frequently Asked Questions About Declassified UFO Documents</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {homeFaqs.map(item => (
+            <div class="rounded border border-space-700/60 bg-space-950/50 p-4">
+              <h4 class="text-xs font-semibold text-white mb-2 leading-snug">{item.q}</h4>
+              <p class="text-xs text-space-300 leading-relaxed">{item.a}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   </section>

@@ -1,21 +1,45 @@
 ---
-title: "War.gov/UFO: Complete Guide to the PURSUE Release 01 Through 04 Files"
-description: "Navigate the declassified UAP/UFO files released through PURSUE on War.gov/UFO, including Release 01 from May 8, Release 02 from May 22, Release 03 from June 12, and Release 04 from July 10, 2026."
+title: "War.gov/UFO Complete Guide: All 394 PURSUE Files (Releases 01–08)"
+description: "Navigate all 394 declassified UFO documents on War.gov/UFO (PURSUE Releases 01–08, May–Nov 2026), plus how 2026 batches compare to pre-2025 U.S. government UAP releases."
 date: "2026-05-09"
-updated: "2026-07-11"
+updated: "2026-12-10"
 author: "Flynn Lin"
 category: "Guide"
-tags: ["war.gov", "PURSUE", "UAP", "declassified", "guide", "Release 04", "2026"]
+tags: ["war.gov", "PURSUE", "UAP", "declassified", "guide", "Release 08", "2026"]
 ogImage: "/blog-assets/release02-pr050-iran-formation.jpg"
 featured: true
 readingTime: "14 min read"
 ---
 
-# War.gov/UFO: Complete Guide to the PURSUE Release 01 Through 04 Files
+# War.gov/UFO Complete Guide: All 394 PURSUE Files (Releases 01–08)
 
-On May 8, 2026, the United States government launched the public PURSUE archive for UAP (Unidentified Anomalous Phenomena) records through [War.gov/UFO](https://war.gov/UFO). On May 22, 2026, the Department of War published Release 02. On June 12, 2026, the Department published Release 03. On July 10, 2026, the Department published Release 04.
+On May 8, 2026, the United States government launched the public PURSUE archive for UAP (Unidentified Anomalous Phenomena) records through [War.gov/UFO](https://war.gov/UFO). Between May and November 2026, the government published **eight consecutive tranches totaling 394 indexed records** across 12 source groups—spanning 1944 wartime reports through 2026 military sensor clips.
 
-This guide now covers all four PURSUE batches: what changed, which agencies are represented, and where to start if you want the primary records rather than headlines.
+This updated guide covers all eight PURSUE batches (Releases 01–08), explains how the 2026 program differs from pre-2025 U.S. government UAP document releases, and links directly to the highest-signal primary files, interactive tools, and living case files.
+
+## All 8 PURSUE Releases at a Glance (May–November 2026)
+
+| Batch | Release Date | Indexed Records | Key New Material & Standout Files | Coverage |
+| :--- | :--- | :---: | :--- | :--- |
+| **Release 01** | May 8, 2026 | 31 | Initial 28 military UAP videos (PR13–PR49), Apollo 12/17 transcripts, FBI 62-HQ-83894 photo files, WWII foo fighters | [Documents](/documents/?release=Release%2001) |
+| **Release 02** | May 22, 2026 | 64 | 51 military videos (Lake Huron, Syrian clip, USO submarine), Sandia Base green fireballs, NASA Mercury audio, ODNI narrative | [Release 02 Analysis](/blog/war-gov-ufo-release-02-analysis/) |
+| **Release 03** | June 12, 2026 | 72 | CIA 1953 Robertson Panel, Blue Book Special Report 14, Gemini 4 crew debriefings, Western U.S. orbs, 9 AARO videos | [Release 03 Analysis](/blog/war-gov-ufo-release-03-analysis/) |
+| **Release 04** | July 10, 2026 | 40 | 23 DOD UAP videos, Project Sign progress report (1948), 1949 Los Alamos conference, 2015 Pantex report, NASA STS-80 photos | [Release 04 First Look](/blog/war-gov-ufo-release-04-first-look/) |
+| **Release 05** | August 7, 2026 | 41 | 16 DOW videos (Gulf of Oman 2021, Pacific 2019), FBI FD-302 witness interviews with digital renderings, 1963 Bahia Brazil cables | [Release 05 Topic](/topics/pursue-release-05/) |
+| **Release 06** | October 2, 2026 | 75 | 1952 Tremonton Utah 16mm film (PR159), Capt. Ruppelt audio, 40+ AAWSAP DIRD physics papers, 8 Colorado local law enforcement files | [Release 06 First Look](/blog/war-gov-ufo-release-06-first-look/) |
+| **Release 07** | October 23, 2026 | 28 | 2026 AARO Triangular UAP Memorandum for Record (`DOW-UAP-D176`), Utah Ranch/BAASS files (`D174`), FBI FD-302 (`FBI-UAP-D043`) | [Release 07 First Look](/blog/war-gov-ufo-release-07-first-look/) |
+| **Release 08** | November 20, 2026 | 43 | 3 CENTCOM IR/EO videos, 2023 AARO North America radar slide (`D165`), Harry Reid 2009 SAP letters (`D183`/`D185`), 1952 CIA memos, Kelly Johnson 1953 | [Release 08 First Look](/blog/war-gov-ufo-release-08-first-look/) |
+
+## Pre-2025 U.S. Government UAP Releases vs. 2026 PURSUE Tranches
+
+Readers frequently ask whether the federal government released UAP documents before 2025 and how PURSUE compares. Before 2025, official UAP disclosure was fragmented across separate agency FOIA reading rooms and one-off congressional reports; PURSUE consolidates rolling multi-agency batches into one portal:
+
+| Era / Program | Timeframe | Primary Source Agencies | Scope & Limitations |
+| :--- | :--- | :--- | :--- |
+| **Project Blue Book & NARA Microfilm** | 1947–1969 (declassified 1970s–2015) | U.S. Air Force / NARA | 12,618 historical case files (701 unresolved); scanned microfilms with no modern sensor video |
+| **CIA CREST & FBI Vault FOIA Releases** | 1978–2021 | CIA, FBI | Thousands of Cold War memos released piecemeal via FOIA; heavily redacted and dispersed across agency portals |
+| **Pentagon 3 Videos + ODNI / AARO Reports** | 2020–2024 | DoD, ODNI, AARO, NASA | Official confirmation of FLIR1/GIMBAL/GOFAST (2020), 2021 ODNI Preliminary Assessment, 2024 AARO Historical Record Report Vol. I—very few raw case files attached |
+| **PURSUE Initiative (`war.gov/UFO`)** | May–November 2026 (Ongoing) | DOW, FBI, NASA, CIA, DOE, DOS, NARA, ODNI, LLE | **394 structured records** across 8 tranches pairing 100+ official videos, 80+ images/renderings, audio, and historical + modern PDFs in one rolling docket |
 
 ---
 

@@ -35,7 +35,7 @@ const isAdFreePath = AD_FREE_PATHS.some(p => pathname === p || pathname === `${p
 const ADSENSE_SCRIPT_PAUSED = true;
 const adsEnabled = !ADSENSE_SCRIPT_PAUSED && (showAds ?? (!noindex && !isAdFreePath));
 
-const siteTitle = title === 'Home' ? 'UFO Declassified — Explore Government UAP Files' : `${title} | UFO Declassified`;
+const siteTitle = title === 'Home' ? 'UFO Declassified — Declassified UFO Documents & UAP Files' : `${title} | UFO Declassified`;
 const canonicalURL = canonical || new URL(Astro.url.pathname, Astro.site);
 const ogImageAbsolute = ogImage.startsWith('http') ? ogImage : new URL(ogImage, Astro.site).href;
 

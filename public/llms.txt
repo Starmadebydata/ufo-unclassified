@@ -22,13 +22,14 @@ The site is designed for research, citation, and source review. Every record lin
 
 ## Research Tools
 
-Six interactive tools built on the same indexed catalog. These are the pages best suited to citation, data reuse, and answering quantitative questions about the PURSUE releases.
+Seven interactive tools built on the same indexed catalog. These are the pages best suited to citation, data reuse, and answering quantitative questions about the PURSUE releases.
 
 - Evidence Explorer: https://ufo-declassified.com/tools/evidence/ — Source-status labels across every record. Distinguishes officially unresolved cases from those with a partial explanation on record, official public renditions from raw sensor data, and documents where a specific evidentiary gap has been publicly identified. Each judgment label carries a stated basis.
 - Archive Statistics: https://ufo-declassified.com/tools/stats/ — Full catalog in numbers: breakdown by release, agency, file type, and decade. Includes a CSV download of the complete dataset and a citation block.
 - Sighting Map: https://ufo-declassified.com/tools/map/ — Every locatable record plotted, with honest precision labels (exact site, regional, or approximate). 337 of 394 records carry a location.
 - Claim Tracker: https://ufo-declassified.com/tools/claims/ — Tracks specific UAP claims against what the released records actually support, separating confirmed facts, official statements, and unverified assertions.
 - Video Browser: https://ufo-declassified.com/tools/videos/ — All 119 released UAP video records in one filterable view.
+- Image Browser: https://ufo-declassified.com/tools/images/ — All 83 declassified UAP images (NASA Apollo/STS-80 photos, DOE imagery, and labeled FBI witness digital renderings) with full-resolution preview and provenance badges.
 - Release Comparator: https://ufo-declassified.com/tools/compare/ — What each PURSUE release actually added, resolving the common confusion between cumulative totals and per-release new records.
 
 ## Open Dataset

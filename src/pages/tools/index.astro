@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getToolDocs, getMapLocations, getVideoEntries } from '../../data/toolData';
+import { getToolDocs, getMapLocations, getVideoEntries, getImageEntries } from '../../data/toolData';
 import { trackedClaims } from '../../data/claims';
 
 const docs = getToolDocs();
 const { locations } = getMapLocations();
 const mappedDocs = locations.reduce((sum, l) => sum + l.docs.length, 0);
 const videoCount = getVideoEntries().length;
+const imageCount = getImageEntries().length;
 
 const tools = [
   {
@@ -33,9 +34,16 @@ const tools = [
   {
     href: '/tools/videos/',
     title: 'Video Browser',
-    tagline: `All ${videoCount} archive videos in one place`,
+    tagline: `All ${videoCount} Pentagon & archive videos`,
     description: 'Filterable gallery of every released clip with in-page playback, record links, official source links, and standing chain-of-custody cautions.',
     icon: 'M4 5h16v14H4z M10 9l5 3-5 3z',
+  },
+  {
+    href: '/tools/images/',
+    title: 'Image Browser',
+    tagline: `${imageCount} UAP photos & FBI renderings`,
+    description: 'Inspect declassified NASA lunar photos, DOE facility imagery, and labeled FBI witness digital renderings with full-resolution preview and provenance badges.',
+    icon: 'M4 5h16v14H4z M8.5 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z M20 15l-5-5L5 19',
   },
   {
     href: '/tools/claims/',

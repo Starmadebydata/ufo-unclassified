@@ -112,6 +112,58 @@ export function getVideoEntries(): VideoEntry[] {
   return entries;
 }
 
+export type ImageKind = 'Digital Rendering' | 'NASA Space Photo' | 'Archival Imagery';
+
+export interface ImageEntry {
+  docSlug: string;
+  docTitle: string;
+  agency: string;
+  release: string;
+  year: number;
+  location?: string;
+  imageUrl: string;
+  filename: string;
+  description?: string;
+  kind: ImageKind;
+  sourceUrl?: string;
+}
+
+function classifyImageKind(docTitle: string, agency: string, desc?: string): ImageKind {
+  const hay = `${docTitle} ${desc || ''}`.toLowerCase();
+  if (hay.includes('rendering') || hay.includes('sketch') || hay.includes('illustration')) {
+    return 'Digital Rendering';
+  }
+  if (agency === 'NASA' || hay.includes('apollo') || hay.includes('sts-80') || hay.includes('lunar')) {
+    return 'NASA Space Photo';
+  }
+  return 'Archival Imagery';
+}
+
+/** One entry per image file across the archive, for the /tools/images/ browser. */
+export function getImageEntries(): ImageEntry[] {
+  const entries: ImageEntry[] = [];
+  for (const d of documents) {
+    for (const f of d.files) {
+      if (f.type !== 'image') continue;
+      entries.push({
+        docSlug: d.slug,
+        docTitle: d.title,
+        agency: d.agency,
+        release: d.releaseLabel || 'Release 01',
+        year: d.year,
+        location: d.location?.name,
+        imageUrl: fileUrl(f),
+        filename: f.filename,
+        description: f.description,
+        kind: classifyImageKind(d.title, d.agency, f.description),
+        sourceUrl: f.sourceUrl || d.sourceUrl,
+      });
+    }
+  }
+  entries.sort((a, b) => b.year - a.year || a.docTitle.localeCompare(b.docTitle));
+  return entries;
+}
+
 export const RELEASES = ['Release 01', 'Release 02', 'Release 03', 'Release 04', 'Release 05', 'Release 06', 'Release 07', 'Release 08'];
 
 // Derived so citation text and descriptions on /tools pages stay correct without

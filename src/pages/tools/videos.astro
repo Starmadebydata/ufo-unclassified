@@ -5,6 +5,29 @@ import { getVideoEntries, RELEASES, RELEASE_COLORS, RELEASE_RANGE_LABEL } from '
 import { makeArchiveDatasetSchema, SITE_NAME } from '../../config';
 
 const videos = getVideoEntries();
+const videosByRelease = RELEASES.map(rel => ({
+  release: rel,
+  count: videos.filter(v => v.release === rel).length,
+})).filter(r => r.count > 0);
+const videoFaqs = [
+  {
+    q: 'How many Pentagon UAP videos are in the PURSUE archive?',
+    a: `The UFO Declassified Pentagon UAP videos archive indexes ${videos.length} official video files released through U.S. government PURSUE ${RELEASE_RANGE_LABEL}. Footage spans 1952 historical 16mm film (Tremonton, Utah) through 2026 Department of War CENTCOM, INDOPACOM, and local law enforcement recordings.`,
+  },
+  {
+    q: 'Are these Pentagon UAP videos raw military sensor recordings?',
+    a: 'No. Every clip in this Pentagon UAP videos browser is an official public rendition released through war.gov/UFO, not raw targeting-pod telemetry. Compressed public videos omit synchronized radar tracks, rangefinders, and flight logs, so visual motion alone cannot confirm an object’s speed or size.',
+  },
+  {
+    q: 'What are the newest UAP videos added to the archive?',
+    a: 'PURSUE Release 08 (November 20, 2026) added three new Department of War CENTCOM infrared and electro-optical videos from the Middle East (DOW-UAP-PR168, PR169, and PR170), following Release 06’s 15 military clips and the declassified 1952 Tremonton, Utah film.',
+  },
+  {
+    q: 'How can researchers cite a specific Pentagon UAP video from this browser?',
+    a: 'Click any video card to open its in-page player, then follow the "Open record page" link to view its full PURSUE file ID (such as DOW-UAP-PR46 or DOW-UAP-PR159), agency metadata, source-status caveats, and direct link to the original government release.',
+  },
+];
+
 const siteUrl = Astro.site?.href || 'https://ufo-declassified.com/';
 const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href;
 const videosJsonLd = {
@@ -12,45 +35,84 @@ const videosJsonLd = {
   '@graph': [
     {
       '@type': 'WebApplication',
-      name: `Declassified UAP & UFO Video Browser — ${SITE_NAME}`,
+      name: `Pentagon UAP Videos & UFO Video Archive — ${SITE_NAME}`,
       url: canonicalUrl,
       applicationCategory: 'ReferenceApplication',
       operatingSystem: 'Any',
       isAccessibleForFree: true,
-      description: `Browse and filter all ${videos.length} declassified U.S. government UAP/UFO videos from PURSUE ${RELEASE_RANGE_LABEL}, with direct links to official source records.`,
+      description: `Watch and filter all ${videos.length} declassified Pentagon UAP videos and official UFO footage from PURSUE ${RELEASE_RANGE_LABEL}, with direct links to source records.`,
       publisher: { '@type': 'Organization', name: SITE_NAME, url: siteUrl },
     },
     makeArchiveDatasetSchema(siteUrl),
+    {
+      '@type': 'FAQPage',
+      mainEntity: videoFaqs.map(item => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
   ],
 };
 ---
 <BaseLayout
-  title="Declassified UAP & UFO Video Browser"
-  description={`Watch and filter all ${videos.length} declassified UAP & UFO videos from PURSUE ${RELEASE_RANGE_LABEL}: 1952 Tremonton film, Lake Huron, CENTCOM encounters, and source records.`}
+  title="Pentagon UAP Videos & UFO Video Archive"
+  description={`Watch and filter all ${videos.length} declassified Pentagon UAP videos from PURSUE ${RELEASE_RANGE_LABEL}: 1952 Tremonton film, Lake Huron, CENTCOM IR clips, and source files.`}
   ogImage="/blog-assets/tool-og-videos.jpg"
 >
   <script type="application/ld+json" set:html={JSON.stringify(videosJsonLd)} slot="head" />
   <section class="container-narrow py-12">
     <div class="section-header">
-      <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider">UAP Video Browser</h1>
+      <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider">Pentagon UAP Videos &amp; Declassified UFO Footage</h1>
     </div>
-    <p class="text-space-400 mb-2 text-sm font-mono max-w-3xl">
-      Every video in the archive on one page. Filter by release or agency, click to play, then follow the links to the
-      full record and the official source.
+    <p class="text-space-300 mb-2 text-sm font-mono max-w-3xl">
+      Browse and play all <strong class="text-white">{videos.length} declassified Pentagon UAP videos</strong> and official government UFO clips from PURSUE {RELEASE_RANGE_LABEL}. Filter by release batch or agency, inspect footage in-page, and jump straight to the underlying record and official source.
     </p>
     <p class="text-space-500 mb-8 text-xs font-mono max-w-3xl">
-      Caution: these are public renditions released through official channels, not raw sensor files. Most carry official
-      chain-of-custody caveats, and a clip alone rarely contains enough context to identify what it shows.
+      Evidence boundary: these Pentagon UAP videos are official public renditions released via war.gov/UFO, not raw sensor files. Most carry chain-of-custody caveats, and a clip alone rarely contains enough telemetry to identify what it shows.
     </p>
 
     <VideoBrowser client:load videos={videos} releases={RELEASES} releaseColors={RELEASE_COLORS} />
 
-    <div class="mt-12 doc-card p-6">
-      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">Watching responsibly</h2>
+    <div class="mt-12 doc-card p-6 overflow-x-auto">
+      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">Pentagon &amp; Government UAP Videos by Release Batch</h2>
+      <table class="w-full text-left border-collapse text-xs font-mono">
+        <thead>
+          <tr class="border-b border-space-700 text-space-300 uppercase">
+            <th class="py-2 pr-4">PURSUE Batch</th>
+            <th class="py-2 pr-4">Video Files</th>
+            <th class="py-2">Primary Footage Scope</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-space-800/80 text-space-200">
+          {videosByRelease.map(row => (
+            <tr>
+              <td class="py-2 pr-4 text-cyan-bright">{row.release}</td>
+              <td class="py-2 pr-4 text-white">{row.count}</td>
+              <td class="py-2 text-space-300">
+                {row.release === 'Release 01' && 'Initial 28 Department of War military UAP recordings (Middle East, Greece, INDOPACOM, Army 2026)'}
+                {row.release === 'Release 02' && 'CENTCOM/EUCOM EO/IR clips, Lake Huron 2023, Syrian acceleration clip, USO submarine video'}
+                {row.release === 'Release 03' && 'AARO official case videos including Western U.S. and Northeastern red-orb encounters'}
+                {row.release === 'Release 04' && 'Bulk Department of War DVIDS/AARO military sensor video packages'}
+                {row.release === 'Release 05' && 'Six-part Gulf of Oman 2021 cluster, five-part Pacific Ocean 2019 series, FBI video'}
+                {row.release === 'Release 06' && '1952 Tremonton Utah 16mm film (PR159), 15 military clips, Colorado local law enforcement videos'}
+                {row.release === 'Release 08' && 'Three new CENTCOM Middle East IR/EO clips (DOW-UAP-PR168, PR169, PR170)'}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-8 doc-card p-6">
+      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-3">Watching Pentagon UAP Videos Responsibly</h2>
       <ul class="space-y-2 text-xs text-space-300 font-mono leading-relaxed">
-        <li>// "Unidentified" in a caption means the reporting unit could not identify it — not that no one can.</li>
-        <li>// Infrared footage compresses depth and size cues; small nearby objects can read as large distant ones.</li>
-        <li>// The most-shared clips are the most visually striking, which is not the same as the most evidentially strong.</li>
+        <li>// "Unidentified" in an official caption means the reporting unit could not identify the object—not that it is extraordinary.</li>
+        <li>// Infrared (FLIR) footage compresses depth and scale cues; small nearby objects with camera parallax can read as fast distant craft.</li>
+        <li>// The most viral clips are rarely the most evidentially complete; always check the paired PDF report or <a href="/tools/evidence/" class="text-cyan-bright hover:underline">Evidence Explorer</a> label.</li>
       </ul>
       <div class="mt-6 pt-5 border-t border-space-800/80">
         <h3 class="font-display text-xs font-bold text-cyan-bright uppercase tracking-wider mb-3">Featured Video Analysis &amp; Living Case Files</h3>
@@ -65,7 +127,7 @@ const videosJsonLd = {
           </a>
           <a href="/blog/military-uap-videos-pentagon-released/" class="rounded border border-space-700/60 bg-space-950/60 p-3.5 hover:border-cyan-glow/50 transition-colors group">
             <span class="text-[9px] font-mono uppercase tracking-wider text-space-400">Analysis</span>
-            <div class="text-xs font-semibold text-white group-hover:text-cyan-bright mt-1">28 Military UAP Videos — What They Show</div>
+            <div class="text-xs font-semibold text-white group-hover:text-cyan-bright mt-1">Pentagon Military UAP Videos — Complete Guide</div>
           </a>
           <a href="/blog/lake-huron-uap-video-release-02-analysis/" class="rounded border border-space-700/60 bg-space-950/60 p-3.5 hover:border-cyan-glow/50 transition-colors group">
             <span class="text-[9px] font-mono uppercase tracking-wider text-space-400">Release 02</span>
@@ -75,11 +137,23 @@ const videosJsonLd = {
             <span class="text-[9px] font-mono uppercase tracking-wider text-space-400">Release 02</span>
             <div class="text-xs font-semibold text-white group-hover:text-cyan-bright mt-1">Syrian Instant Acceleration Clip</div>
           </a>
-          <a href="/blog/northeastern-red-orb-release-03-analysis/" class="rounded border border-space-700/60 bg-space-950/60 p-3.5 hover:border-cyan-glow/50 transition-colors group">
-            <span class="text-[9px] font-mono uppercase tracking-wider text-space-400">Release 03</span>
-            <div class="text-xs font-semibold text-white group-hover:text-cyan-bright mt-1">Northeastern Red Orb: Video vs Identification</div>
+          <a href="/tools/images/" class="rounded border border-space-700/60 bg-space-950/60 p-3.5 hover:border-cyan-glow/50 transition-colors group">
+            <span class="text-[9px] font-mono uppercase tracking-wider text-cyan-bright">Tool</span>
+            <div class="text-xs font-semibold text-white group-hover:text-cyan-bright mt-1">Declassified UAP Photos &amp; FBI Renderings</div>
           </a>
         </div>
+      </div>
+    </div>
+
+    <div class="mt-8 doc-card p-6">
+      <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-4">Frequently Asked Questions About Pentagon UAP Videos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {videoFaqs.map(item => (
+          <div class="rounded border border-space-700/60 bg-space-950/50 p-4">
+            <h3 class="text-xs font-semibold text-white mb-2 leading-snug">{item.q}</h3>
+            <p class="text-xs text-space-300 leading-relaxed">{item.a}</p>
+          </div>
+        ))}
       </div>
     </div>
   </section>

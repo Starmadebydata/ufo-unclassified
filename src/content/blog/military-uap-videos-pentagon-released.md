@@ -1,24 +1,40 @@
 ---
-title: "28 Military UAP Videos the Pentagon Just Released — What They Show"
-description: "Complete catalog and analysis of all 28 military UAP video recordings released through PURSUE, from a 2013 Mediterranean encounter to a 2026 Department of the Army recording — the newest military UAP footage ever publicly released."
+title: "Pentagon Military UAP Videos (PURSUE Releases 01–08): Complete Guide & What They Show"
+description: "Complete guide to the Pentagon military UAP videos released through War.gov PURSUE (Releases 01–08), from the initial 28 clips to 1952 Tremonton film and 2026 CENTCOM IR footage."
 date: "2026-05-10"
+updated: "2026-12-10"
 author: "Flynn Lin"
 category: "Analysis"
-tags: ["military", "Pentagon", "videos", "UAP", "DOW", "FLIR", "2026", "footage"]
+tags: ["military", "Pentagon", "videos", "UAP", "DOW", "FLIR", "2026", "footage", "Release 08"]
 ogImage: "/video-thumbnails/1006080_DOW-UAP-PR34_Unresolved_UAP_Report_Greece_October_2023.jpg"
 featured: false
 readingTime: "8 min read"
 ---
 
-# 28 Military UAP Videos the Pentagon Just Released — What They Show
+# Pentagon Military UAP Videos (PURSUE Releases 01–08): Complete Guide & What They Show
 
-The single largest category in the PURSUE release isn't documents or photographs — it's video. Twenty-eight military recordings, designated with "PR" (Public Release) identifiers, represent the most substantial release of UAP video footage in history. The previous largest release consisted of just three videos (the "GIMBAL," "GoFast," and "FLIR1" clips) leaked in 2017 and officially confirmed in 2020.
+*Updated December 10, 2026: Originally published to catalog the initial 28 military UAP videos from PURSUE Release 01, this guide now tracks the full multi-tranche expansion through PURSUE Release 08. To play and filter every clip in one place, open the [Pentagon UAP Video Browser](/tools/videos/).*
 
-This release expands the public video record by nearly tenfold.
+The single largest visual category in the U.S. government's PURSUE archive isn't still photographs—it is official military and agency video. What began on May 8, 2026 with **28 Department of War ("PR") recordings** has expanded across eight public tranches into **more than 100 official UAP videos**, spanning the declassified 1952 Tremonton, Utah 16mm film through 2026 CENTCOM electro-optical and infrared encounters.
+
+Before 2026, the largest official Pentagon UAP video confirmation consisted of just three Navy clips ("FLIR1," "GIMBAL," and "GOFAST") confirmed in 2020. The PURSUE releases expand the official public video record more than thirtyfold—while also exposing a consistent evidence boundary: every file is a compressed public rendition without synchronized radar telemetry or flight logs.
+
+## How the Pentagon UAP Video Archive Expanded (Releases 01–08)
+
+| PURSUE Batch | Release Date | Notable Video Additions | Sensor / Format | Deep-Dive / Tool |
+| :--- | :--- | :--- | :--- | :--- |
+| **Release 01** | May 8, 2026 | Initial 28 DOW military videos (`PR13`–`PR49`, 2013–2026) across Middle East, Greece, East China Sea, Africa | EO/IR targeting pods | Full Release 01 catalog below |
+| **Release 02** | May 22, 2026 | 51 DOW clips including Lake Huron (2023), Syrian instant-acceleration clip (`PR051`), USO submarine encounter (`PR067`), Tyndall AFB tic-tac | FLIR / EO-IR | [Lake Huron Analysis](/blog/lake-huron-uap-video-release-02-analysis/) |
+| **Release 03** | June 12, 2026 | 9 AARO case videos including Northeastern red orb & Western U.S. encounters | AARO IR/EO renditions | [Release 03 Analysis](/blog/war-gov-ufo-release-03-analysis/) |
+| **Release 04** | July 10, 2026 | 23 DOD/DVIDS military UAP video releases | Military sensor MP4 | [Release 04 First Look](/blog/war-gov-ufo-release-04-first-look/) |
+| **Release 05** | August 7, 2026 | 16 DOW videos (6-part Gulf of Oman 2021 cluster, 5-part Pacific 2019 series, 4 Middle East clips) + 1 FBI video | Multi-clip EO/IR | [Release 05 Hub](/topics/pursue-release-05/) |
+| **Release 06** | October 2, 2026 | 1952 Tremonton, Utah 16mm film (`PR159`), 15 military clips, 4 Colorado local law enforcement case videos | 16mm film, EO/IR, body/dash | [Tremonton Case File](/topics/tremonton-utah-ufo-film-1952/) |
+| **Release 07** | October 23, 2026 | 0 videos (PDF-only tranche: Triangular UAP MFR `D176`, Utah Ranch `D174`) | — | [Release 07 First Look](/blog/war-gov-ufo-release-07-first-look/) |
+| **Release 08** | November 20, 2026 | 3 new CENTCOM Middle East videos (`DOW-UAP-PR168`, `PR169`, `PR170`) | CENTCOM IR/EO | [Release 08 First Look](/blog/war-gov-ufo-release-08-first-look/) |
 
 ---
 
-## Complete Video Catalog
+## Release 01 Baseline: Complete 28-Video Catalog
 
 ### Full Inventory
 
@@ -173,18 +189,25 @@ The PURSUE initiative has committed to rolling releases, suggesting these missin
 
 ---
 
-## How to Watch
+## How to Watch and Verify Every Clip
 
-All 28 videos are available through our document archive, organized by region:
+All military and agency videos across PURSUE Releases 01–08 are playable and filterable in one place inside our interactive [Pentagon UAP Video Browser](/tools/videos/)—or browse declassified still photography and FBI witness renderings in the [UAP Images Browser](/tools/images/).
 
-- [Arabian Gulf encounters (2020)](/agencies/dow/)
-- [Iraq encounters (2019–2022)](/agencies/dow/)
-- [Syria encounters (2016–2024)](/agencies/dow/)
-- [Greece encounters (2023–2024)](/agencies/dow/)
-- [UAE encounters (2023–2024)](/agencies/dow/)
+- [Browse all Pentagon & DOW records](/agencies/dow/)
+- [Explore video locations on the UFO Sightings World Map](/tools/map/)
+- [Check source-status caveats in the Evidence Explorer](/tools/evidence/)
 
-Browse the complete military video collection on our [DOW agency page →](/agencies/dow/)
+## Frequently Asked Questions About Pentagon UAP Videos
+
+### How many Pentagon UAP videos have been released through PURSUE?
+Across PURSUE Releases 01 through 08 (May–November 2026), the U.S. government has released more than 100 official UAP video files, starting with the 28 Department of War clips in Release 01 and expanding through Release 08's three CENTCOM Middle East videos.
+
+### Are the Pentagon UAP videos in PURSUE raw targeting-pod sensor data?
+No. Every Pentagon UAP video published on war.gov/UFO is a compressed public rendition rather than raw sensor telemetry. Without synchronized radar tracks, rangefinders, and aircraft flight data, visual parallax in infrared video can make small nearby objects appear larger or faster than they are.
+
+### Which PURSUE releases contain the newest Pentagon UAP videos?
+PURSUE Release 08 (November 20, 2026) added the newest military footage—three CENTCOM Middle East recordings (`DOW-UAP-PR168`, `PR169`, and `PR170`)—following Release 06's 15 military clips, Colorado law enforcement case videos, and the restored 1952 Tremonton, Utah film (`DOW-UAP-PR159`).
 
 ---
 
-*Catalog based on PURSUE Batch 1 release data. File sizes and metadata verified against source records. Last updated: May 10, 2026.*
+*Baseline catalog originally verified against PURSUE Release 01 on May 10, 2026; expanded through PURSUE Release 08 on December 10, 2026.*

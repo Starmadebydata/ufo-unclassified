@@ -1,7 +1,8 @@
 ---
-title: "Foo Fighters of WWII: The 415th Night Fighter Squadron Files"
-description: "The first documented military UAP reports in U.S. history came from WWII night fighter crews over the Rhine Valley in 1944. Eighty years later, the reporting discipline looks identical to modern PURSUE mission reports."
+title: "Foo Fighters of WWII (1944–1945): Declassified 415th Night Fighter Squadron Files"
+description: "What did Allied pilots actually report? Read the declassified 1944–1945 415th Night Fighter Squadron foo fighter war diaries, Rhine Valley encounters, and PURSUE files."
 date: "2026-07-07T09:00:00+08:00"
+updated: "2026-12-10"
 author: "Flynn Lin"
 category: "Analysis"
 tags: ["foo fighters", "415th Night Fighter Squadron", "WWII", "SHAEF", "historical UAP files", "night fighters", "Rhine Valley", "1944", "PURSUE"]

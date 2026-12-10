@@ -7,6 +7,15 @@ interface Props {
   releaseColors: Record<string, string>;
 }
 
+function formatCardTitle(rawTitle: string): string {
+  return rawTitle
+    .replace(/\s*-\s*DOD UAP Video\s*\(Release \d+\)\s*$/i, '')
+    .replace(/\s*\(1920x1080[^)]*\)/gi, '')
+    .replace(/\b1920x1080\s*9000k\b/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
 export default function VideoBrowser({ videos, releases, releaseColors }: Props) {
   const [release, setRelease] = useState<string>('all');
   const [agency, setAgency] = useState<string>('all');
@@ -90,7 +99,7 @@ export default function VideoBrowser({ videos, releases, releaseColors }: Props)
               >{v.release.replace('Release ', 'R')}</span>
             </div>
             <div className="p-2.5">
-              <div className="text-[11px] text-white leading-snug line-clamp-2 group-hover:text-cyan-bright transition-colors">{v.docTitle}</div>
+              <div className="text-[11px] text-white leading-snug line-clamp-2 group-hover:text-cyan-bright transition-colors" title={v.docTitle}>{formatCardTitle(v.docTitle)}</div>
               <div className="text-[9px] font-mono text-space-500 mt-1 tracking-wider">
                 {v.agency} · {v.year}{v.location ? ` · ${v.location}` : ''}
               </div>
