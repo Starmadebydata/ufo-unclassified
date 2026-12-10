@@ -84,12 +84,25 @@ export function getRelatedAnalysis(
   }
 
   // 2. Specific case / incident / agency matches (highest relevance)
-  if (hay.includes('apollo 12')) {
+  if (hay.includes('gemini') || hay.includes('mercury') || hay.includes('astronaut scientific debriefings')) {
+    add('gemini-4-james-mcdivitt-1965-ufo-sighting-nasa-debriefings');
     add('apollo-12-lunar-anomaly-field-guide');
     add('nasa-apollo-ufo-photos-declassified');
+  } else if (hay.includes('apollo 12')) {
+    add('apollo-12-lunar-anomaly-field-guide');
+    add('nasa-apollo-ufo-photos-declassified');
+    add('gemini-4-james-mcdivitt-1965-ufo-sighting-nasa-debriefings');
   } else if (hay.includes('apollo') || doc.agency === 'NASA') {
     add('nasa-apollo-ufo-photos-declassified');
     add('apollo-12-lunar-anomaly-field-guide');
+    add('gemini-4-james-mcdivitt-1965-ufo-sighting-nasa-debriefings');
+  }
+
+  if (doc.agency === 'DOS' || hay.includes('papua new guinea') || hay.includes('kazakhstan') || hay.includes('bahia')) {
+    add('papua-new-guinea-ufo-father-gill-1985-dos-cable');
+  }
+  if (slug.includes('d165') || hay.includes('digital rendering')) {
+    add('how-to-verify-viral-uap-claims-pursue-files');
   }
 
   if (hay.includes('sandia') || hay.includes('los alamos') || hay.includes('green fireball')) {

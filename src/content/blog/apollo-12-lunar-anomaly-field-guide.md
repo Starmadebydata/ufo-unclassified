@@ -165,4 +165,4 @@ That last point matters most. A good anomaly note should be repeatable.
 
 The Apollo visual files are not a single smoking gun. They are a research set.
 
-For UFO enthusiasts, that is better. A single viral frame usually collapses into argument. A connected set of images, transcripts, debriefings, and document metadata gives researchers something sturdier: a way to test claims, reject weak readings, and identify the few details that remain genuinely hard to explain.
+For UFO enthusiasts, that is better. A single viral frame usually collapses into argument. A connected set of images, transcripts, debriefings, and document metadata gives researchers something sturdier: a way to test claims, reject weak readings, and identify the few details that remain genuinely hard to explain. For an earlier Earth-orbit counterpart in the same NASA archive, read our verbatim walkthrough of [James McDivitt's 1965 Gemini 4 crew debriefings (`NASA-UAP-D016`–`D018`)](/blog/gemini-4-james-mcdivitt-1965-ufo-sighting-nasa-debriefings/).

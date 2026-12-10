@@ -145,6 +145,31 @@ export const EDITORIAL_OVERRIDES: Record<string, EditorialOverride> = {
     note: 'FBI interview records for the Northeastern red-orb sightings; no official identification is on the record.',
     articleHref: '/blog/northeastern-red-orb-release-03-analysis/',
   },
+  'dos-uap-d1-cable-1-papua-new-guinea-january-1985': {
+    labels: ['unresolved', 'context-gap'],
+    note: 'Cable 85 PORT MORESBY 199 (Jan 28, 1985 Wewak high-altitude overflight inquiry) was uploaded in Release 01 as a Page 1 of 3 JPEG, omitting pages 2-3 and any Pacific Command reply.',
+    articleHref: '/blog/papua-new-guinea-ufo-father-gill-1985-dos-cable/',
+  },
+  'dos-uap-d2-cable-2-kazakhstan-january-1994': {
+    labels: ['unresolved', 'context-gap'],
+    note: 'Cable 94 DUSHANBE 259 (Tajik Air Chief Pilot Ed Rhodes reporting a 41,000-ft Boeing encounter) cuts off mid-sentence at Page 1 of 3 in the Release 01 export.',
+    articleHref: '/blog/papua-new-guinea-ufo-father-gill-1985-dos-cable/',
+  },
+  'release-03-file-065-nasa-uap-d016-preliminary-gemini-4-crew-debriefing-part1-1965': {
+    labels: ['unresolved', 'context-gap'],
+    note: 'Contains James McDivitt\'s June 9, 1965 verbatim account of a closing object over Hawaii (p. 75); Part II (p. 232) notes a separate earlier three-satellite debriefing absent from the release.',
+    articleHref: '/blog/gemini-4-james-mcdivitt-1965-ufo-sighting-nasa-debriefings/',
+  },
+  'release-03-file-066-nasa-uap-d017-preliminary-gemini-4-crew-debriefing-part2-1965': {
+    labels: ['unresolved', 'context-gap'],
+    note: 'On p. 232 McDivitt references three satellite observations "covered in detail earlier" in an external-observations briefing not included in the public PURSUE packet.',
+    articleHref: '/blog/gemini-4-james-mcdivitt-1965-ufo-sighting-nasa-debriefings/',
+  },
+  'release-08-file-003-dow-uap-d165-unresolved-radar-detection-north-america-2023': {
+    labels: ['official-analysis', 'unresolved', 'context-gap'],
+    note: 'AARO computes a conditional 38.5-mile / 1,650 mph path across 8 civil radar detections over 84 seconds, while explicitly warning the data cannot establish all 8 hits came from one continuous object.',
+    articleHref: '/blog/how-to-verify-viral-uap-claims-pursue-files/',
+  },
 };
 
 export interface RecordEvidence {

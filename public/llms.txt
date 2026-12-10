@@ -61,10 +61,10 @@ Derived labels:
 - **Witness testimony** — the record is primarily first-person account: transcript, debriefing, interview, or case file (112 records).
 
 Editorial labels:
-- **Officially unresolved** — the releasing agency itself labels the case unresolved or unidentified (8 records).
-- **Official analysis on record** — an official analytic assessment (AARO, ICA, or agency) exists in the public file (3 records).
+- **Officially unresolved** — the releasing agency itself labels the case unresolved or unidentified (13 records).
+- **Official analysis on record** — an official analytic assessment (AARO, ICA, or agency) exists in the public file (4 records).
 - **Partial explanation offered** — officials offered a partial or low-confidence conventional explanation, on the record (3 records).
-- **Documented context gap** — a specific missing piece (pages, radar data, analysis records) has been publicly documented (3 records).
+- **Documented context gap** — a specific missing piece (pages, radar data, analysis records) has been publicly documented (8 records).
 
 These labels are verifiable statements about a record's sourcing. They are not quality ratings and not judgments about what the underlying event was.
 
@@ -96,6 +96,8 @@ Case analysis:
 - ODNI Orange-Orb Narrative: Evidence, Not Verification: https://ufo-declassified.com/blog/odni-orange-orb-narrative-release-02-analysis/
 
 Agency and historical files:
+- Gemini 4 McDivitt 1965 UFO Sighting: NASA Crew Debriefings (NASA-UAP-D016–D018): https://ufo-declassified.com/blog/gemini-4-james-mcdivitt-1965-ufo-sighting-nasa-debriefings/
+- Papua New Guinea UFO: 1985 State Department Cable (DOS-UAP-D1) & Father Gill Context: https://ufo-declassified.com/blog/papua-new-guinea-ufo-father-gill-1985-dos-cable/
 - Project Blue Book Special Report 14 and the Battelle Statistics: https://ufo-declassified.com/blog/project-blue-book-special-report-14-battelle-statistics/
 - FBI's Flying Disc Files: Inside the Bureau's 80-Year UFO Investigation: https://ufo-declassified.com/blog/fbi-flying-disc-files-investigation/
 - Inside the FBI Physical Evidence Photos: A Lab-Style Guide for UFO Researchers: https://ufo-declassified.com/blog/fbi-physical-evidence-photo-lab/
@@ -106,6 +108,7 @@ Agency and historical files:
 - Foo Fighters of WWII: The 415th Night Fighter Squadron Files: https://ufo-declassified.com/blog/foo-fighters-wwii-415th-night-fighter-squadron/
 
 Policy and institutions:
+- How to Verify Viral UAP Claims in PURSUE Files (15-Minute Source-Control Checklist): https://ufo-declassified.com/blog/how-to-verify-viral-uap-claims-pursue-files/
 - Eight Months of PURSUE (Releases 01–08): What 394 Declassified UAP Records Actually Show: https://ufo-declassified.com/blog/eight-months-of-pursue-394-uap-records-data-report/
 - DOW NDA/SAPIA Waiver and the PURSUE Whistleblower Pipeline: https://ufo-declassified.com/blog/dow-nda-waiver-pursue-whistleblower-pipeline/
 - The UAP Science Advisory Council: 15 Scientists Will Not Solve the Mystery. They Might Redefine It.: https://ufo-declassified.com/blog/uap-science-advisory-council-what-15-scientists-can-change/
