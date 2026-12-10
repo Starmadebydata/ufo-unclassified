@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import VideoBrowser from '../../components/VideoBrowser.tsx';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import { getVideoEntries, RELEASES, RELEASE_COLORS, RELEASE_RANGE_LABEL } from '../../data/toolData';
 import { makeArchiveDatasetSchema, SITE_NAME } from '../../config';
 
@@ -155,6 +156,10 @@ const videosJsonLd = {
           </div>
         ))}
       </div>
+    </div>
+
+    <div class="mt-10">
+      <NewsletterSignup variant="article" />
     </div>
   </section>
 </BaseLayout>

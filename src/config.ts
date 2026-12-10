@@ -34,6 +34,7 @@ export const ARCHIVE_DOI_URL = `https://doi.org/${ARCHIVE_DOI}`;
 //   Mailchimp:  action 'https://<dc>.list-manage.com/subscribe/post?u=<u>&id=<id>'
 //               hidden { b_<u>_<id>: '' } per their embed code
 export const NEWSLETTER = {
+  beehiivFormId: 'f82591c1-c195-4890-b60f-ba9f6ac58bbd',
   action: '',
   hidden: {} as Record<string, string>,
 };
