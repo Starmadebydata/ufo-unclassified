@@ -93,6 +93,44 @@ const topicSpotlights: Record<string, Array<{ href: string; label: string; title
       body: 'A reader-friendly guide to the FBI photo and case-file records in the archive.',
     },
   ],
+  'aawsap-baass-skinwalker-files': [
+    {
+      href: '/documents/release-08-file-012-dow-uap-d183-correspondence-from-senator-harry-reid-june-2009/',
+      label: 'Release 08 · SAP Request',
+      title: 'Senator Harry Reid Letter (DOW-UAP-D183, June 2009)',
+      body: 'Senator Reid’s June 2009 letter requesting Special Access Program (SAP) protections for AATIP/AAWSAP.',
+    },
+    {
+      href: '/documents/release-08-file-014-dow-uap-d185-review-of-aawsap-special-access-program-request-november-2009/',
+      label: 'Release 08 · DIA Review',
+      title: 'DIA Review of AAWSAP SAP Request (DOW-UAP-D185, Nov 2009)',
+      body: 'Defense Intelligence Agency review recommending against Special Access Program designation for AAWSAP.',
+    },
+    {
+      href: '/documents/release-07-file-002-dow-uap-d174-utah-ranch-investigation-report-april-2010/',
+      label: 'Release 07 · Utah Ranch',
+      title: 'Utah Ranch Investigation Report (DOW-UAP-D174, April 2010)',
+      body: 'BAASS contractor investigation report documenting reported anomalies at the Utah ranch site.',
+    },
+    {
+      href: '/documents/release-06-file-002-dow-uap-d110-aawsap-statement-of-objectives-july-2008/',
+      label: 'Release 06 · Program Scope',
+      title: 'AAWSAP Statement of Objectives (DOW-UAP-D110, July 2008)',
+      body: 'Original DIA solicitation scope defining 12 far-term aerospace technology research areas out to 2050.',
+    },
+    {
+      href: '/documents/release-08-file-004-dow-uap-d172-baass-ten-month-report-july-2009/',
+      label: 'Release 08 · BAASS Report',
+      title: 'BAASS Ten-Month Report (DOW-UAP-D172, July 2009)',
+      body: 'Ten-month programmatic deliverable summary prepared under the DIA AAWSAP contract.',
+    },
+    {
+      href: '/blog/war-gov-ufo-release-08-first-look/',
+      label: 'Release 08 Analysis',
+      title: 'First Look at PURSUE Release 08',
+      body: 'Editorial breakdown of the Harry Reid SAP correspondence, DIA rejection memo, and 1952 CIA files.',
+    },
+  ],
   'triangular-uap-case-file': [
     {
       href: '/documents/release-07-file-003-dow-uap-d176-triangular-uap-aaro-memorandum-for-record-2026/',
@@ -212,6 +250,18 @@ function topicMatches(slug: string, doc: any): boolean {
   if (slug === 'pursue-release-04') return (doc.releaseLabel || 'Release 01') === 'Release 04';
   if (slug === 'pursue-release-03') return (doc.releaseLabel || 'Release 01') === 'Release 03';
   if (slug === 'pursue-release-02') return (doc.releaseLabel || 'Release 01') === 'Release 02';
+  if (slug === 'aawsap-baass-skinwalker-files') {
+    return (
+      title.includes('aawsap') ||
+      title.includes('baass') ||
+      title.includes('senator') ||
+      title.includes('reid') ||
+      title.includes('utah ranch') ||
+      doc.slug.includes('d174') ||
+      doc.slug.includes('d183') ||
+      doc.slug.includes('d185')
+    );
+  }
   if (slug === 'triangular-uap-case-file') return title.includes('triang') || doc.slug.includes('d176');
   if (slug === 'tremonton-utah-ufo-film-1952') return title.includes('tremonton') || title.includes('ruppelt') || doc.slug.includes('pr159') || doc.slug.includes('d105-u-s-air-force-flying-discs-file-1952');
   if (slug === 'green-fireballs-sandia-1948-1951') return title.includes('sandia') || title.includes('los alamos') || title.includes('green fireball') || doc.agency === 'DOE';

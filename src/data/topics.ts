@@ -82,6 +82,15 @@ export const archiveTopics: ArchiveTopic[] = [
     searchHint: 'Release 02, May 22 2026, Sandia, NASA audio',
   },
   {
+    slug: 'aawsap-baass-skinwalker-files',
+    title: 'AAWSAP, BAASS & Harry Reid SAP Case File (2008–2026)',
+    shortTitle: 'AAWSAP & Harry Reid',
+    description: 'Living case file unifying all 60 declassified AAWSAP, BAASS, Utah Ranch (D174), DIRD physics papers, and Senator Harry Reid 2009 SAP letters (D183, D185) across PURSUE Releases 06–08.',
+    answer: 'This living case file connects all 60 declassified Advanced Aerospace Weapon System Applications Program (AAWSAP) and Bigelow Aerospace Advanced Space Studies (BAASS) records released across PURSUE Releases 06, 07, and 08. It links the 2008 Statement of Objectives and 30+ Defense Intelligence Reference Documents (DIRDs) from Release 06, the 2010 Utah Ranch Investigation Report (DOW-UAP-D174) and BAASS monthly reports from Release 07, and Senator Harry Reid’s June 2009 Special Access Program request (DOW-UAP-D183) alongside DIA’s November 2009 rejection review (DOW-UAP-D185) from Release 08. Updated December 2026.',
+    criteriaLabel: 'Living Case File · Updated Dec 2026 (Releases 06–08)',
+    searchHint: 'AAWSAP, BAASS, Harry Reid SAP, DOW-UAP-D183, DOW-UAP-D185, Utah Ranch D174, DIRD',
+  },
+  {
     slug: 'triangular-uap-case-file',
     title: 'Triangular UAP Case File (2002–2026)',
     shortTitle: 'Triangular UAP',

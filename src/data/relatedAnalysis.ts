@@ -39,7 +39,21 @@ export function getRelatedAnalysis(
 
   // 1. Living Case File match
   let caseFile: CaseFileLink | undefined;
-  if (title.includes('triang') || slug.includes('d176')) {
+  if (
+    title.includes('aawsap') ||
+    title.includes('baass') ||
+    title.includes('reid') ||
+    title.includes('utah ranch') ||
+    slug.includes('d174') ||
+    slug.includes('d183') ||
+    slug.includes('d185')
+  ) {
+    caseFile = {
+      slug: 'aawsap-baass-skinwalker-files',
+      title: 'AAWSAP, BAASS & Harry Reid SAP Case File (2008–2026)',
+      label: 'Living Case File · 60 Records (Releases 06–08)',
+    };
+  } else if (title.includes('triang') || slug.includes('d176')) {
     caseFile = {
       slug: 'triangular-uap-case-file',
       title: 'Triangular UAP Case File (2002–2026)',
