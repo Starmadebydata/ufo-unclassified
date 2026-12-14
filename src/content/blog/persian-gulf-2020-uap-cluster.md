@@ -21,7 +21,7 @@ Across the Arabian Gulf, Persian Gulf, Arabian Sea, Strait of Hormuz, and broade
 This does not mean every file describes the same object or event. It means the records form a research neighborhood.
 
 <figure>
-  <img src="/blog-assets/dow-uap-d38-range-fouler-middle-east-may-2020.jpg" alt="Range Fouler Debrief Middle East May 2020" loading="lazy">
+  <img src="/blog-assets/dow-uap-d38-range-fouler-middle-east-may-2020.jpg" alt="Range Fouler Debrief Middle East May 2020" width="773" height="1000" loading="lazy">
   <figcaption>DOW-UAP-D38 is a strong entry point because it is a range fouler debrief, not just a generic mission report. That format matters.</figcaption>
 </figure>
 
@@ -59,11 +59,11 @@ That does not make the object extraordinary by default. It makes the report oper
 
 <div class="intel-gallery">
   <figure>
-    <img src="/blog-assets/dow-uap-d56-range-fouler-arabian-sea-august-2020.jpg" alt="Arabian Sea range fouler debrief from August 2020" loading="lazy">
+    <img src="/blog-assets/dow-uap-d56-range-fouler-arabian-sea-august-2020.jpg" alt="Arabian Sea range fouler debrief from August 2020" width="772" height="1000" loading="lazy">
     <figcaption>DOW-UAP-D56: a second range fouler record in the broader 2020 maritime theater.</figcaption>
   </figure>
   <figure>
-    <img src="/blog-assets/dow-uap-d62-strait-of-hormuz-september-2020.jpg" alt="Strait of Hormuz mission report from September 2020" loading="lazy">
+    <img src="/blog-assets/dow-uap-d62-strait-of-hormuz-september-2020.jpg" alt="Strait of Hormuz mission report from September 2020" width="775" height="1000" loading="lazy">
     <figcaption>DOW-UAP-D62: the Strait of Hormuz location makes this record strategically interesting even before interpretation.</figcaption>
   </figure>
 </div>
@@ -90,11 +90,11 @@ The same broader 2020 period also includes several video records. These should n
 
 <div class="intel-gallery">
   <figure>
-    <img src="/video-thumbnails/1006083_DOW-UAP-PR36_Unresolved_UAP_Report_Middle_East_May_2020.jpg" alt="Video thumbnail for PR36 Middle East May 2020" loading="lazy">
+    <img src="/video-thumbnails/1006083_DOW-UAP-PR36_Unresolved_UAP_Report_Middle_East_May_2020.jpg" alt="Video thumbnail for PR36 Middle East May 2020" width="1920" height="1080" loading="lazy">
     <figcaption>PR36: Middle East, May 2020. Use the video as a visual comparison point, not as automatic proof of the same event.</figcaption>
   </figure>
   <figure>
-    <img src="/video-thumbnails/1006097_DOW-UAP-PR42_Unresolved_UAP_Report_Middle_East_2020.jpg" alt="Video thumbnail for PR42 Middle East 2020" loading="lazy">
+    <img src="/video-thumbnails/1006097_DOW-UAP-PR42_Unresolved_UAP_Report_Middle_East_2020.jpg" alt="Video thumbnail for PR42 Middle East 2020" width="1920" height="1080" loading="lazy">
     <figcaption>PR42: Middle East, 2020. Video metadata can help map the visual record against the report cluster.</figcaption>
   </figure>
 </div>

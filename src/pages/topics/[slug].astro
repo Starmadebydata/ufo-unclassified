@@ -284,7 +284,7 @@ const topicSchema = {
   name: topic.title,
   description: topic.answer,
   url: canonicalUrl,
-  isPartOf: makeArchiveDatasetSchema(Astro.site),
+  isPartOf: makeArchiveDatasetSchema(Astro.site!),
   about: matchingDocs.slice(0, 12).map(doc => ({
     '@type': 'CreativeWork',
     name: doc.title,
@@ -388,6 +388,8 @@ function fileIconClass(type: string): string {
               <img
                 src={previewUrl}
                 alt={doc.title}
+                width="640"
+                height="360"
                 class="featured-thumb w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
               />

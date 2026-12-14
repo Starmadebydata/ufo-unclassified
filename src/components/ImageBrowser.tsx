@@ -133,6 +133,7 @@ export default function ImageBrowser({ images, releases, releaseColors }: Props)
               <img
                 src={img.imageUrl}
                 alt={`${img.docTitle} (${img.kind})`}
+                width="640" height="480"
                 loading="lazy"
                 className="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
               />
@@ -184,6 +185,7 @@ export default function ImageBrowser({ images, releases, releaseColors }: Props)
               <img
                 src={active.imageUrl}
                 alt={active.docTitle}
+                width="1200" height="900"
                 className="max-h-[75vh] w-auto object-contain"
               />
             </div>

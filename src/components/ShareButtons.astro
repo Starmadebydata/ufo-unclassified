@@ -24,7 +24,7 @@ const shares = {
 };
 ---
 
-<div class={`share-buttons ${variant === 'bar' ? 'share-bar' : 'share-inline'}`} id="share-buttons">
+<div class={`share-buttons ${variant === 'bar' ? 'share-bar' : 'share-inline'}`}>
   <span class="share-label">Share</span>
 
   {/* X (Twitter) */}
@@ -63,132 +63,65 @@ const shares = {
   </a>
 
   {/* Copy Link */}
-  <button class="share-btn share-copy" title="Copy link" aria-label="Copy link" data-url={fullUrl} id="copy-link-btn">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
-      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
-    </svg>
-    <span class="copy-tooltip" id="copy-tooltip">Copied!</span>
-  </button>
+  <span class="share-copy-wrap">
+    <button type="button" class="share-btn share-copy" title="Copy article link" aria-label="Copy article link" data-copy-link data-url={fullUrl}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+      </svg>
+    </button>
+    <span class="copy-tooltip" role="status"></span>
+  </span>
 </div>
 
 <script>
-  document.addEventListener('astro:page-load', () => {
-    const btn = document.getElementById('copy-link-btn');
-    const tooltip = document.getElementById('copy-tooltip');
-    if (btn && tooltip) {
-      btn.addEventListener('click', async () => {
-        const url = btn.getAttribute('data-url') || window.location.href;
+  const feedbackTimers = new WeakMap();
+
+  function initCopyButtons() {
+    document.querySelectorAll<HTMLButtonElement>('[data-copy-link]').forEach(button => {
+      if (button.dataset.copyReady) return;
+      button.dataset.copyReady = 'true';
+      button.addEventListener('click', async () => {
+        const feedback = button.nextElementSibling;
+        if (!feedback) return;
+        clearTimeout(feedbackTimers.get(button));
         try {
-          await navigator.clipboard.writeText(url);
-          tooltip.classList.add('show');
-          setTimeout(() => tooltip.classList.remove('show'), 2000);
+          await navigator.clipboard.writeText(button.getAttribute('data-url') || window.location.href);
+          feedback.textContent = 'Copied';
         } catch {
-          // Fallback
-          const input = document.createElement('input');
-          input.value = url;
-          document.body.appendChild(input);
-          input.select();
-          document.execCommand('copy');
-          document.body.removeChild(input);
-          tooltip.classList.add('show');
-          setTimeout(() => tooltip.classList.remove('show'), 2000);
+          feedback.textContent = 'Copy failed';
         }
+        feedback.classList.add('show');
+        feedbackTimers.set(button, setTimeout(() => {
+          feedback.classList.remove('show');
+          feedback.textContent = '';
+        }, 2200));
       });
-    }
-  });
+    });
+  }
+
+  initCopyButtons();
+  document.addEventListener('astro:page-load', initCopyButtons);
 </script>
 
 <style>
-  .share-buttons {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    flex-wrap: wrap;
-  }
-
-  .share-bar {
-    padding: 10px 14px;
-    background: rgba(11, 18, 33, 0.6);
-    border: 1px solid rgba(6, 182, 212, 0.1);
-    border-radius: 3px;
-    backdrop-filter: blur(8px);
-  }
-
-  .share-inline {
-    padding: 0;
-  }
-
-  .share-label {
-    font-size: 9px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.2em;
-    color: rgba(80, 112, 176, 1);
-    margin-right: 4px;
-    font-family: var(--font-mono);
-  }
-
-  .share-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 30px;
-    height: 30px;
-    border-radius: 2px;
-    border: 1px solid rgba(6, 182, 212, 0.12);
-    background: rgba(11, 18, 33, 0.5);
-    color: rgba(128, 153, 204, 1);
-    cursor: pointer;
-    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-    position: relative;
-    text-decoration: none;
-  }
-
-  .share-btn:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  }
-
-  .share-x:hover { background: #000; color: #fff; border-color: #333; }
-  .share-facebook:hover { background: #1877F2; color: #fff; border-color: #1877F2; }
-  .share-reddit:hover { background: #FF4500; color: #fff; border-color: #FF4500; }
-  .share-substack:hover { background: #FF6719; color: #fff; border-color: #FF6719; }
-  .share-linkedin:hover { background: #0A66C2; color: #fff; border-color: #0A66C2; }
-  .share-copy:hover { background: rgba(6, 182, 212, 0.12); color: #22d3ee; border-color: rgba(6, 182, 212, 0.4); }
-
-  .copy-tooltip {
-    position: absolute;
-    bottom: calc(100% + 6px);
-    left: 50%;
-    transform: translateX(-50%) translateY(4px);
-    background: #22d3ee;
-    color: #020408;
-    font-size: 9px;
-    font-weight: 700;
-    font-family: var(--font-mono);
-    padding: 2px 8px;
-    border-radius: 2px;
-    white-space: nowrap;
-    opacity: 0;
-    pointer-events: none;
-    transition: all 0.2s;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-
-  .copy-tooltip::after {
-    content: '';
-    position: absolute;
-    top: 100%;
-    left: 50%;
-    transform: translateX(-50%);
-    border: 4px solid transparent;
-    border-top-color: #22d3ee;
-  }
-
-  .copy-tooltip.show {
-    opacity: 1;
-    transform: translateX(-50%) translateY(0);
-  }
+  .share-copy-wrap { position: relative; display: inline-flex; }
+  .share-bar { padding: .55rem .7rem; border: 1px solid #66736a55; background: var(--archive-raised); backdrop-filter: none; }
+  .share-label { margin-right: .25rem; color: var(--archive-muted); font-family: var(--font-sans); font-size: .75rem; letter-spacing: normal; text-transform: none; }
+  .share-btn { width: 38px; height: 38px; border-color: #66736a55; background: transparent; color: var(--archive-muted); }
+  .share-btn:hover, .share-x:hover, .share-facebook:hover, .share-reddit:hover, .share-substack:hover, .share-linkedin:hover, .share-copy:hover { border-color: var(--archive-teal); background: #78a69d1a; color: var(--archive-ink); box-shadow: none; transform: none; }
+  .copy-tooltip { bottom: calc(100% + .5rem); padding: .25rem .5rem; background: var(--archive-amber); color: #171b17; font-family: var(--font-sans); font-size: .7rem; letter-spacing: normal; text-transform: none; }
+  .copy-tooltip::after { border-top-color: var(--archive-amber); }
+  @media (pointer: coarse) { .share-btn { width: 44px; height: 44px; } }
+  @media (max-width: 480px) { .share-label { flex-basis: 100%; } }
+  @media (prefers-reduced-motion: reduce) { .copy-tooltip { transition: opacity .01ms; } }
+</style>
+<style>
+  .share-buttons { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+  .share-inline { padding: 0; }
+  .share-label { font-weight: 600; }
+  .share-btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 2px; cursor: pointer; transition: color .15s, background-color .15s, border-color .15s; text-decoration: none; }
+  .copy-tooltip { position: absolute; left: 50%; transform: translateX(-50%); border-radius: 2px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; }
+  .copy-tooltip::after { content: ''; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); border: 4px solid transparent; }
+  .copy-tooltip.show { opacity: 1; }
 </style>

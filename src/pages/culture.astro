@@ -47,6 +47,7 @@ function detailLabel(item: CultureItem) {
       <img
         src="/hero-bg.png"
         alt=""
+        width="1024" height="1024"
         class="w-full h-full object-cover object-center scale-105"
         loading="eager"
         fetchpriority="high"
@@ -112,7 +113,7 @@ function detailLabel(item: CultureItem) {
         {featured.map((item, index) => (
           <a href={getCultureHref(item)} class="culture-feature-card doc-card group radar-sweep cursor-pointer" style={coverStyle(item, index)}>
             <div class="culture-cover culture-cover-feature" aria-hidden="true">
-              <img src={item.coverImage} alt="" loading="lazy" />
+              <img src={item.coverImage} alt="" width="1200" height="900" loading="lazy" />
               <div class="culture-cover-shade"></div>
               <div class="culture-cover-title">{item.title}</div>
               <div class="culture-cover-label">
@@ -157,7 +158,7 @@ function detailLabel(item: CultureItem) {
       {screenWorks.map((item, index) => (
         <a href={getCultureHref(item)} class="culture-card doc-card group cursor-pointer" id={item.id} style={coverStyle(item, index)}>
           <div class="culture-cover" aria-hidden="true">
-            <img src={item.coverImage} alt="" loading="lazy" />
+            <img src={item.coverImage} alt="" width="1200" height="900" loading="lazy" />
             <div class="culture-cover-shade"></div>
             <div class="culture-cover-title">{item.title}</div>
             <div class="culture-cover-label">
@@ -209,7 +210,7 @@ function detailLabel(item: CultureItem) {
       {reportMilestones.map((item, index) => (
         <a href={getCultureHref(item)} class="culture-report-card doc-card group cursor-pointer" id={item.id} style={coverStyle(item, index)}>
           <div class="culture-cover culture-cover-report" aria-hidden="true">
-            <img src={item.coverImage} alt="" loading="lazy" />
+            <img src={item.coverImage} alt="" width="1200" height="900" loading="lazy" />
             <div class="culture-cover-shade"></div>
             <div class="culture-cover-title">{item.title}</div>
             <div class="culture-cover-label">

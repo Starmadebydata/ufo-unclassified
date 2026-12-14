@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import SourceChecklist from '../../components/SourceChecklist.astro';
+import { getArticleChecklist } from '../../data/articleChecklists';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -13,6 +15,7 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
+const checklist = getArticleChecklist(post.id);
 const { Content } = await render(post);
 
 const allPosts = await getCollection('blog');
@@ -81,7 +84,7 @@ const faqLd = post.data.faqs && post.data.faqs.length > 0
 
   <article class="container-narrow py-12 max-w-3xl mx-auto">
     {/* Header */}
-    <header class="mb-10">
+    <header class="article-header mb-10">
       <div class="flex items-center gap-3 mb-4">
         <a href="/blog/" class="text-[10px] font-mono text-space-500 hover:text-cyan-bright transition-colors tracking-wider uppercase">← All Articles</a>
       </div>
@@ -114,8 +117,8 @@ const faqLd = post.data.faqs && post.data.faqs.length > 0
     </header>
 
     {post.data.ogImage && (
-      <figure class="article-hero-image scanlines mb-10">
-        <img src={post.data.ogImage} alt={`${post.data.title} cover image`} loading="eager" />
+      <figure class="article-hero-image mb-10">
+        <img src={post.data.ogImage} alt={`${post.data.title} cover image`} width="1200" height="630" loading="eager" fetchpriority="high" />
       </figure>
     )}
 
@@ -138,6 +141,8 @@ const faqLd = post.data.faqs && post.data.faqs.length > 0
     ">
       <Content />
     </div>
+
+    <SourceChecklist checklist={checklist} />
 
     {/* Related Posts */}
     {relatedPosts.length > 0 && (

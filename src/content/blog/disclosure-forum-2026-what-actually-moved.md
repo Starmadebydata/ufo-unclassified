@@ -21,7 +21,7 @@ Washington has developed a rhythm around UAP events. Elected officials show up a
 This forum followed that pattern in some respects. But it also introduced three specific, verifiable developments that had not existed the day before. Those developments — a confirmed archival tape, an active immunity pipeline, and a renewed legislative commitment — are worth separating from the theater. That separation is the article.
 
 <figure>
-  <img src="/blog-assets/disclosure-forum-2026-cover.jpg" alt="A grand ornate caucus room filled with attendees, chandeliers glowing warm gold against blue spotlights" loading="lazy">
+  <img src="/blog-assets/disclosure-forum-2026-cover.jpg" alt="A grand ornate caucus room filled with attendees, chandeliers glowing warm gold against blue spotlights" width="1344" height="768" loading="lazy">
   <figcaption>The Disclosure Forum 2026 gathered lawmakers, former defense officials, and scientists in the Kennedy Caucus Room of the Russell Senate Office Building for seven and a half hours on June 25, 2026.</figcaption>
 </figure>
 
@@ -38,7 +38,7 @@ That matters because UAP discourse often struggles with attribution. This forum 
 ## What Moved: The 1952 Washington Tape
 
 <figure>
-  <img src="/blog-assets/1952-washington-tape-reel-to-reel.jpg" alt="A vintage reel-to-reel tape recorder from the 1950s era on a desk beside a manila folder stamped CONFIDENTIAL" loading="lazy">
+  <img src="/blog-assets/1952-washington-tape-reel-to-reel.jpg" alt="A vintage reel-to-reel tape recorder from the 1950s era on a desk beside a manila folder stamped CONFIDENTIAL" width="1344" height="768" loading="lazy">
   <figcaption>MIT Lincoln Laboratory has confirmed that a reel-to-reel audio tape from a 1952 Air Force briefing about the Washington, D.C. UFO incidents exists and has agreed to make it available.</figcaption>
 </figure>
 
@@ -107,7 +107,7 @@ The science panel's value was not in what it revealed but in what it modeled. In
 ## Why This Forum Was Different — and Why It Was Not
 
 <figure>
-  <img src="/blog-assets/russell-senate-building-dusk.jpg" alt="The neoclassical facade of a US government building at dusk, lit warmly against a deep blue twilight sky with silhouetted figures on the steps" loading="lazy">
+  <img src="/blog-assets/russell-senate-building-dusk.jpg" alt="The neoclassical facade of a US government building at dusk, lit warmly against a deep blue twilight sky with silhouetted figures on the steps" width="1344" height="768" loading="lazy">
   <figcaption>The Russell Senate Office Building at dusk. The forum's location — the same Kennedy Caucus Room used for historic hearings — lent institutional weight to a discussion that had no subpoena power.</figcaption>
 </figure>
 

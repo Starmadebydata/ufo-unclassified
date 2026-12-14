@@ -19,7 +19,7 @@ That combination matters. A normal Apollo image is interesting. An Apollo image 
 This field guide is built for readers who want to inspect the files like researchers, not just scroll past them.
 
 <figure>
-  <img src="/blog-assets/nasa-uap-vm1-apollo-12-1969.jpg" alt="Apollo 12 lunar visual media file from the PURSUE archive" loading="lazy">
+  <img src="/blog-assets/nasa-uap-vm1-apollo-12-1969.jpg" alt="Apollo 12 lunar visual media file from the PURSUE archive" width="1400" height="1464" loading="lazy">
   <figcaption>NASA-UAP-VM1 is one of the Apollo 12 visual media files. Open the source image, then inspect shadows, horizon line, sky region, and frame edges separately.</figcaption>
 </figure>
 
@@ -52,11 +52,11 @@ The stack lets you ask whether the visual record, voice record, and post-mission
 
 <div class="intel-gallery">
   <figure>
-    <img src="/blog-assets/nasa-uap-vm2-apollo-12-1969.jpg" alt="Apollo 12 visual media VM2 from PURSUE" loading="lazy">
+    <img src="/blog-assets/nasa-uap-vm2-apollo-12-1969.jpg" alt="Apollo 12 visual media VM2 from PURSUE" width="1400" height="1464" loading="lazy">
     <figcaption>VM2: useful for comparing horizon placement, scan quality, and surface texture against VM1.</figcaption>
   </figure>
   <figure>
-    <img src="/blog-assets/nasa-uap-vm3-apollo-12-1969.jpg" alt="Apollo 12 visual media VM3 from PURSUE" loading="lazy">
+    <img src="/blog-assets/nasa-uap-vm3-apollo-12-1969.jpg" alt="Apollo 12 visual media VM3 from PURSUE" width="1400" height="1464" loading="lazy">
     <figcaption>VM3: inspect bright points and dark sky regions only after checking frame grain and exposure behavior.</figcaption>
   </figure>
 </div>
@@ -110,7 +110,7 @@ This is where a UFO enthusiast can do better work than a casual viewer. Most wea
 If VM1 and VM2 share similar lighting, compare them before drawing conclusions. If a bright feature appears only in one frame, note it but do not treat it as solved. If a feature persists across different angles, then it becomes more interesting.
 
 <figure>
-  <img src="/blog-assets/nasa-uap-vm6-apollo-17-1972.jpg" alt="Apollo 17 visual media VM6 from PURSUE" loading="lazy">
+  <img src="/blog-assets/nasa-uap-vm6-apollo-17-1972.jpg" alt="Apollo 17 visual media VM6 from PURSUE" width="1400" height="1464" loading="lazy">
   <figcaption>VM6 adds an Apollo 17 comparison point. Cross-mission comparison is useful because the mission, year, and visual context change.</figcaption>
 </figure>
 

@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { documents } from '../../data/documents';
 import { AGENCY_INFO, CATEGORY_INFO } from '../../data/types';
+import type { DeclassifiedDocument } from '../../data/types';
 import { ARCHIVE_SOURCE_URL, fileThumbnailUrl, fileUrl, makeArchiveDatasetSchema } from '../../config';
 import { isThinDocument, isUndatedRecord } from '../../data/seo';
 import { getRecordEvidence, LABEL_INFO } from '../../data/evidence';
@@ -58,6 +59,7 @@ const fallbackRelated = documents
   .slice(0, 6);
 const relatedDocs = [...relatedFromIds, ...fallbackRelated]
   .filter((candidate, index, array) => candidate && array.findIndex(item => item?.id === candidate.id) === index)
+  .filter((candidate): candidate is DeclassifiedDocument => Boolean(candidate))
   .slice(0, 6);
 
 function formatBytes(bytes: number): string {
@@ -128,7 +130,7 @@ const schema = {
     '@type': 'GovernmentOrganization',
     name: agencyInfo.fullName,
   },
-  isPartOf: makeArchiveDatasetSchema(Astro.site),
+  isPartOf: makeArchiveDatasetSchema(Astro.site!),
   associatedMedia: doc.files.map(mediaSchema),
 };
 ---
@@ -235,6 +237,7 @@ const schema = {
                     <img
                       src={fileHref(file)}
                       alt={`${doc.title} source image ${i + 1}`}
+                      width="1200" height="900"
                       class="w-full h-auto max-h-[80vh] object-contain bg-space-900"
                       loading="lazy"
                     />
@@ -414,7 +417,7 @@ const schema = {
           <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Related Records</h2>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-          {relatedDocs.map((related: any) => (
+          {relatedDocs.map((related) => (
             <a href={`/documents/${related.slug}/`} class="doc-card p-4 group cursor-pointer">
               <span class={`badge ${AGENCY_INFO[related.agency].badgeClass} text-[8px] mb-3`}>{related.agency}</span>
               <h3 class="text-sm text-white group-hover:text-cyan-bright transition-colors line-clamp-2 font-medium">{related.title}</h3>

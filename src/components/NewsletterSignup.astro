@@ -1,48 +1,42 @@
 ---
-/**
- * "Release Alert" email signup box. Renders when either `NEWSLETTER.beehiivFormId`
- * (Beehiiv v3 inline embed) or `NEWSLETTER.action` (custom POST endpoint) is set
- * in `src/config.ts`.
- *
- * Placement: homepage (under the hero), `/tools/videos/`, and the end of blog posts.
- */
+/** Beehiiv's live embed remains primary; its own hosted form is the no-script/failure route. */
 import { NEWSLETTER } from '../config';
 
 interface Props {
-  /** Slightly different copy in article/tool context. */
   variant?: 'home' | 'article';
 }
 
 const { variant = 'home' } = Astro.props;
 const enabled = Boolean(NEWSLETTER.beehiivFormId || NEWSLETTER.action);
+const hostedFormUrl = NEWSLETTER.beehiivFormId
+  ? `https://subscribe-forms.beehiiv.com/v3/forms/${NEWSLETTER.beehiivFormId}`
+  : '';
 
-const copy =
-  variant === 'home'
-    ? 'Get an email the moment war.gov publishes a new PURSUE tranche — record counts, the three files worth reading first, and direct links. No hype, no spam.'
-    : 'The next PURSUE release will land in this archive within 48 hours. Get the first look by email — highlights and direct file links, nothing else.';
+const copy = variant === 'home'
+  ? 'Get an email the moment war.gov publishes a new PURSUE tranche — record counts, the three files worth reading first, and direct links. No hype, no spam.'
+  : 'The next PURSUE release will land in this archive within 48 hours. Get the first look by email — highlights and direct file links, nothing else.';
 ---
 
 {enabled && (
   <section class="newsletter-signup" aria-label="Release Alert newsletter signup">
-    <div class="glass-panel p-6 md:p-8 text-center max-w-2xl mx-auto">
-      <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-cyan-bright/80 mb-2">
-        // Transmission list
-      </div>
-      <h2 class="font-display text-lg md:text-xl font-bold text-white uppercase tracking-wider mb-2">
-        Release Alert
-      </h2>
-      <p class="text-space-300 text-sm mb-5 max-w-md mx-auto">
-        {copy}
-      </p>
+    <div class="newsletter-signup__inner text-center">
+      <h2 class="newsletter-signup__heading">Release Alert</h2>
+      <p class="newsletter-signup__copy">{copy}</p>
 
       {NEWSLETTER.beehiivFormId ? (
-        <div class="max-w-md mx-auto overflow-hidden rounded">
-          <script
-            is:inline
-            async
-            src="https://subscribe-forms.beehiiv.com/v3/loader.js"
-            data-beehiiv-form={NEWSLETTER.beehiivFormId}
-          ></script>
+        <div class="max-w-md mx-auto">
+          <div class="beehiiv-embed">
+            <script
+              is:inline
+              async
+              src="https://subscribe-forms.beehiiv.com/v3/loader.js"
+              data-beehiiv-form={NEWSLETTER.beehiivFormId}
+            ></script>
+          </div>
+          <p class="newsletter-fallback">
+            The signup form is hosted by Beehiiv. If it does not appear here,
+            <a href={hostedFormUrl} target="_blank" rel="noopener">open the secure signup page</a>.
+          </p>
         </div>
       ) : (
         <form
@@ -56,26 +50,16 @@ const copy =
             <input type="hidden" name={name} value={value} />
           ))}
           <label class="sr-only" for="newsletter-email">Email address</label>
-          <input
-            id="newsletter-email"
-            type="email"
-            name="email"
-            required
-            placeholder="you@example.com"
-            class="flex-1 px-4 py-2.5 bg-space-900/80 border border-space-700 rounded font-mono text-sm text-white placeholder:text-space-500 focus:outline-none focus:border-cyan-bright/60 focus:ring-1 focus:ring-cyan-bright/40"
-          />
-          <button
-            type="submit"
-            class="px-6 py-2.5 bg-cyan-glow/95 hover:bg-cyan-bright text-space-950 font-mono font-bold text-xs tracking-wider uppercase rounded transition-all hover:shadow-lg hover:shadow-cyan-glow/25"
-          >
-            Subscribe →
-          </button>
+          <input id="newsletter-email" type="email" name="email" required placeholder="you@example.com" class="archive-control flex-1 px-4" />
+          <button type="submit" class="archive-search__submit rounded-sm px-6">Subscribe</button>
         </form>
       )}
 
-      <p class="text-space-500 text-[10px] font-mono mt-3">
-        One email per release. Unsubscribe anytime.
-      </p>
+      <p class="mt-3 text-xs text-space-400">One email per release. Unsubscribe anytime.</p>
     </div>
   </section>
 )}
+
+<style>
+  .beehiiv-embed :global(iframe) { height: 190px !important; max-height: 190px; }
+</style>
