@@ -11,6 +11,15 @@ interface SearchDoc {
   release?: string;
 }
 
+interface UnifiedHit {
+  url: string;
+  title: string;
+  badge: string;
+  badgeColor: string;
+  meta: string;
+  excerptHtml?: string;
+}
+
 interface Props {
   documents?: SearchDoc[];
   indexUrl?: string;
@@ -18,22 +27,62 @@ interface Props {
 }
 
 const AGENCY_COLORS: Record<string, string> = {
-  DOW: '#d0ae6d', FBI: '#b3d2c7', NASA: '#9fc4b8', DOS: '#c8cec2', NARA: '#b3d2c7', CIA: '#e2a08e', ODNI: '#9fc4b8', DOE: '#d0ae6d', OTHER: '#a7b0a6',
+  DOW: '#d0ae6d',
+  FBI: '#b3d2c7',
+  NASA: '#9fc4b8',
+  DOS: '#c8cec2',
+  NARA: '#b3d2c7',
+  CIA: '#e2a08e',
+  ODNI: '#9fc4b8',
+  DOE: '#d0ae6d',
+  FAA: '#9fc4b8',
+  LLE: '#c8cec2',
+  OTHER: '#a7b0a6',
 };
 
 let cachedDocs: SearchDoc[] | null = null;
 let inflightFetch: Promise<SearchDoc[]> | null = null;
+let pagefindApi: any | null = null;
+let pagefindFailed = false;
+let pagefindPromise: Promise<any | null> | null = null;
+
+async function loadPagefind(): Promise<any | null> {
+  if (pagefindApi) return pagefindApi;
+  if (pagefindFailed || typeof window === 'undefined') return null;
+  if (!pagefindPromise) {
+    pagefindPromise = (async () => {
+      try {
+        // Dynamic runtime import so Vite/Astro dev server never fails before dist/pagefind exists
+        const importer = new Function('return import("/pagefind/pagefind.js")');
+        const pf = await importer();
+        if (pf && typeof pf.init === 'function') {
+          await pf.init();
+        }
+        pagefindApi = pf;
+        return pf;
+      } catch {
+        pagefindFailed = true;
+        return null;
+      }
+    })();
+  }
+  return pagefindPromise;
+}
 
 export default function SearchBar({ documents, indexUrl = '/search-index.json', suggestedQueries = [] }: Props) {
   const [loadedDocs, setLoadedDocs] = useState<SearchDoc[]>(() => documents ?? cachedDocs ?? []);
+  const [pfHits, setPfHits] = useState<UnifiedHit[] | null>(null);
+  const [usingPagefind, setUsingPagefind] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [query, setQuery] = useState('');
   const [isOpen, setIsOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const hasRequestedRef = useRef(false);
+  const searchSeqRef = useRef(0);
+  const lastCompositionEndRef = useRef<number | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  const ensureIndexLoaded = useCallback(() => {
+  const ensureFallbackLoaded = useCallback(() => {
     if (documents || cachedDocs || hasRequestedRef.current) return;
     hasRequestedRef.current = true;
     setIsLoading(true);
@@ -56,37 +105,115 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
     });
   }, [documents, indexUrl]);
 
+  const runSearch = useCallback(
+    async (rawQuery: string) => {
+      const trimmed = rawQuery.trim();
+      if (trimmed.length < 2) {
+        setPfHits(null);
+        return;
+      }
+      const seq = ++searchSeqRef.current;
+      setIsLoading(true);
+
+      const pf = await loadPagefind();
+      if (pf && typeof pf.search === 'function') {
+        try {
+          const response = await pf.search(trimmed);
+          if (seq !== searchSeqRef.current) return;
+          setUsingPagefind(true);
+          const topSlice = (response?.results || []).slice(0, 8);
+          const hydrated = await Promise.all(topSlice.map((r: any) => r.data()));
+          if (seq !== searchSeqRef.current) return;
+
+          const mapped: UnifiedHit[] = hydrated.map((item: any) => {
+            const agency = item.meta?.agency || item.filters?.agency?.[0] || '';
+            const typeLabel = item.filters?.type?.[0] || 'Record';
+            const release = item.meta?.release || item.filters?.release?.[0] || '';
+            const year = item.meta?.year || '';
+            const badge = agency || (typeLabel === 'Analysis' ? 'BLOG' : typeLabel === 'Research Tool' ? 'TOOL' : typeLabel === 'Case File' ? 'CASE' : 'DOC');
+            const badgeColor = AGENCY_COLORS[badge] || '#9fc4b8';
+            const metaParts = [typeLabel, release, year].filter(Boolean);
+
+            return {
+              url: item.url,
+              title: (item.meta?.title || 'Archive Entry').replace(/\s*\|\s*UFO Declassified\s*$/i, ''),
+              badge,
+              badgeColor,
+              meta: metaParts.join(' · '),
+              excerptHtml: item.excerpt || '',
+            };
+          });
+          setPfHits(mapped);
+          setIsLoading(false);
+          return;
+        } catch {
+          // Fall back cleanly to metadata index
+        }
+      }
+
+      ensureFallbackLoaded();
+      setIsLoading(false);
+    },
+    [ensureFallbackLoaded]
+  );
+
   const activeDocs = documents ?? loadedDocs;
-  const results = useMemo(() => {
-    if (!query || query.length < 2) return [];
-    const q = query.toLowerCase();
+  const fallbackHits = useMemo<UnifiedHit[]>(() => {
+    if (!query || query.trim().length < 2) return [];
+    const q = query.trim().toLowerCase();
     return activeDocs
-      .filter(d =>
-        d.title.toLowerCase().includes(q) ||
-        d.agency.toLowerCase().includes(q) ||
-        d.category.toLowerCase().includes(q) ||
-        d.summary.toLowerCase().includes(q) ||
-        (d.release && d.release.toLowerCase().includes(q)) ||
-        (d.location && d.location.toLowerCase().includes(q)) ||
-        String(d.year).includes(q)
+      .filter(
+        d =>
+          d.title.toLowerCase().includes(q) ||
+          d.agency.toLowerCase().includes(q) ||
+          d.category.toLowerCase().includes(q) ||
+          d.summary.toLowerCase().includes(q) ||
+          (d.release && d.release.toLowerCase().includes(q)) ||
+          (d.location && d.location.toLowerCase().includes(q)) ||
+          String(d.year).includes(q)
       )
-      .slice(0, 8);
+      .slice(0, 8)
+      .map(doc => ({
+        url: `/documents/${doc.slug}/`,
+        title: doc.title,
+        badge: doc.agency,
+        badgeColor: AGENCY_COLORS[doc.agency] || '#a7b0a6',
+        meta: [doc.release, doc.category.replace(/-/g, ' '), doc.location, String(doc.year)].filter(Boolean).join(' · '),
+      }));
   }, [query, activeDocs]);
 
+  const results = pfHits ?? fallbackHits;
+
   const handleFocus = useCallback(() => {
-    ensureIndexLoaded();
+    loadPagefind().then(pf => {
+      if (pf) setUsingPagefind(true);
+      else ensureFallbackLoaded();
+    });
     setIsOpen(true);
-  }, [ensureIndexLoaded]);
+  }, [ensureFallbackLoaded]);
+
   const handleBlur = useCallback(() => setTimeout(() => setIsOpen(false), 200), []);
-  const handleSuggestion = useCallback((term: string) => {
-    ensureIndexLoaded();
-    setQuery(term);
-    setActiveIndex(-1);
-    setIsOpen(true);
-    inputRef.current?.focus();
-  }, [ensureIndexLoaded]);
+
+  const handleSuggestion = useCallback(
+    (term: string) => {
+      setQuery(term);
+      setActiveIndex(-1);
+      setIsOpen(true);
+      runSearch(term);
+      inputRef.current?.focus();
+    },
+    [runSearch]
+  );
 
   const handleKeys = (event: React.KeyboardEvent<HTMLInputElement>) => {
+    // IME-safe guard (Modern Web Guidance: ime-safe-enter-submit, including Safari timing & keyCode 229 fallback)
+    if (
+      event.nativeEvent.isComposing ||
+      (event as any).keyCode === 229 ||
+      (lastCompositionEndRef.current !== null && Math.abs(event.timeStamp - lastCompositionEndRef.current) < 50)
+    ) {
+      return;
+    }
     if (event.key === 'Escape') {
       setIsOpen(false);
       setActiveIndex(-1);
@@ -100,14 +227,16 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
     }
     if (event.key === 'Enter' && activeIndex >= 0 && results[activeIndex]) {
       event.preventDefault();
-      window.location.assign(`/documents/${results[activeIndex].slug}/`);
+      window.location.assign(results[activeIndex].url);
     }
   };
 
   return (
-    <div className="archive-search relative w-full" id="search-component">
-      <form action="/documents/" method="get" role="search">
-        <label htmlFor="search-input" className="archive-search__label">Search the public archive</label>
+    <search className="archive-search relative w-full" id="search-component">
+      <form action="/documents/" method="get">
+        <label htmlFor="search-input" className="archive-search__label">
+          Search full-text PDFs, audio transcripts &amp; archive records
+        </label>
         <div className="archive-search__row">
           <div className="relative min-w-0">
             <input
@@ -115,16 +244,20 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
               type="search"
               name="q"
               value={query}
+              onCompositionEnd={e => {
+                lastCompositionEndRef.current = e.timeStamp;
+              }}
               onChange={e => {
-                ensureIndexLoaded();
-                setQuery(e.target.value);
+                const val = e.target.value;
+                setQuery(val);
                 setActiveIndex(-1);
                 setIsOpen(true);
+                runSearch(val);
               }}
               onFocus={handleFocus}
               onBlur={handleBlur}
               onKeyDown={handleKeys}
-              placeholder="Title, agency, location, year or record ID"
+              placeholder="Search inside 300 PDFs, audio transcripts, IDs, agencies, or cases…"
               autoComplete="off"
               autoCorrect="off"
               autoCapitalize="none"
@@ -132,9 +265,8 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
               className="archive-search__input"
               id="search-input"
               role="combobox"
-              aria-label="Search the UFO document archive"
               aria-autocomplete="list"
-              aria-expanded={isOpen}
+              aria-expanded={isOpen && results.length > 0}
               aria-controls="archive-search-results"
               aria-activedescendant={activeIndex >= 0 ? `search-result-${activeIndex}` : undefined}
               aria-describedby="archive-search-hint"
@@ -142,7 +274,12 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
             {query && (
               <button
                 type="button"
-                onClick={() => { setQuery(''); setActiveIndex(-1); inputRef.current?.focus(); }}
+                onClick={() => {
+                  setQuery('');
+                  setPfHits(null);
+                  setActiveIndex(-1);
+                  inputRef.current?.focus();
+                }}
                 className="archive-search__clear"
                 aria-label="Clear search"
               >
@@ -150,13 +287,15 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
               </button>
             )}
           </div>
-          <button type="submit" className="archive-search__submit">Search records</button>
+          <button type="submit" className="archive-search__submit">
+            Search archive
+          </button>
         </div>
       </form>
 
       {suggestedQueries.length > 0 && (!query || query.length < 2) && (
         <div className="archive-search__suggestions" id="archive-search-hint">
-          <span>Try</span>
+          <span>Try full-text</span>
           {suggestedQueries.map(term => (
             <button
               type="button"
@@ -170,41 +309,50 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
         </div>
       )}
 
-      <div id="archive-search-results" role="listbox" aria-label="Matching archive records" className="archive-search__results">
-        {isOpen && results.map((doc, i) => (
-          <a
-            key={doc.slug}
-            href={`/documents/${doc.slug}/`}
-            role="option"
-            aria-selected={activeIndex === i}
-            className="archive-search__result"
-            id={`search-result-${i}`}
-            data-active={activeIndex === i || undefined}
-            onMouseEnter={() => setActiveIndex(i)}
-          >
-            <span
-              className="archive-search__agency"
-              style={{
-                color: AGENCY_COLORS[doc.agency] || '#a7b0a6',
-                borderColor: `${AGENCY_COLORS[doc.agency] || '#a7b0a6'}70`,
-              }}
+      <div id="archive-search-results" role="listbox" aria-label="Matching archive entries" className="archive-search__results">
+        {isOpen &&
+          results.map((hit, i) => (
+            <a
+              key={hit.url}
+              href={hit.url}
+              role="option"
+              aria-selected={activeIndex === i}
+              className="archive-search__result"
+              id={`search-result-${i}`}
+              data-active={activeIndex === i || undefined}
+              onMouseEnter={() => setActiveIndex(i)}
             >
-              {doc.agency}
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="archive-search__result-title">{doc.title}</span>
-              <span className="archive-search__result-meta">
-                {doc.release ? `${doc.release} · ` : ''}{doc.category.replace(/-/g, ' ')} {doc.location ? `· ${doc.location}` : ''} · {doc.year}
+              <span
+                className="archive-search__agency"
+                style={{
+                  color: hit.badgeColor,
+                  borderColor: `${hit.badgeColor}70`,
+                }}
+              >
+                {hit.badge}
               </span>
-            </span>
-          </a>
-        ))}
+              <span className="min-w-0 flex-1">
+                <span className="archive-search__result-title">{hit.title}</span>
+                <span className="archive-search__result-meta">{hit.meta}</span>
+                {hit.excerptHtml && (
+                  <span
+                    className="block text-xs text-space-300 mt-1 line-clamp-2 leading-snug [&_mark]:bg-amber-glow/25 [&_mark]:text-amber-bright [&_mark]:px-0.5 [&_mark]:rounded-xs"
+                    dangerouslySetInnerHTML={{ __html: hit.excerptHtml }}
+                  />
+                )}
+              </span>
+            </a>
+          ))}
       </div>
 
       <div className="archive-search__status" role="status" aria-live="polite">
-        {isOpen && query.length >= 2 && isLoading && results.length === 0 && 'Loading archive index…'}
-        {isOpen && query.length >= 2 && !isLoading && results.length === 0 && `No records match “${query}”. Try an agency, year, or broader term.`}
+        {isOpen && query.trim().length >= 2 && isLoading && results.length === 0 && 'Searching full-text OCR & transcript index…'}
+        {isOpen &&
+          query.trim().length >= 2 &&
+          !isLoading &&
+          results.length === 0 &&
+          `No ${usingPagefind ? 'full-text or metadata' : 'metadata'} entries match “${query}”.`}
       </div>
-    </div>
+    </search>
   );
 }

@@ -4,6 +4,7 @@ import { documents, getAllYears } from '../../data/documents';
 import { AGENCY_INFO, CATEGORY_INFO } from '../../data/types';
 import { archiveTopics } from '../../data/topics';
 import { fileThumbnailUrl } from '../../config';
+import { getArchiveExtractionStats, getExtractedText } from '../../data/extractedTexts';
 
 const releaseLabel = (doc: any) => doc.releaseLabel || 'Release 01';
 const allReleases = [...new Set(documents.map(releaseLabel))];
@@ -16,6 +17,7 @@ const totalFiles = documents.reduce((sum, doc) => sum + doc.files.length, 0);
 const videoCount = documents.filter(doc => doc.files.some(file => file.type === 'video')).length;
 const audioCount = documents.filter(doc => doc.files.some(file => file.type === 'audio')).length;
 const imageCount = documents.filter(doc => doc.files.some(file => file.type === 'image')).length;
+const textStats = getArchiveExtractionStats();
 
 function documentPreviewUrl(doc: any): string | undefined {
   const imageFile = doc.files.find((file: any) => file.type === 'image');
@@ -38,13 +40,13 @@ function fileIconClass(type: string): string {
   return 'file-icon-image';
 }
 ---
-<BaseLayout title="Document Database" description="Search and filter Release 01 through Release 09 declassified UAP/UFO records in the PURSUE archive by agency, category, file type, release, year, title, location, and summary.">
+<BaseLayout title="Document Database" description="Full-text search and filter across 475 declassified UAP/UFO records, PDF OCR transcripts, and 11 archival audio recordings from PURSUE Releases 01–09.">
   <section class="container-narrow py-12">
     <div class="mb-8">
       <span class="stamp-declassified mb-4">PURSUE ARCHIVE</span>
       <h1 class="font-display text-2xl md:text-3xl font-bold text-white mt-4 mb-3 uppercase tracking-wider">Document Database</h1>
       <p class="max-w-3xl text-space-100 text-sm leading-relaxed">
-        The Document Database contains {documents.length} searchable records and {totalFiles} files from PURSUE Release 01 through Release 09. Use the controls below to narrow the archive by release, source agency, category, file type, year, title, location, or summary text.
+        The Document Database indexes {documents.length} records and {totalFiles} official files across PURSUE Release 01 through Release 09—now enhanced with full-text search across {textStats.totalRecordsWithText} extracted PDF OCR transcripts and timestamped archival audio recordings ({textStats.totalWords.toLocaleString()} searchable words).
       </p>
     </div>
 
@@ -54,8 +56,8 @@ function fileIconClass(type: string): string {
         <div class="mt-2 font-display text-lg font-bold text-white">{documents.length}</div>
       </div>
       <div class="bg-space-900/95 p-5">
-        <div class="text-[10px] font-mono uppercase tracking-[0.22em] text-space-300">Files</div>
-        <div class="mt-2 font-display text-lg font-bold text-white">{totalFiles}</div>
+        <div class="text-[10px] font-mono uppercase tracking-[0.22em] text-space-300">Full-Text OCR &amp; Audio</div>
+        <div class="mt-2 font-display text-lg font-bold text-amber-bright">{textStats.totalRecordsWithText} records</div>
       </div>
       <div class="bg-space-900/95 p-5">
         <div class="text-[10px] font-mono uppercase tracking-[0.22em] text-space-300">Media</div>
@@ -69,55 +71,65 @@ function fileIconClass(type: string): string {
 
     <div class="mb-8 flex flex-wrap items-center gap-2 text-[11px] font-mono">
       <span class="text-space-400 uppercase tracking-wider mr-1">Guided Reading:</span>
+      <a href="/tools/sky-check/" class="rounded border border-amber-glow/40 bg-amber-glow/10 px-2.5 py-1 text-amber-bright hover:border-amber-bright transition-colors">What Did I See? Sky-Check</a>
       <a href="/topics/triangular-uap-case-file/" class="rounded border border-cyan-glow/25 bg-space-900/70 px-2.5 py-1 text-cyan-bright hover:border-cyan-bright transition-colors">Triangular UAP Case File</a>
       <a href="/topics/tremonton-utah-ufo-film-1952/" class="rounded border border-cyan-glow/25 bg-space-900/70 px-2.5 py-1 text-cyan-bright hover:border-cyan-bright transition-colors">1952 Tremonton Film</a>
       <a href="/topics/green-fireballs-sandia-1948-1951/" class="rounded border border-cyan-glow/25 bg-space-900/70 px-2.5 py-1 text-cyan-bright hover:border-cyan-bright transition-colors">Green Fireballs &amp; Sandia</a>
       <a href="/blog/war-gov-ufo-release-09-first-look/" class="rounded border border-space-700/70 bg-space-900/70 px-2.5 py-1 text-space-200 hover:border-cyan-glow/50 hover:text-white transition-colors">Release 09 First Look</a>
       <a href="/blog/war-gov-ufo-release-08-first-look/" class="rounded border border-space-700/70 bg-space-900/70 px-2.5 py-1 text-space-200 hover:border-cyan-glow/50 hover:text-white transition-colors">Release 08 First Look</a>
-      <a href="/blog/war-gov-ufo-release-07-first-look/" class="rounded border border-space-700/70 bg-space-900/70 px-2.5 py-1 text-space-200 hover:border-cyan-glow/50 hover:text-white transition-colors">Release 07 First Look</a>
-      <a href="/blog/war-gov-ufo-release-06-first-look/" class="rounded border border-space-700/70 bg-space-900/70 px-2.5 py-1 text-space-200 hover:border-cyan-glow/50 hover:text-white transition-colors">Release 06 First Look</a>
       <a href="/blog/war-gov-ufo-complete-guide/" class="rounded border border-space-700/70 bg-space-900/70 px-2.5 py-1 text-space-200 hover:border-cyan-glow/50 hover:text-white transition-colors">PURSUE Complete Guide</a>
     </div>
 
-    <div class="glass-panel p-5 mb-8" id="filter-bar">
+    <search class="glass-panel p-5 mb-8 block" id="filter-bar">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-3">
-        <label class="lg:col-span-2">
-          <span class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Search</span>
-          <input id="doc-search" type="search" placeholder="Title, agency, location, year, summary..." class="archive-control w-full rounded border border-cyan-glow/25 bg-space-950/80 px-4 py-3 text-sm text-white placeholder:text-space-300 focus:border-cyan-bright focus:outline-none" />
-        </label>
+        <div class="lg:col-span-2">
+          <label for="doc-search" class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">
+            Full-Text &amp; Metadata Search
+          </label>
+          <input
+            id="doc-search"
+            type="search"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+            placeholder="Search inside PDF OCR, audio transcripts, IDs, or titles…"
+            class="archive-control w-full rounded border border-cyan-glow/25 bg-space-950/80 px-4 py-3 text-sm text-white placeholder:text-space-300 focus:border-cyan-bright focus:outline-none"
+          />
+        </div>
 
-        <label>
-          <span class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Release</span>
+        <div>
+          <label for="filter-release" class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Release</label>
           <select id="filter-release" class="archive-control w-full rounded border border-cyan-glow/25 bg-space-950/80 px-3 py-3 text-sm text-white focus:border-cyan-bright focus:outline-none">
             <option value="">All releases</option>
             {allReleases.map(release => (
               <option value={release}>{release} ({documents.filter(doc => releaseLabel(doc) === release).length})</option>
             ))}
           </select>
-        </label>
+        </div>
 
-        <label>
-          <span class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Agency</span>
+        <div>
+          <label for="filter-agency" class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Agency</label>
           <select id="filter-agency" class="archive-control w-full rounded border border-cyan-glow/25 bg-space-950/80 px-3 py-3 text-sm text-white focus:border-cyan-bright focus:outline-none">
             <option value="">All agencies</option>
             {allAgencies.map(agency => (
               <option value={agency}>{AGENCY_INFO[agency].name} ({documents.filter(doc => doc.agency === agency).length})</option>
             ))}
           </select>
-        </label>
+        </div>
 
-        <label>
-          <span class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Category</span>
+        <div>
+          <label for="filter-category" class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Category</label>
           <select id="filter-category" class="archive-control w-full rounded border border-cyan-glow/25 bg-space-950/80 px-3 py-3 text-sm text-white focus:border-cyan-bright focus:outline-none">
             <option value="">All categories</option>
             {allCategories.map(category => (
               <option value={category}>{CATEGORY_INFO[category]?.label}</option>
             ))}
           </select>
-        </label>
+        </div>
 
-        <label>
-          <span class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">File Type</span>
+        <div>
+          <label for="filter-filetype" class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">File Type</label>
           <select id="filter-filetype" class="archive-control w-full rounded border border-cyan-glow/25 bg-space-950/80 px-3 py-3 text-sm text-white focus:border-cyan-bright focus:outline-none">
             <option value="">All file types</option>
             <option value="image">Images</option>
@@ -125,17 +137,17 @@ function fileIconClass(type: string): string {
             <option value="audio">Audio</option>
             <option value="pdf">PDFs</option>
           </select>
-        </label>
+        </div>
 
         <div>
-          <label id="year-filter-label" for="filter-year" class="block text-xs text-space-300 mb-2">Year</label>
+          <label id="year-filter-label" for="filter-year" class="block text-[10px] font-mono uppercase tracking-[0.2em] text-space-300 mb-2">Year</label>
           <select id="filter-year" class="archive-control w-full px-3">
             <option value="">All years</option>
             {allYears.map(year => (
               <option value={year}>{year}</option>
             ))}
           </select>
-          <input id="filter-year-input" type="text" inputmode="numeric" list="archive-years" placeholder="Type a year" autocomplete="off" aria-label="Type a year" aria-describedby="year-filter-hint" class="archive-control w-full px-3" hidden />
+          <input id="filter-year-input" type="text" inputmode="numeric" list="archive-years" placeholder="Type a year" autocomplete="off" aria-describedby="year-filter-hint" class="archive-control w-full px-3" hidden />
           <datalist id="archive-years">
             {allYears.map(year => <option value={year} />)}
           </datalist>
@@ -151,7 +163,7 @@ function fileIconClass(type: string): string {
           <span id="filter-feedback" role="status" class="self-center text-xs text-space-300"></span>
         </div>
       </div>
-    </div>
+    </search>
 
     <div class="mb-10">
       <div class="section-header">
@@ -168,7 +180,7 @@ function fileIconClass(type: string): string {
 
     <div id="no-results" class="hidden glass-panel p-8 mb-8 text-center">
       <h2 class="font-display text-lg font-bold text-white uppercase tracking-wider">No Matching Records</h2>
-      <p class="mt-3 text-sm text-space-100">Try clearing one filter, searching a broader term such as FBI or Apollo, or opening a research topic guide.</p>
+      <p class="mt-3 text-sm text-space-100">Try clearing one filter, searching a broader phrase inside PDFs or audio transcripts, or opening a research topic guide.</p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="document-grid">
@@ -177,6 +189,7 @@ function fileIconClass(type: string): string {
         const release = releaseLabel(doc);
         const previewUrl = documentPreviewUrl(doc);
         const mainType = primaryFileType(doc);
+        const extracted = getExtractedText(doc.slug);
         const searchText = [
           doc.title,
           doc.summary,
@@ -197,6 +210,7 @@ function fileIconClass(type: string): string {
             style={`animation-delay: ${Math.min(i * 15, 300)}ms`}
             id={`doc-${doc.slug}`}
             data-document-card
+            data-slug={doc.slug}
             data-agency={doc.agency}
             data-release={release}
             data-category={doc.category}
@@ -215,8 +229,13 @@ function fileIconClass(type: string): string {
                   loading="lazy"
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-space-950/45 via-transparent to-transparent"></div>
-                <div class="absolute top-3 left-3">
+                <div class="absolute top-3 left-3 flex gap-1.5">
                   <span class={`badge ${AGENCY_INFO[doc.agency].badgeClass} text-[9px]`}>{doc.agency}</span>
+                  {extracted && (
+                    <span class="badge badge-amber text-[9px]">
+                      {extracted.kind === 'audio-transcript' ? 'TRANSCRIPT' : 'OCR'}
+                    </span>
+                  )}
                 </div>
                 {doc.files.some(f => f.type === 'video') && (
                   <div class="absolute inset-0 flex items-center justify-center">
@@ -229,8 +248,13 @@ function fileIconClass(type: string): string {
             ) : (
               <div class="relative overflow-hidden rounded-t aspect-video bg-space-900 scanlines flex items-center justify-center">
                 <span class={`file-icon ${fileIconClass(mainType)} text-[9px]`}>{mainType.toUpperCase().slice(0, 3)}</span>
-                <div class="absolute top-3 left-3">
+                <div class="absolute top-3 left-3 flex gap-1.5">
                   <span class={`badge ${AGENCY_INFO[doc.agency].badgeClass} text-[9px]`}>{doc.agency}</span>
+                  {extracted && (
+                    <span class="badge badge-amber text-[9px]">
+                      {extracted.kind === 'audio-transcript' ? 'TRANSCRIPT' : 'OCR'}
+                    </span>
+                  )}
                 </div>
               </div>
             )}
@@ -238,7 +262,12 @@ function fileIconClass(type: string): string {
               <h3 class="font-semibold text-white text-sm leading-snug mb-2 group-hover:text-cyan-bright transition-colors line-clamp-2">
                 {doc.title}
               </h3>
-              <p class="text-xs leading-relaxed text-space-200 line-clamp-3">{doc.summary}</p>
+              <p class="text-xs leading-relaxed text-space-200 line-clamp-3" data-card-summary>{doc.summary}</p>
+              <div
+                data-pagefind-snippet
+                hidden
+                class="mt-2 rounded border border-amber-glow/30 bg-space-950/85 p-2 text-xs text-space-200 leading-snug [&_mark]:bg-amber-glow/25 [&_mark]:text-amber-bright [&_mark]:px-0.5"
+              ></div>
               <div class="flex flex-wrap items-center gap-2 text-[10px] text-space-300 font-mono mt-3">
                 <span>{release}</span>
                 <span>{CATEGORY_INFO[doc.category]?.label}</span>
@@ -252,7 +281,9 @@ function fileIconClass(type: string): string {
                   {doc.files.some(f => f.type === 'pdf') && <span class="file-icon file-icon-pdf text-[8px]">PDF</span>}
                   {doc.files.some(f => f.type === 'image') && <span class="file-icon file-icon-image text-[8px]">IMG</span>}
                 </div>
-                <span class="text-[10px] font-mono text-space-300">{doc.files.length} file{doc.files.length > 1 ? 's' : ''}</span>
+                <span class="text-[10px] font-mono text-space-300">
+                  {extracted ? `${extracted.totalWords.toLocaleString()} words · ` : ''}{doc.files.length} file{doc.files.length > 1 ? 's' : ''}
+                </span>
               </div>
             </div>
           </a>
@@ -278,7 +309,26 @@ function fileIconClass(type: string): string {
     const noResults = document.getElementById('no-results');
     const cards = Array.from(document.querySelectorAll('[data-document-card]'));
 
-    function applyFilters() {
+    let pfInstance = null;
+    let pfUnavailable = false;
+    let fullTextExcerpts = new Map();
+    let activeSearchSeq = 0;
+
+    async function getPagefind() {
+      if (pfInstance) return pfInstance;
+      if (pfUnavailable) return null;
+      try {
+        const pf = await import('/pagefind/pagefind.js');
+        if (pf && typeof pf.init === 'function') await pf.init();
+        pfInstance = pf;
+        return pf;
+      } catch {
+        pfUnavailable = true;
+        return null;
+      }
+    }
+
+    function renderVisibleCards() {
       const term = searchInput.value.trim().toLowerCase();
       const release = releaseFilter.value;
       const agency = agencyFilter.value;
@@ -286,9 +336,13 @@ function fileIconClass(type: string): string {
       const fileType = fileTypeFilter.value;
       const year = yearInput.value.trim();
       let visible = 0;
+      let ocrOnlyMatches = 0;
 
       for (const card of cards) {
-        const matchesTerm = !term || card.dataset.search.includes(term);
+        const slug = card.dataset.slug;
+        const metaMatch = !term || card.dataset.search.includes(term);
+        const pfExcerpt = term.length >= 2 ? fullTextExcerpts.get(slug) : undefined;
+        const matchesTerm = metaMatch || Boolean(pfExcerpt);
         const matchesRelease = !release || card.dataset.release === release;
         const matchesAgency = !agency || card.dataset.agency === agency;
         const matchesCategory = !category || card.dataset.category === category;
@@ -296,12 +350,60 @@ function fileIconClass(type: string): string {
         const matchesYear = !year || card.dataset.year === year;
         const show = matchesTerm && matchesRelease && matchesAgency && matchesCategory && matchesFileType && matchesYear;
         card.classList.toggle('hidden', !show);
+
+        const snippetEl = card.querySelector('[data-pagefind-snippet]');
+        if (snippetEl) {
+          if (show && pfExcerpt) {
+            snippetEl.innerHTML = pfExcerpt;
+            snippetEl.hidden = false;
+            if (!metaMatch) ocrOnlyMatches += 1;
+          } else {
+            snippetEl.innerHTML = '';
+            snippetEl.hidden = true;
+          }
+        }
+
         if (show) visible += 1;
       }
 
-      countLabel.textContent = `Showing ${visible} of ${cards.length} records`;
+      const suffix = ocrOnlyMatches > 0 ? ` (including ${ocrOnlyMatches} matched inside PDF OCR / audio transcripts)` : '';
+      countLabel.textContent = `Showing ${visible} of ${cards.length} records${suffix}`;
       noResults.classList.toggle('hidden', visible !== 0);
       syncFilterUrl();
+    }
+
+    async function applyFilters() {
+      const rawTerm = searchInput.value.trim();
+      const seq = ++activeSearchSeq;
+      if (rawTerm.length < 2) {
+        fullTextExcerpts.clear();
+        renderVisibleCards();
+        return;
+      }
+
+      renderVisibleCards();
+
+      const pf = await getPagefind();
+      if (!pf || seq !== activeSearchSeq) return;
+      try {
+        const res = await pf.search(rawTerm, { filters: { type: 'Document' } });
+        if (seq !== activeSearchSeq) return;
+        const top = (res?.results || []).slice(0, 60);
+        const dataList = await Promise.all(top.map(r => r.data()));
+        if (seq !== activeSearchSeq) return;
+
+        const nextMap = new Map();
+        for (const item of dataList) {
+          const m = (item.url || '').match(/\/documents\/([^/]+)\/?/);
+          if (m && m[1] && item.excerpt) {
+            nextMap.set(m[1], item.excerpt);
+          }
+        }
+        fullTextExcerpts = nextMap;
+        renderVisibleCards();
+      } catch {
+        // Keep metadata filter state intact
+      }
     }
 
     function syncFilterUrl() {
@@ -359,6 +461,7 @@ function fileIconClass(type: string): string {
       fileTypeFilter.value = '';
       yearInput.value = '';
       filterFeedback.textContent = '';
+      fullTextExcerpts.clear();
       applyFilters();
       searchInput.focus();
     });

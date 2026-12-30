@@ -33,6 +33,9 @@ export default defineConfig({
 
   vite: {
     plugins: [tailwindcss()],
+    worker: {
+      format: 'es',
+    },
   },
 
   // Use Cloudflare adapter for deployment

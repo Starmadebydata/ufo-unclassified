@@ -355,7 +355,11 @@ function fileIconClass(type: string): string {
 <BaseLayout title={topic.title} description={topic.description}>
   <script type="application/ld+json" set:html={JSON.stringify(topicSchema)} slot="head" />
 
-  <section class="container-narrow py-12">
+  <section
+    class="container-narrow py-12"
+    data-pagefind-body
+    data-pagefind-filter="type:Case File"
+  >
     <nav class="flex items-center gap-2 text-[10px] text-space-300 mb-6 font-mono tracking-wider uppercase">
       <a href="/" class="hover:text-cyan-bright transition-colors">Home</a>
       <span>/</span>

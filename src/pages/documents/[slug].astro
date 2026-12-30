@@ -9,6 +9,11 @@ import { isThinDocument, isUndatedRecord } from '../../data/seo';
 import { getRecordEvidence, LABEL_INFO } from '../../data/evidence';
 import { getCollection } from 'astro:content';
 import { getRelatedAnalysis } from '../../data/relatedAnalysis';
+import {
+  formatAudioDuration,
+  getExtractedText,
+  getExtractionMethodLabel,
+} from '../../data/extractedTexts';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -26,6 +31,8 @@ export async function getStaticPaths() {
 }
 
 const { doc, relatedAnalysis } = Astro.props;
+const extracted = getExtractedText(doc.slug);
+const isThin = isThinDocument(doc);
 const imageFiles = doc.files.filter((file: any) => file.type === 'image');
 const videoFiles = doc.files.filter((file: any) => file.type === 'video');
 const audioFiles = doc.files.filter((file: any) => file.type === 'audio');
@@ -41,6 +48,30 @@ const ogImage = previewFile ? fileThumbnailUrl(previewFile) || '/og-default.png'
 const citationDate = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date());
 const undated = isUndatedRecord(doc);
 const answerBlock = `${doc.title} is a declassified ${categoryInfo?.label || 'UAP document'} from ${agencyInfo.fullName}. The record is ${undated ? 'undated in the public release' : `dated ${doc.year}`}, was released in ${releaseLabel} on ${doc.dateReleased} under the PURSUE initiative, and contains ${doc.files.length} file${doc.files.length > 1 ? 's' : ''}${doc.location ? ` connected to ${doc.location.name}` : ''}.`;
+
+function splitLongSummary(text?: string): string[] {
+  if (!text) return [];
+  const trimmed = text.trim();
+  if (trimmed.split(/\s+/).length <= 125) return [trimmed];
+  const sentences = trimmed.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) || [trimmed];
+  const paragraphs: string[] = [];
+  let buf: string[] = [];
+  let count = 0;
+  for (const s of sentences) {
+    const w = s.trim().split(/\s+/).length;
+    if (count + w > 115 && buf.length > 0) {
+      paragraphs.push(buf.join(' ').trim());
+      buf = [s.trim()];
+      count = w;
+    } else {
+      buf.push(s.trim());
+      count += w;
+    }
+  }
+  if (buf.length > 0) paragraphs.push(buf.join(' ').trim());
+  return paragraphs;
+}
+const summaryParagraphs = splitLongSummary(doc.summary);
 const pageDescription = doc.summary || `Declassified ${categoryInfo?.label || 'document'} from ${agencyInfo.fullName}. Released ${doc.dateReleased} under PURSUE.${doc.location ? ` Location: ${doc.location.name}.` : ''}`;
 const generatedFindings = [
   `Source agency: ${agencyInfo.fullName}.`,
@@ -63,7 +94,7 @@ const relatedDocs = [...relatedFromIds, ...fallbackRelated]
   .slice(0, 6);
 
 function formatBytes(bytes: number): string {
-  if (!bytes || bytes <= 0) return 'External';
+  if (!bytes || bytes <= 0) return 'Official link';
   if (bytes < 1024) return bytes + ' B';
   if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
   return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
@@ -117,21 +148,35 @@ function mediaSchema(file: any) {
   };
 }
 
+const siteRoot = new URL('/', Astro.site).href;
 const schema = {
   '@context': 'https://schema.org',
-  '@type': 'CreativeWork',
-  name: doc.title,
-  description: doc.summary,
-  url: canonicalUrl,
-  datePublished: doc.dateReleased,
-  ...(undated ? {} : { temporalCoverage: String(doc.year) }),
-  genre: categoryInfo?.label,
-  provider: {
-    '@type': 'GovernmentOrganization',
-    name: agencyInfo.fullName,
-  },
-  isPartOf: makeArchiveDatasetSchema(Astro.site!),
-  associatedMedia: doc.files.map(mediaSchema),
+  '@graph': [
+    {
+      '@type': 'CreativeWork',
+      name: doc.title,
+      description: doc.summary || answerBlock,
+      url: canonicalUrl,
+      datePublished: doc.dateReleased,
+      ...(undated ? {} : { temporalCoverage: String(doc.year) }),
+      ...(extracted ? { wordCount: extracted.totalWords } : {}),
+      genre: categoryInfo?.label,
+      provider: {
+        '@type': 'GovernmentOrganization',
+        name: agencyInfo.fullName,
+      },
+      isPartOf: makeArchiveDatasetSchema(Astro.site!),
+      associatedMedia: doc.files.map(mediaSchema),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: siteRoot },
+        { '@type': 'ListItem', position: 2, name: 'Document Database', item: `${siteRoot}documents/` },
+        { '@type': 'ListItem', position: 3, name: doc.title, item: canonicalUrl },
+      ],
+    },
+  ],
 };
 ---
 <BaseLayout
@@ -139,18 +184,26 @@ const schema = {
   description={pageDescription}
   ogImage={ogImage}
   ogType="article"
-  noindex={isThinDocument(doc)}
+  noindex={isThin}
 >
-  <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
   <meta property="article:published_time" content={doc.dateReleased} slot="head" />
 
-  <article class="container-narrow py-12">
-    <nav class="flex items-center gap-2 text-xs text-space-300 mb-6 font-mono tracking-wider uppercase">
+  <article
+    class="container-narrow py-12"
+    data-pagefind-body
+    data-pagefind-filter={`type:Document`}
+    data-pagefind-meta={`agency:${doc.agency},release:${releaseLabel},year:${undated ? 'Undated' : doc.year}`}
+  >
+    <span hidden data-pagefind-filter={`agency:${doc.agency}`}>{doc.agency}</span>
+    <span hidden data-pagefind-filter={`release:${releaseLabel}`}>{releaseLabel}</span>
+
+    <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-space-300 mb-6 font-mono tracking-wider uppercase">
       <a href="/" class="hover:text-cyan-bright transition-colors">Home</a>
       <span>/</span>
       <a href="/documents/" class="hover:text-cyan-bright transition-colors">Documents</a>
       <span>/</span>
-      <span class="text-space-100 truncate max-w-[240px]">{doc.title}</span>
+      <span class="text-space-100 truncate max-w-[260px]">{doc.title}</span>
     </nav>
 
     <header class="mb-8">
@@ -158,26 +211,25 @@ const schema = {
         <span class={`badge ${agencyInfo.badgeClass}`}>{agencyInfo.name}</span>
         <span class="badge badge-cyan">{categoryInfo?.label}</span>
         <span class="stamp-declassified text-[9px]">{releaseLabel}</span>
+        {extracted && (
+          <span class="badge badge-amber">
+            {extracted.kind === 'audio-transcript'
+              ? `Audio Transcript · ${extracted.totalWords.toLocaleString()} words`
+              : `Searchable Text · ${extracted.totalWords.toLocaleString()} words`}
+          </span>
+        )}
       </div>
 
       <h1 class="font-display text-xl md:text-3xl font-bold text-white mb-4 leading-tight uppercase tracking-wide">{doc.title}</h1>
 
       <p class="max-w-4xl text-space-50 text-base leading-relaxed">{answerBlock}</p>
 
-      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px overflow-hidden rounded border border-cyan-glow/18 bg-cyan-glow/10">
-        {[
-          { label: 'Agency', value: agencyInfo.fullName, dateTime: undefined },
-          { label: 'Record Year', value: undated ? 'Undated' : doc.year, dateTime: undefined },
-          { label: 'Released', value: doc.dateReleased, dateTime: doc.dateReleased },
-          { label: 'Files', value: `${doc.files.length} total`, dateTime: undefined },
-        ].map(item => (
-          <div class="bg-space-900/95 p-5">
-            <div class="text-[11px] font-mono uppercase tracking-[0.22em] text-space-300">{item.label}</div>
-            <div class="mt-2 text-sm md:text-base font-semibold text-white">
-              {item.dateTime ? <time datetime={item.dateTime}>{item.value}</time> : item.value}
-            </div>
-          </div>
-        ))}
+      <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-space-300 font-mono">
+        <span>By <a href="/about/flynn-lin/">Flynn Lin</a> (<a href="/about/">UFO Declassified Editorial Desk</a>)</span>
+        <span>·</span>
+        <span>Released <time datetime={doc.dateReleased}>{releaseDateDisplay}</time></span>
+        <span>·</span>
+        <a href="/contact/">Report an OCR or metadata correction</a>
       </div>
 
       <div class="mt-5">
@@ -187,12 +239,73 @@ const schema = {
 
     <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-8">
       <div class="space-y-10">
-        <section class="glass-panel p-6 md:p-8">
+        {summaryParagraphs.length > 0 && (
+          <section class="glass-panel p-6 md:p-8">
+            <div class="section-header">
+              <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Archival Summary</h2>
+            </div>
+            <div class="space-y-3">
+              {summaryParagraphs.map(para => (
+                <p class="text-space-100 text-sm md:text-base leading-relaxed">{para}</p>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Structured Archival Fact Table (On-Page GEO + Forensic Metadata) */}
+        <section>
           <div class="section-header">
-            <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Citation-Ready Summary</h2>
+            <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Record Specification Sheet</h2>
           </div>
-          <p class="text-space-50 text-sm md:text-base leading-relaxed">{answerBlock}</p>
-          {doc.summary && <p class="mt-4 text-space-100 text-sm md:text-base leading-relaxed">{doc.summary}</p>}
+          <div class="doc-card p-5 overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs md:text-sm">
+              <tbody class="divide-y divide-space-800">
+                <tr>
+                  <th scope="row" class="py-2.5 pr-4 text-space-300 font-mono w-44">Source Agency</th>
+                  <td class="py-2.5 text-white font-semibold">{agencyInfo.fullName} ({doc.agency})</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2.5 pr-4 text-space-300 font-mono">Document / Event Year</th>
+                  <td class="py-2.5 text-white">{undated ? 'Undated in public release' : doc.year}</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2.5 pr-4 text-space-300 font-mono">PURSUE Tranche</th>
+                  <td class="py-2.5 text-white">{releaseLabel} (published <time datetime={doc.dateReleased}>{releaseDateDisplay}</time>)</td>
+                </tr>
+                {doc.location && (
+                  <tr>
+                    <th scope="row" class="py-2.5 pr-4 text-space-300 font-mono">Reported Geography</th>
+                    <td class="py-2.5 text-white">{doc.location.name} ({doc.location.region})</td>
+                  </tr>
+                )}
+                <tr>
+                  <th scope="row" class="py-2.5 pr-4 text-space-300 font-mono">Classification Stamp</th>
+                  <td class="py-2.5 text-red-stamp font-mono font-semibold">{doc.classification}</td>
+                </tr>
+                {extracted && (
+                  <>
+                    <tr>
+                      <th scope="row" class="py-2.5 pr-4 text-space-300 font-mono">Text Extraction</th>
+                      <td class="py-2.5 text-cyan-bright">
+                        {getExtractionMethodLabel(extracted.method)} ·{' '}
+                        {extracted.kind === 'audio-transcript'
+                          ? `${formatAudioDuration(extracted.durationSec)} (${extracted.totalWords.toLocaleString()} words)`
+                          : `${extracted.pages} ${extracted.pages === 1 ? 'page' : 'pages'} (${extracted.totalWords.toLocaleString()} words)`}
+                      </td>
+                    </tr>
+                    {extracted.redactionHits > 0 && (
+                      <tr>
+                        <th scope="row" class="py-2.5 pr-4 text-space-300 font-mono">FOIA / Redaction Cues</th>
+                        <td class="py-2.5 text-amber-bright">
+                          {extracted.redactionHits} exemption or redaction marker{extracted.redactionHits === 1 ? '' : 's'} detected in text
+                        </td>
+                      </tr>
+                    )}
+                  </>
+                )}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section>
@@ -213,13 +326,13 @@ const schema = {
             <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Files in This Record</h2>
           </div>
           <div class="glass-panel overflow-hidden">
-            <div class="grid grid-cols-[88px_minmax(0,1fr)_90px] gap-3 border-b border-cyan-glow/10 px-4 py-3 text-[11px] font-mono uppercase tracking-[0.18em] text-space-300">
+            <div class="grid grid-cols-[88px_minmax(0,1fr)_100px] gap-3 border-b border-cyan-glow/10 px-4 py-3 text-[11px] font-mono uppercase tracking-[0.18em] text-space-300">
               <span>Type</span>
               <span>Filename</span>
               <span class="text-right">Size</span>
             </div>
-            {doc.files.map((file: any, index: number) => (
-              <a href={fileHref(file)} target="_blank" rel="noopener" class="grid grid-cols-[88px_minmax(0,1fr)_90px] gap-3 px-4 py-3 border-b border-cyan-glow/8 last:border-0 hover:bg-cyan-glow/5 transition-colors">
+            {doc.files.map((file: any) => (
+              <a href={fileHref(file)} target="_blank" rel="noopener" class="grid grid-cols-[88px_minmax(0,1fr)_100px] gap-3 px-4 py-3 border-b border-cyan-glow/8 last:border-0 hover:bg-cyan-glow/5 transition-colors">
                 <span class={`file-icon ${file.type === 'pdf' ? 'file-icon-pdf' : file.type === 'video' ? 'file-icon-video' : file.type === 'audio' ? 'file-icon-audio' : 'file-icon-image'} text-[8px]`}>{file.type.toUpperCase().slice(0, 3)}</span>
                 <span class="min-w-0 truncate text-sm text-white">{file.filename}</span>
                 <span class="text-right text-xs font-mono text-space-300">{formatBytes(file.size)}</span>
@@ -227,6 +340,80 @@ const schema = {
             ))}
           </div>
         </section>
+
+        {audioFiles.length > 0 && (
+          <section>
+            <div class="section-header">
+              <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Audio Preview ({audioFiles.length})</h2>
+            </div>
+            {audioFiles.map((file: any, i: number) => (
+              <div class="doc-card overflow-hidden mb-4" id={`audio-${i}`}>
+                <div class="p-4 bg-space-900/70">
+                  <audio controls preload="metadata" class="w-full">
+                    <source src={fileHref(file)} type={encodingFormat(file)} />
+                  </audio>
+                </div>
+                <div class="p-3 flex items-center justify-between gap-4 text-xs text-space-300 font-mono">
+                  <span class="truncate">{file.filename}</span>
+                  <span>{formatBytes(file.size)}</span>
+                </div>
+              </div>
+            ))}
+          </section>
+        )}
+
+        {/* Verbatim Extracted PDF OCR Text or Timestamped Audio Transcript */}
+        {extracted && (
+          <section id="verbatim-transcript" aria-labelledby="transcript-heading" class="glass-panel p-6 md:p-8">
+            <div class="section-header">
+              <h2 id="transcript-heading" class="font-display text-base font-bold text-white uppercase tracking-wider">
+                {extracted.kind === 'audio-transcript'
+                  ? 'Timestamped Archival Audio Transcript'
+                  : 'Extracted Document Text (Full-Text Searchable)'}
+              </h2>
+            </div>
+
+            <p class="text-xs text-space-300 mb-4 leading-relaxed">
+              {extracted.kind === 'audio-transcript' ? (
+                <>
+                  Automated speech transcript generated from the official U.S. government audio release ({formatAudioDuration(extracted.durationSec)},{' '}
+                  <strong>{extracted.totalWords.toLocaleString()} words</strong>). Timestamps mark approximate segment starts; verify proper nouns, callsigns, and tape dropouts against the recording above.
+                </>
+              ) : extracted.method === 'pdf-text' ? (
+                <>
+                  Extracted from the embedded digital text layer of the official government PDF ({extracted.pages}{' '}
+                  {extracted.pages === 1 ? 'page' : 'pages'}, <strong>{extracted.totalWords.toLocaleString()} words</strong>). Check tables, stamps, and visual layout against the original PDF link above.
+                </>
+              ) : (
+                <>
+                  Extracted via optical character recognition (OCR) from {extracted.processedPages} of {extracted.pages} scanned archival{' '}
+                  {extracted.pages === 1 ? 'page' : 'pages'} (<strong>{extracted.totalWords.toLocaleString()} words</strong>). Degraded 1940s–1970s typewriter scans and handwritten annotations can introduce minor character errors—always verify exact quotes against the source scan.
+                </>
+              )}
+            </p>
+
+            <div
+              role="region"
+              aria-label="Opening document text excerpt"
+              class="rounded border border-space-700 bg-space-950/90 p-4 md:p-5 text-xs md:text-sm text-space-100 font-mono whitespace-pre-wrap leading-relaxed"
+            >{extracted.excerpt}</div>
+
+            {extracted.remainder && (
+              <details class="mt-4 rounded border border-cyan-glow/30 bg-space-950/70">
+                <summary class="px-4 py-3 text-xs md:text-sm font-semibold text-cyan-bright">
+                  Expand remaining verbatim text ({extracted.displayedWords.toLocaleString()} of {extracted.totalWords.toLocaleString()} words)
+                </summary>
+                <div class="border-t border-space-800 p-4 md:p-5 text-xs md:text-sm text-space-100 font-mono whitespace-pre-wrap leading-relaxed">{extracted.remainder}</div>
+              </details>
+            )}
+
+            {extracted.truncated && (
+              <p class="mt-3 text-xs text-space-400 font-mono">
+                Showing the first {extracted.displayedWords.toLocaleString()} of {extracted.totalWords.toLocaleString()} extracted words ({extracted.processedPages} of {extracted.pages} pages) to keep page loading fast. Download the official PDF above for the complete volume.
+              </p>
+            )}
+          </section>
+        )}
 
         {imageFiles.length > 0 && (
           <section>
@@ -265,32 +452,13 @@ const schema = {
                 <video
                   controls
                   preload="metadata"
+                  width="1280"
+                  height="720"
                   class="w-full"
                   poster={fileThumbnailUrl(file) || videoThumbnailPath(file)}
                 >
                   <source src={fileHref(file)} type={encodingFormat(file)} />
                 </video>
-                <div class="p-3 flex items-center justify-between gap-4 text-xs text-space-300 font-mono">
-                  <span class="truncate">{file.filename}</span>
-                  <span>{formatBytes(file.size)}</span>
-                </div>
-              </div>
-            ))}
-          </section>
-        )}
-
-        {audioFiles.length > 0 && (
-          <section>
-            <div class="section-header">
-              <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Audio Preview ({audioFiles.length})</h2>
-            </div>
-            {audioFiles.map((file: any, i: number) => (
-              <div class="doc-card overflow-hidden mb-4" id={`audio-${i}`}>
-                <div class="p-4 bg-space-900/70">
-                  <audio controls preload="metadata" class="w-full">
-                    <source src={fileHref(file)} type={encodingFormat(file)} />
-                  </audio>
-                </div>
                 <div class="p-3 flex items-center justify-between gap-4 text-xs text-space-300 font-mono">
                   <span class="truncate">{file.filename}</span>
                   <span>{formatBytes(file.size)}</span>
@@ -309,7 +477,7 @@ const schema = {
         </section>
 
         <section class="glass-panel p-5">
-          <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider">Source & Provenance</h2>
+          <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider">Source &amp; Provenance</h2>
           <dl class="mt-4 space-y-4 text-sm md:text-base">
             <div>
               <dt class="text-[11px] font-mono uppercase tracking-[0.18em] text-space-300">Original Release</dt>
@@ -338,7 +506,6 @@ const schema = {
                 <span
                   class="badge text-[9px]"
                   style={`background:${LABEL_INFO[l].color}18;color:${LABEL_INFO[l].color};border:1px solid ${LABEL_INFO[l].color}44`}
-                  title={LABEL_INFO[l].description}
                 >{LABEL_INFO[l].label}</span>
               ))}
             </div>

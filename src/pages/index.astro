@@ -107,7 +107,7 @@ const release09Files = release09Docs.reduce((sum, d) => sum + d.files.length, 0)
 const release09MediaDocs = release09Docs.filter(d => d.files.some(f => f.type === 'video' || f.type === 'audio')).length;
 const release09PdfDocs = release09Docs.filter(d => d.files.some(f => f.type === 'pdf')).length;
 const release09AgencyCount = new Set(release09Docs.map(d => d.agency)).size;
-const searchSuggestions = ['Apollo 12 UFO', 'Apollo 12 transcript', 'Apollo 17 UAP', '65 HS1 834228961', 'DOW UAP PR46'];
+const searchSuggestions = ['General Samford', '1,650 mph', 'Harry Reid', 'Apollo 12 transcript', 'Pantex', 'SkyWatch'];
 
 function documentPreviewUrl(doc: any): string | undefined {
   const imageFile = doc.files.find((file: any) => file.type === 'image');
@@ -170,6 +170,14 @@ const entryPoints = [
     title: 'Living case files & guides',
     body: 'Start from curated hubs for Triangular UAP, the 1952 Tremonton film, Green Fireballs, FBI files, and NASA Apollo records.',
     meta: 'Citation-ready topic pages',
+  },
+  {
+    href: '/tools/sky-check/',
+    image: '/images/evidence-room/method-orbit.webp',
+    label: 'Sky-Check Tool',
+    title: 'What did I see in the sky?',
+    body: 'Check unexplained night-sky lights against Starlink shadow geometry, live SGP4 satellite orbits, ADS-B flight replay, planets, and nearby UAP files.',
+    meta: 'Starlink · ADS-B · Ephemeris',
   },
   {
     href: '/timeline/',
@@ -243,7 +251,7 @@ const trendingSearches = [
       <div class="home-hero__copy">
         <h1 id="home-title" class="font-display">Declassified UFO Documents <span>{totalDocs} PURSUE UAP Files</span></h1>
         <p class="home-hero__summary">
-          Search <strong>{totalDocs} declassified UFO documents</strong> and <strong>{totalFiles} official UAP files</strong> from War.gov PURSUE Releases 01–09 across DOW, FBI, NASA, CIA, FAA, and DOE.
+          Full-text search across <strong>{totalDocs} declassified UFO documents</strong>, <strong>PDF OCR transcripts</strong>, <strong>11 archival audio tapes</strong>, and <strong>{totalFiles} official UAP files</strong> from War.gov PURSUE Releases 01–09.
         </p>
         <SearchBar client:load indexUrl="/search-index.json" suggestedQueries={searchSuggestions} />
         <div class="home-hero__actions">

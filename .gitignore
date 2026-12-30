@@ -27,6 +27,7 @@ pnpm-debug.log*
 
 # Source media files (stored in Cloudflare R2, not Git)
 source-files/
+.cache/
 
 # Cloudflare
 .wrangler/

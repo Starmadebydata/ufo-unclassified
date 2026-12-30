@@ -4,13 +4,14 @@ UFO Declassified is an independent public archive of declassified UAP/UFO record
 
 The archive currently holds **475 document records** spanning **1947–2026**, drawn from 14 U.S. government and public source groups including the Department of War (DOW), FBI, NASA, CIA, Federal Aviation Administration (FAA), Local Law Enforcement (LLE), Department of Energy (DOE), Department of State (DOS), the Executive Office of the President (EOP), National Archives and Records Administration (NARA), ODNI, the Intelligence Community Assessment (ICA) process, USG, and other mixed-provenance records.
 
-The site is designed for research, citation, and source review. Every record links to its official government source, carries source-status labels describing what kind of evidence it is, and includes copy-paste citation text.
+The site is designed for research, citation, and source review. Every record links to its official government source, carries source-status labels describing what kind of evidence it is, includes extracted verbatim PDF OCR text or timestamped audio transcripts where available, and provides copy-paste citation text. The site also provides static full-text search (Pagefind) across document OCR text, audio transcripts, living case files, and analysis articles.
 
 ## Recommended Entry Points
 
 - Home: https://ufo-declassified.com/
 - Document Database: https://ufo-declassified.com/documents/
 - Research Tools: https://ufo-declassified.com/tools/
+- What Did I See in the Sky? (Starlink & ADS-B Sky-Check): https://ufo-declassified.com/tools/sky-check/
 - Research Topics: https://ufo-declassified.com/topics/
 - Source Agencies: https://ufo-declassified.com/agencies/
 - Analysis Articles: https://ufo-declassified.com/blog/
@@ -22,8 +23,9 @@ The site is designed for research, citation, and source review. Every record lin
 
 ## Research Tools
 
-Seven interactive tools built on the same indexed catalog. These are the pages best suited to citation, data reuse, and answering quantitative questions about the PURSUE releases.
+Eight interactive tools built on the same indexed catalog. These are the pages best suited to citation, data reuse, sky-observation triage, and answering quantitative questions about the PURSUE releases.
 
+- Starlink, Satellite & ADS-B Sky-Check: https://ufo-declassified.com/tools/sky-check/ — Client-side night-sky triage instrument combining solar umbra shadow physics, J2000 planetary ephemerides, live CelesTrak NORAD SGP4 satellite propagation, pre-filled ADS-B Exchange UTC aircraft playback links, and spatial cross-referencing against geocoded declassified UAP records.
 - Evidence Explorer: https://ufo-declassified.com/tools/evidence/ — Source-status labels across every record. Distinguishes officially unresolved cases from those with a partial explanation on record, official public renditions from raw sensor data, and documents where a specific evidentiary gap has been publicly identified. Each judgment label carries a stated basis.
 - Archive Statistics: https://ufo-declassified.com/tools/stats/ — Full catalog in numbers: breakdown by release, agency, file type, and decade. Includes a CSV download of the complete dataset and a citation block.
 - Sighting Map: https://ufo-declassified.com/tools/map/ — Every locatable record plotted, with honest precision labels (exact site, regional, or approximate). 417 of 475 records carry a location.

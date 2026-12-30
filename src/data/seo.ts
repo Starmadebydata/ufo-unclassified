@@ -2,29 +2,28 @@
 
 import type { DeclassifiedDocument } from './types';
 import type { CultureRecord } from './culture';
+import { getExtractedText } from './extractedTexts';
 
 /**
  * A "thin" record is a page whose only unique content is template text with
  * swapped-in identifiers:
  *   - raw DOD/DVIDS asset-number titles (bulk video pages),
- *   - Release 01 placeholder records with no hand-written key findings
- *     (the page falls back to fully generic generated facts),
- *   - boilerplate summaries of the "This page indexes the public …" kind,
+ *   - Release 01 placeholder records with no hand-written key findings AND no
+ *     substantive extracted OCR / audio transcript text,
+ *   - boilerplate summaries of the "This page indexes the public …" kind when
+ *     not backed by substantive primary document text,
  *   - summaries too short to add anything beyond the generated answer block
- *     (agency + date + file counts), which reads as scaled template content.
+ *     when no primary OCR or audio transcript exists.
  *
- * These pages stay available on-site (the database, video browser, and map
- * link to them) but are marked noindex and excluded from the sitemap so
- * search engines evaluate the archive on its substantive pages.
- *
- * Context: Google search impressions collapsed on 2026-06-01 (algorithmic,
- * no manual action) shortly after Release 02 added dozens of template record
- * pages. The index must be restricted to pages with real editorial content.
+ * Records backed by substantive primary-source OCR text or timestamped audio
+ * transcripts (>= 80 extracted words) and human-readable titles carry genuine
+ * archival content and are eligible for search indexing.
  *
  * NOTE: the sitemap filter in astro.config.mjs builds its exclusion set from
  * this exact function — the two cannot drift apart.
  */
 const MIN_SUMMARY_WORDS = 40;
+const MIN_EXTRACTED_PRIMARY_WORDS = 80;
 
 /**
  * Records whose official source text is byte-identical to a sibling record
@@ -42,9 +41,22 @@ const NEAR_DUPLICATE_SLUGS = new Set([
 export function isThinDocument(doc: DeclassifiedDocument): boolean {
   if (NEAR_DUPLICATE_SLUGS.has(doc.slug)) return true;
   if (/^DOD_\d{6,}/.test(doc.title)) return true;
+
+  const extracted = getExtractedText(doc.slug);
+  const hasPrimaryText = Boolean(extracted && extracted.totalWords >= MIN_EXTRACTED_PRIMARY_WORDS);
+  const summaryWords = (doc.summary || '').trim().split(/\s+/).filter(Boolean).length;
+  const hasBoilerplateSummary = !doc.summary || doc.summary.includes('This page indexes');
+
+  // If the page carries >= 80 words of verbatim extracted PDF/image OCR or
+  // timestamped audio speech transcript plus a non-empty descriptive summary,
+  // it provides unique primary-source content rather than an empty shell.
+  if (hasPrimaryText && !hasBoilerplateSummary && summaryWords >= 18) {
+    return false;
+  }
+
   if (doc.keyFindings.length === 0) return true;
-  if (!doc.summary || doc.summary.includes('This page indexes')) return true;
-  if (doc.summary.trim().split(/\s+/).length < MIN_SUMMARY_WORDS) return true;
+  if (hasBoilerplateSummary) return true;
+  if (summaryWords < MIN_SUMMARY_WORDS) return true;
   return false;
 }
 
