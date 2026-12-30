@@ -10,8 +10,6 @@ featured: false
 readingTime: "9 min read"
 ---
 
-# FBI's Flying Disc Files: Inside the Bureau's 80-Year UFO Investigation
-
 The Federal Bureau of Investigation's contribution to the PURSUE release pulls back the curtain on one of the longest-running UAP investigations in U.S. history. Twenty-two files — including heavily redacted sensor imagery, high-resolution evidence photographs, and a sprawling multi-section case file — reveal the Bureau's sustained engagement with unidentified phenomena from the 1940s to the present day.
 
 ---

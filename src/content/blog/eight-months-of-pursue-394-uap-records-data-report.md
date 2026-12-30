@@ -11,11 +11,9 @@ featured: true
 readingTime: "11 min read"
 ---
 
-# Eight Months of PURSUE (Releases 01–08): What 394 Declassified UAP Records Actually Show
-
 **Between May 8 and November 20, 2026, the U.S. government published eight PURSUE UAP release batches totaling 394 indexed records across 12 source groups.** Strip away the social-media headlines around individual clips and a clear structural picture emerges: **65.2% of all records come from the Department of War**, **52.5% date from the 2020s**, **PDFs outnumber videos nearly two to one (222 vs. 119)**, and **60 records—15.2% of the entire archive—belong to a single 2008–2012 DIA contractor program (AAWSAP/BAASS)**.
 
-This report audits the complete [PURSUE UAP Documents Dataset](https://doi.org/10.5281/zenodo.23854002) (`v1.4.0`, CC BY 4.0) compiled from [war.gov/UFO](https://war.gov/UFO) across Releases 01 through 08. Every figure below is computed directly from our [open CSV catalog](/dataset/uap-documents.csv) and cross-referenced against [Archive Statistics](/tools/stats/) so journalists, researchers, and readers can verify the counts independently.
+This report audits the complete [PURSUE UAP Documents Dataset](https://doi.org/10.5281/zenodo.23854002) (`v1.4.0`, CC BY 4.0) compiled from [war.gov/UFO](https://www.war.gov/UFO/) across Releases 01 through 08. Every figure below is computed directly from our [open CSV catalog](/dataset/uap-documents.csv) and cross-referenced against [Archive Statistics](/tools/stats/) so journalists, researchers, and readers can verify the counts independently.
 
 ---
 

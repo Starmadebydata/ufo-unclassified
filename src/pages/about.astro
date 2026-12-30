@@ -44,7 +44,7 @@ const pdfFiles = documents.reduce((sum, doc) => sum + doc.files.filter(file => f
 
       <h2 class="font-display text-lg font-bold text-white uppercase tracking-wider">What is PURSUE?</h2>
       <p>
-        The <strong class="text-white">Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)</strong> was launched on May 8, 2026, with a second public tranche released on May 22, 2026. Under this directive, federal agencies and source groups — including the Department of War, FBI, NASA, Department of Energy, CIA, Department of State, National Archives, and the Office of the Director of National Intelligence — identify, review, and declassify records related to UAP encounters.
+        The <strong class="text-white">Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)</strong> was launched on May 8, 2026, with rolling public tranches published through December 2026. Under this directive, federal agencies and source groups — including the Department of War, FBI, NASA, FAA, Department of Energy, CIA, Department of State, National Archives, Local Law Enforcement, and the Office of the Director of National Intelligence — identify, review, and declassify records related to UAP encounters.
       </p>
       <p>
         This archive currently indexes <strong class="text-white">{documents.length} records</strong> and <strong class="text-white">{totalFiles} files</strong>, including {imageFiles} image files, {videoFiles} video files, {audioFiles} audio files, and {pdfFiles} PDF files. These span decades of government records, from historical flying-disc investigations to recent military sensor material.
@@ -54,7 +54,8 @@ const pdfFiles = documents.reduce((sum, doc) => sum + doc.files.filter(file => f
       <ul class="space-y-3">
         <li><strong class="text-amber-bright">Department of War (DOW)</strong> — Military mission reports, Range Fouler debriefs, and UAP encounter videos from global operations</li>
         <li><strong class="text-blue-400">FBI</strong> — Case files, FLIR/sensor imagery, and physical evidence photographs from ongoing investigations</li>
-        <li><strong class="text-cyan-bright">NASA</strong> — Apollo and Mercury mission transcripts, crew debriefings, audio excerpts, and visual media showing anomalous observations</li>
+        <li><strong class="text-cyan-bright">NASA</strong> — Apollo, Gemini, and Mercury mission transcripts, crew debriefings, audio excerpts, and visual media showing anomalous observations</li>
+        <li><strong class="text-sky-300">Federal Aviation Administration (FAA)</strong> — SkyWatch Incident Reports logging civil, military, and law-enforcement aviation UAP encounters</li>
         <li><strong class="text-yellow-300">Department of Energy (DOE)</strong> — Laboratory, PANTEX, and historical correspondence records</li>
         <li><strong class="text-orange-400">CIA / ODNI</strong> — Intelligence and narrative records from the broader U.S. intelligence community</li>
         <li><strong class="text-purple-400">Department of State (DOS)</strong> — Diplomatic cables documenting UAP sightings reported through embassy channels</li>
@@ -79,7 +80,7 @@ const pdfFiles = documents.reduce((sum, doc) => sum + doc.files.filter(file => f
       </p>
       <ul class="space-y-2">
         <li>
-          <a href="https://war.gov/UFO" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">war.gov/UFO</a>
+          <a href="https://www.war.gov/UFO/" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">war.gov/UFO</a>
           — Official U.S. government PURSUE release portal hosting the primary source files.
         </li>
         <li>
@@ -91,7 +92,7 @@ const pdfFiles = documents.reduce((sum, doc) => sum + doc.files.filter(file => f
           — Versioned, citable CSV catalog of this archive's metadata under CC BY 4.0.
         </li>
         <li>
-          <a href="https://ufowatch.com/" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">UFO Watch</a>
+          <a href="https://www.ufowatch.com/" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">UFO Watch</a>
           — Independent site tracking ongoing civilian UFO sightings, public reports, and UAP news.
         </li>
       </ul>

@@ -10,8 +10,6 @@ featured: true
 readingTime: "12 min read"
 ---
 
-# Western U.S. Orbs: The Strongest Release 03 Case Still Needs Data
-
 The Western U.S. "orbs launching orbs" case is the most important modern incident in War.gov Release 03 because it sits exactly where serious UAP research becomes difficult.
 
 It has trained federal law-enforcement witnesses. It has repeated observations over two nights. It has an AARO analysis update. It has several witness narratives, a notional map, and official renderings. It also has a direct analytic tension: AARO found that roughly 60 percent of the reported activity was plausibly attributable to military aircraft using infrared countermeasure flares, while roughly 40 percent remained unresolved after first-stage analysis.

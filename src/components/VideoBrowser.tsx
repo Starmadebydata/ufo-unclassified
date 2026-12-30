@@ -84,7 +84,7 @@ export default function VideoBrowser({ videos, releases, releaseColors }: Props)
           >
             <div className="relative aspect-video bg-space-900">
               {v.thumb ? (
-                <img src={v.thumb} alt={`Video thumbnail: ${v.docTitle}`} loading="lazy" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
+                <img src={v.thumb} alt={`Video thumbnail: ${v.docTitle}`} width="640" height="360" loading="lazy" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
               ) : (
                 <div className="w-full h-full flex items-center justify-center text-space-600 font-mono text-[10px]">NO PREVIEW</div>
               )}

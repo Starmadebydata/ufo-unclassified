@@ -10,8 +10,6 @@ featured: true
 readingTime: "12 min read"
 ---
 
-# Northeastern Red Orb: Video Is Evidence, Not Identification
-
 The Northeastern Red Orb case is one of the easiest War.gov Release 03 stories to share and one of the hardest to judge.
 
 It has the elements that travel quickly: a brilliant red sphere, a white center, a second object, silent movement over trees, a cellphone video, and FBI interview records. Mainstream coverage noticed it because the image is simple. A red orb in a backyard is more memorable than a dense redacted file.

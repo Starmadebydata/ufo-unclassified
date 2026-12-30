@@ -9,8 +9,6 @@ featured: true
 readingTime: "10 min read"
 ---
 
-# PURSUE Release 08: A First Look at War.gov's Eighth UFO File Drop
-
 The Department of War published [PURSUE Release 08](https://www.war.gov/News/Releases/Release/Article/4655441/department-of-war-publishes-eighth-release-of-unidentified-anomalous-phenomena/) on November 20, 2026, the eighth batch of declassified and historical Unidentified Anomalous Phenomena files posted to [War.gov/UFO](https://www.war.gov/UFO/).
 
 This is a first look, not a full analysis. It is built from the releasing office's own descriptions and metadata for each record rather than a page-by-page audit of every PDF, so every claim below is attributed to what the official descriptions state. The aim is to tell you what is actually in the batch and which records merit a closer read.

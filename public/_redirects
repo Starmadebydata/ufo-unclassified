@@ -10,7 +10,14 @@
 /documents/fbi-photo-b1 /documents/fbi-photo-series-b/ 301
 /documents/fbi-photo-b1/ /documents/fbi-photo-series-b/ 301
 
-# There is no NARA agency page. Historical National Archives material is grouped
-# on the flying-disc topic, not under /agencies/other/.
-/agencies/nara /topics/historical-flying-disc-records/ 301
-/agencies/nara/ /topics/historical-flying-disc-records/ 301
+# Common agency & tool shortcut aliases.
+/agencies/dod /agencies/dow/ 301
+/agencies/dod/ /agencies/dow/ 301
+/videos /tools/videos/ 301
+/videos/ /tools/videos/ 301
+/images /tools/images/ 301
+/images/ /tools/images/ 301
+/map /tools/map/ 301
+/map/ /tools/map/ 301
+/stats /tools/stats/ 301
+/stats/ /tools/stats/ 301

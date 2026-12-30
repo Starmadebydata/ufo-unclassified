@@ -10,8 +10,6 @@ featured: true
 readingTime: "12 min read"
 ---
 
-# Sandia Green Fireballs: Evidence of Attention, Not Proof of Origin
-
 The most important thing about the Sandia green fireball file is not that the objects were green.
 
 It is that officials built a reporting system around them.

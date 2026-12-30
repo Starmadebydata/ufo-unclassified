@@ -1,0 +1,119 @@
+---
+// Atmospheric imagery is illustrative; the three inspectable artifacts are real public files.
+---
+<div class="evidence-workbench">
+  <input class="visually-hidden" type="radio" name="evidence-layer" id="evidence-file" checked />
+  <input class="visually-hidden" type="radio" name="evidence-layer" id="evidence-sensor" />
+  <input class="visually-hidden" type="radio" name="evidence-layer" id="evidence-context" />
+
+  <img class="evidence-material" src="/images/evidence-room/hero-light-table.webp" width="1280" height="720" alt="" fetchpriority="high" />
+  <div class="evidence-frame">
+    <div class="evidence-head">
+      <p>Evidence light table</p>
+      <span>Sources labeled</span>
+    </div>
+
+    <div class="evidence-stage">
+      <div class="evidence-pane evidence-pane--file">
+        <img class="evidence-file" src="/images/evidence-room/fbi-case-file.jpg" width="771" height="1000" alt="FBI headquarters archival case-file cover" />
+        <div class="evidence-file-note"><strong>FBI 62-HQ-83894</strong><span>Section 1 · archival scan</span></div>
+        <svg class="evidence-hud" viewBox="0 0 520 430" aria-hidden="true">
+          <path d="M42 44h74M42 44v74M478 44h-74M478 44v74M42 376h74M42 376v-74" fill="none" stroke="currentColor" />
+          <path d="M46 402h180M46 398v8M91 398v8M136 398v8M181 398v8M226 398v8" fill="none" stroke="currentColor" />
+        </svg>
+        <span class="evidence-datum evidence-datum--a">FBI · historical file</span>
+        <span class="evidence-datum evidence-datum--c">Original scan</span>
+      </div>
+
+      <div class="evidence-pane evidence-pane--sensor">
+        <img class="evidence-media" src="/images/evidence-room/pr46-sensor-frame.jpg" width="1280" height="720" alt="Official DOW PR46 electro-optical video frame" loading="lazy" fetchpriority="low" />
+        <svg class="evidence-hud" viewBox="0 0 520 430" aria-hidden="true">
+          <circle cx="282" cy="184" r="52" fill="none" stroke="currentColor" stroke-dasharray="7 7" />
+          <path d="M282 108v34M282 226v34M206 184h34M324 184h34M36 374h160M36 368v12M76 370v8M116 370v8M156 370v8M196 368v12" fill="none" stroke="currentColor" />
+        </svg>
+        <span class="evidence-datum evidence-datum--a">DOW-UAP-PR46</span>
+        <span class="evidence-datum evidence-datum--b">INDOPACOM · 2024</span>
+        <span class="evidence-datum evidence-datum--c">Public rendition</span>
+      </div>
+
+      <div class="evidence-pane evidence-pane--context">
+        <img class="evidence-media" src="/images/evidence-room/lake-huron-frame.jpg" width="1498" height="869" alt="Lake Huron official release imagery" loading="lazy" fetchpriority="low" />
+        <svg class="evidence-hud" viewBox="0 0 520 430" aria-hidden="true">
+          <path d="M46 84C142 20 254 44 326 104s120 58 156 38M28 158c106-58 214-40 286 14s128 68 184 36M36 238c94-44 180-36 258 8s136 54 192 20" fill="none" stroke="currentColor" opacity=".65" />
+          <circle cx="312" cy="172" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M312 150v-20M312 194v20M290 172h-20M334 172h20" fill="none" stroke="currentColor" />
+        </svg>
+        <span class="evidence-datum evidence-datum--a">Lake Huron</span>
+        <span class="evidence-datum evidence-datum--b">Release 02</span>
+        <span class="evidence-datum evidence-datum--c">Regional context</span>
+      </div>
+    </div>
+
+    <div class="evidence-controls">
+      <fieldset class="evidence-switch">
+        <legend>Inspect the evidence layers</legend>
+        <div>
+          <label for="evidence-file"><span>Document</span></label>
+          <label for="evidence-sensor"><span>Sensor</span></label>
+          <label for="evidence-context"><span>Context</span></label>
+        </div>
+      </fieldset>
+      <p class="evidence-caption evidence-pane--file"><strong>Authentic record.</strong> The SVG scale is an interface layer; the background is AI-generated. <a href="/documents/65-hs1-834228961-62-hq-83894-section-1/">Open the FBI record</a>.</p>
+      <p class="evidence-caption evidence-pane--sensor"><strong>Official video frame.</strong> A public rendition, not raw telemetry. <a href="/documents/1006106-dow-uap-pr46-unresolved-uap-report-indopacom-2024/">Open PR46</a>.</p>
+      <p class="evidence-caption evidence-pane--context"><strong>Location context.</strong> Regional precision does not imply an exact coordinate. <a href="/documents/release-02-file-030-dow-uap-pr071-usaf-ang-f-16c-callsign-callsign-shoots-down-uap-over-lake-huron-with-weapon-syste/">Open Lake Huron</a>.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+  .evidence-workbench { position: relative; min-width: 0; min-height: 585px; overflow: hidden; border: 1px solid #66736a88; border-radius: 3px; background: #111715; isolation: isolate; }
+  .evidence-material { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; opacity: .68; mask-image: radial-gradient(ellipse 94% 90% at 50% 50%, #000 68%, transparent); }
+  .evidence-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.15rem; }
+  .evidence-head p { margin: 0; color: var(--archive-ink); font-size: .8rem; font-weight: 600; }
+  .evidence-head span { display: inline-flex; align-items: center; gap: .4rem; color: var(--archive-muted); font-size: .68rem; }
+  .evidence-head span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--archive-teal); }
+  .evidence-stage { position: relative; height: 405px; margin-inline: 1.15rem; }
+  .evidence-pane { display: none; position: absolute; inset: 0; }
+  #evidence-file:checked ~ .evidence-frame .evidence-pane--file,
+  #evidence-sensor:checked ~ .evidence-frame .evidence-pane--sensor,
+  #evidence-context:checked ~ .evidence-frame .evidence-pane--context { display: block; }
+  .evidence-file { position: absolute; inset: 0 12% 0 17%; width: 71%; height: 390px; object-fit: cover; object-position: 50% 22%; box-shadow: 0 24px 65px #0007; transform: rotate(-1.8deg); }
+  .evidence-file-note { position: absolute; right: 2%; bottom: 1rem; max-width: 185px; padding: .7rem .8rem; background: var(--archive-paper); color: var(--archive-paper-ink); box-shadow: 0 12px 32px #0004; }
+  .evidence-file-note strong { display: block; font-family: var(--font-display); font-size: 1.1rem; font-weight: 560; line-height: 1.2; }
+  .evidence-file-note span { display: block; margin-top: .3rem; font-size: .65rem; }
+  .evidence-media { width: 100%; height: 375px; object-fit: cover; opacity: .86; mask-image: radial-gradient(ellipse 96% 90% at 50% 48%, #000 64%, transparent); }
+  .evidence-hud { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; color: var(--archive-teal); }
+  .evidence-datum { position: absolute; padding: .3rem .45rem; border-left: 2px solid var(--archive-teal); background: #101512e8; color: var(--archive-ink); font-size: .66rem; font-variant-numeric: tabular-nums; }
+  .evidence-datum--a { top: 1.25rem; left: 0; }
+  .evidence-datum--b { right: 0; bottom: 1.75rem; }
+  .evidence-datum--c { left: 0; bottom: 1.75rem; color: var(--archive-amber); }
+  .evidence-controls { padding: 0 1.15rem 1rem; }
+  .evidence-switch { margin: 0 0 .65rem; padding: 0; border: 0; }
+  .evidence-switch legend { margin-bottom: .45rem; color: var(--archive-muted); font-size: .68rem; }
+  .evidence-switch > div { display: flex; gap: .3rem; }
+  .evidence-switch label { cursor: pointer; }
+  .evidence-switch span { min-height: 40px; display: inline-flex; align-items: center; padding: .45rem .75rem; border: 1px solid var(--archive-border); color: var(--archive-muted); font-size: .72rem; }
+  .evidence-workbench:has(#evidence-file:checked) label[for="evidence-file"] span,
+  .evidence-workbench:has(#evidence-sensor:checked) label[for="evidence-sensor"] span,
+  .evidence-workbench:has(#evidence-context:checked) label[for="evidence-context"] span { border-color: var(--archive-teal); background: var(--archive-teal); color: var(--archive-surface); font-weight: 700; }
+  #evidence-file:focus-visible ~ .evidence-frame label[for="evidence-file"] span,
+  #evidence-sensor:focus-visible ~ .evidence-frame label[for="evidence-sensor"] span,
+  #evidence-context:focus-visible ~ .evidence-frame label[for="evidence-context"] span { outline: 3px solid var(--archive-amber); outline-offset: 3px; }
+  .evidence-caption { display: none; min-height: 48px; margin: 0; color: var(--archive-muted); font-size: .67rem; line-height: 1.55; }
+  .evidence-caption strong { color: var(--archive-ink); font-weight: 600; }
+  .evidence-caption a { min-height: 32px; display: inline-flex; align-items: center; }
+  @keyframes develop-plate { from { opacity: 0; filter: contrast(1.3) brightness(.5); } to { opacity: .68; filter: contrast(1) brightness(1); } }
+  @media (prefers-reduced-motion: no-preference) { .evidence-material { animation: develop-plate 700ms ease-out both; } }
+  @media (max-width: 1050px) { .evidence-workbench { min-height: 565px; } .evidence-stage { height: 390px; } }
+  @media (max-width: 600px) {
+    .evidence-workbench { min-height: 540px; }
+    .evidence-head { padding: .85rem; }
+    .evidence-stage { height: 385px; margin-inline: .85rem; }
+    .evidence-file { inset-inline: 8%; width: 84%; height: 360px; }
+    .evidence-file-note { right: 0; bottom: .5rem; }
+    .evidence-controls { padding-inline: .85rem; }
+    .evidence-switch > div { gap: .35rem; }
+    .evidence-switch span { min-height: 44px; padding-inline: .65rem; }
+    .evidence-media { height: 360px; }
+  }
+</style>

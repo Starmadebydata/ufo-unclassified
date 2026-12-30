@@ -67,6 +67,13 @@ export const GEO_OVERLAY: Record<string, GeoPoint> = {
   'Iran': { lat: 32.43, lng: 53.69, precision: 'approx' },
   'Peru': { lat: -9.19, lng: -75.02, precision: 'approx' },
 
+  // Release 09 locations
+  'Maryland': { lat: 39.04, lng: -76.64, precision: 'approx' },
+  'Virginia and West Virginia': { lat: 38.2, lng: -79.8, precision: 'region' },
+  'Vermont': { lat: 44.56, lng: -72.58, precision: 'approx' },
+  'Arizona': { lat: 34.05, lng: -111.09, precision: 'approx' },
+  'Florida': { lat: 27.66, lng: -81.52, precision: 'approx' },
+
   // Countries / seas (centroids)
   'Djibouti': { lat: 11.6, lng: 43.1, precision: 'approx' },
   'Greece': { lat: 39.0, lng: 22.0, precision: 'approx' },
@@ -108,5 +115,6 @@ export const UNMAPPABLE_LOCATIONS = new Set([
   'Cislunar Space',
   'AARO video release',
   'DOD UAP video release',
+  'National Security Site',
   'Various',
 ]);

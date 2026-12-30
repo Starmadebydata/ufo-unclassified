@@ -1302,7 +1302,7 @@ const cultureDetailsById: Record<string, CultureDetail> = {
     ],
     relatedCultureIds: ['kenneth-arnold-flying-saucer', 'x-files', 'odni-preliminary-assessment', 'aaro-historical-report'],
     relatedTopicSlugs: ['historical-flying-disc-records', 'fbi-ufo-files'],
-    relatedDocumentSlugs: ['65-hs1-834228961-62-hq-83894-section-1', '65-hs1-101634279-100-de-18221-serial-844'],
+    relatedDocumentSlugs: ['65-hs1-834228961-62-hq-83894-section-1', 'release-06-file-001-dow-uap-d102-project-blue-book-file-on-tremonton-film-utah-1952'],
   },
   'rendlesham-forest': {
     seoTitle: 'Rendlesham Forest Files and Britain\'s Best-Known UFO Case',

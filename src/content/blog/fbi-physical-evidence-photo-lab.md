@@ -10,14 +10,12 @@ featured: false
 readingTime: "10 min read"
 ---
 
-# Inside the FBI Physical Evidence Photos: A Lab-Style Guide for UFO Researchers
-
 Most UFO releases give researchers sightings, testimony, or blurry distant lights. The FBI Series B files are different. They present a set of physical evidence photographs - the kind of material that invites close inspection, comparison, and a more disciplined research method.
 
 The archive describes the set as twenty-four high-resolution physical evidence photographs from FBI case files related to UAP investigations. That does not mean the images prove a non-human origin. It means the Bureau treated something as evidence worthy of documentation, and that alone makes the set worth studying.
 
 <figure>
-  <img src="/blog-assets/fbi-photo-b1.jpg" alt="FBI Series B physical evidence photograph B1" loading="lazy">
+  <img src="/blog-assets/fbi-photo-b1.jpg" alt="FBI Series B physical evidence photograph B1" width="1339" height="1000" loading="lazy">
   <figcaption>Series B begins with controlled physical evidence photography. The first task is to understand the image set as documentation, not as a single mystery object.</figcaption>
 </figure>
 
@@ -46,11 +44,11 @@ Then inspect the images as a sequence rather than isolated frames. A sequence ca
 
 <div class="intel-gallery">
   <figure>
-    <img src="/blog-assets/fbi-photo-b10.jpg" alt="FBI Series B physical evidence photograph B10" loading="lazy">
+    <img src="/blog-assets/fbi-photo-b10.jpg" alt="FBI Series B physical evidence photograph B10" width="1336" height="1000" loading="lazy">
     <figcaption>B10: compare surface pattern, lighting direction, and apparent scale against earlier frames.</figcaption>
   </figure>
   <figure>
-    <img src="/blog-assets/fbi-photo-b18.jpg" alt="FBI Series B physical evidence photograph B18" loading="lazy">
+    <img src="/blog-assets/fbi-photo-b18.jpg" alt="FBI Series B physical evidence photograph B18" width="1337" height="1000" loading="lazy">
     <figcaption>B18: later frames help test whether visual features repeat across the set or only appear once.</figcaption>
   </figure>
 </div>
@@ -111,7 +109,7 @@ The Series B photos should be read beside the broader FBI set:
 The reason is simple: physical evidence without case context is visually intriguing but incomplete. A case file can add the missing frame: who collected it, why it mattered, what event it was tied to, and whether the Bureau had a working explanation.
 
 <figure>
-  <img src="/blog-assets/fbi-case-62-hq-83894-section-1.jpg" alt="FBI 62-HQ-83894 case file section image" loading="lazy">
+  <img src="/blog-assets/fbi-case-62-hq-83894-section-1.jpg" alt="FBI 62-HQ-83894 case file section image" width="771" height="1000" loading="lazy">
   <figcaption>The case file sections are the bridge between visual evidence and investigative context. The photos are more useful when paired with file structure.</figcaption>
 </figure>
 

@@ -4,11 +4,11 @@
 
 A structured catalog of every U.S. government UAP record released under the **PURSUE** initiative (Presidential Unsealing and Reporting System for UAP Encounters), covering all public tranches from May 8, 2026 onward.
 
-**394 records · 1947–2026 · 12 source agencies · 8 releases**
+**475 records · 1947–2026 · 14 source agencies · 9 releases**
 
 This is a *finding aid*, not a document dump. Each row identifies one released record, states which agency released it, when the underlying event or document dates from, which tranche it arrived in, what file types it contains, and — the part that does not exist anywhere else — **what kind of evidence it is**.
 
-The underlying documents are U.S. government works in the public domain, hosted at [war.gov/ufo](https://war.gov/ufo). This dataset is the independent index built on top of them.
+The underlying documents are U.S. government works in the public domain, hosted at [war.gov/UFO](https://www.war.gov/UFO/). This dataset is the independent index built on top of them.
 
 ---
 
@@ -41,8 +41,8 @@ The copy in this repository is a snapshot. For the live file, use the URL above.
 | `title` | string | Record title as released, lightly normalized for readability. |
 | `agency` | enum | Releasing agency code. See table below. |
 | `year` | integer | Year of the underlying document or event, **not** the release year. Range 1947–2026. |
-| `release` | enum | Which PURSUE tranche the record arrived in: `Release 01`–`Release 08`. |
-| `location` | string | Place named in the record, as released. Empty when the record names no location. 337 of 394 records carry one. Free text, not normalized to a gazetteer — see *Known limitations*. |
+| `release` | enum | Which PURSUE tranche the record arrived in: `Release 01`–`Release 09`. |
+| `location` | string | Place named in the record, as released. Empty when the record names no location. 417 of 475 records carry one. Free text, not normalized to a gazetteer — see *Known limitations*. |
 | `file_types` | string | Semicolon-delimited set of file formats in the record's package: `pdf`, `video`, `image`, `audio`. |
 | `evidence_labels` | string | Semicolon-delimited source-status labels. See *Source-status labels* below. |
 | `record_url` | URL | Canonical page for the record, carrying the full metadata, official source link, and citation block. |
@@ -51,16 +51,18 @@ The copy in this repository is a snapshot. For the live file, use the URL above.
 
 | Code | Full name | Records |
 |---|---|---|
-| `DOW` | Department of War | 257 |
+| `DOW` | Department of War | 324 |
 | `FBI` | Federal Bureau of Investigation | 52 |
 | `NASA` | National Aeronautics and Space Administration | 29 |
 | `CIA` | Central Intelligence Agency | 29 |
+| `FAA` | Federal Aviation Administration | 12 |
+| `LLE` | Local Law Enforcement | 8 |
 | `DOE` | Department of Energy | 5 |
 | `DOS` | Department of State | 4 |
-| `LLE` | Local Law Enforcement | 8 |
+| `EOP` | Executive Office of the President | 2 |
+| `NARA` | National Archives and Records Administration | 2 |
 | `ODNI` | Office of the Director of National Intelligence | 1 |
 | `ICA` | Intelligence Community Assessment | 1 |
-| `EOP` | Executive Office of the President | 2 |
 | `USG` | U.S. Government (Interagency) | 1 |
 | `OTHER` | Other / mixed provenance | 5 |
 
@@ -76,12 +78,13 @@ The copy in this repository is a snapshot. For the live file, use the URL above.
 | Release 06 | 2026-09-18 | 75 |
 | Release 07 | 2026-10-23 | 28 |
 | Release 08 | 2026-11-20 | 43 |
+| Release 09 | 2026-12-11 | 81 |
 
 ### File type distribution
 
-pdf 222 · video 119 · image 45 · audio 8
+pdf 300 · video 119 · image 45 · audio 11
 
-(Counts exceed 394 because a record's package may contain more than one format.)
+(Counts exceed 475 because a record's package may contain more than one format.)
 
 ---
 
@@ -99,10 +102,10 @@ Computed deterministically from record metadata. Reproducible; no human judgment
 
 | Label | Meaning | Count |
 |---|---|---|
-| `official-source` | The record carries a link to its official government source page. | 394 |
+| `official-source` | The record carries a link to its official government source page. | 475 |
+| `historical-archival` | A scanned historical record. Valuable as institutional history, not as a modern case file. | 246 |
+| `witness-testimony` | Primarily first-person account: transcript, debriefing, interview, or case file. | 146 |
 | `public-rendition` | Video files are official public renditions, not raw sensor data. Chain-of-custody caveats apply. | 119 |
-| `historical-archival` | A scanned historical record. Valuable as institutional history, not as a modern case file. | 188 |
-| `witness-testimony` | Primarily first-person account: transcript, debriefing, interview, or case file. | 112 |
 
 Derivation rules:
 - `official-source` — record or any of its files has a `sourceUrl`.
@@ -121,7 +124,7 @@ Applied **only** to records researched in depth. Each editorial label carries a 
 | `unresolved` | The releasing agency itself labels the case unresolved or unidentified. |
 | `context-gap` | A specific missing piece — pages, radar data, analysis records — has been publicly documented. |
 
-Editorial labels are deliberately sparse — 17 label applications across 11 of the 394 records as of this snapshot. Sparseness is the point: a claim that a case is officially unresolved should be traceable to a specific line in a specific document, and most records have not been read that closely.
+Editorial labels are deliberately sparse — 32 label applications across 19 of the 475 records as of this snapshot. Sparseness is the point: a claim that a case is officially unresolved should be traceable to a specific line in a specific document, and most records have not been read that closely.
 
 Browse the labels interactively: <https://ufo-declassified.com/tools/evidence>
 
@@ -133,10 +136,10 @@ Stated plainly, because a dataset that hides its edges is not usable for researc
 
 1. **`location` is free text as released.** It is not geocoded, not normalized to a gazetteer, and its precision varies from an exact facility ("Pantex Plant") to a broad region ("Western United States") to a release-batch descriptor ("DOD UAP video release"). The site's map view assigns explicit precision tiers; the CSV does not carry them. Do not treat `location` as a coordinate.
 2. **`year` is the document/event year, not the release year.** Records released in 2026 about 1952 events carry `1952`. Records that are themselves 2026 artifacts carry `2026`.
-3. **57 records carry no location.** Empty string, not null.
+3. **58 records carry no location.** Empty string, not null.
 4. **Editorial labels have incomplete coverage** by design — see above. Absence of `unresolved` does not mean a case is resolved.
 5. **Titles are as released**, including inconsistent agency file-numbering conventions. They have not been rewritten for uniformity.
-6. **This dataset indexes what was released, not what exists.** The PURSUE program is ongoing and the underlying holdings are far larger than what has been made public. Counts are a snapshot of public releases through 2026-11-20.
+6. **This dataset indexes what was released, not what exists.** The PURSUE program is ongoing and the underlying holdings are far larger than what has been made public. Counts are a snapshot of public releases through 2026-12-11.
 7. **No document text.** This is metadata only. Full documents live at their official source URLs, linked from each record page.
 
 ---
@@ -202,7 +205,7 @@ This catalog — the indexing, metadata normalization, and source-status labelin
 - Archive Statistics: <https://ufo-declassified.com/tools/stats>
 - Sighting Map: <https://ufo-declassified.com/tools/map>
 - Release Comparator: <https://ufo-declassified.com/tools/compare>
-- Official source: <https://war.gov/ufo>
+- Official source: <https://www.war.gov/UFO/>
 - Also mirrored on Kaggle: <https://www.kaggle.com/datasets/feifeiai/pursue-uap-documents-dataset>
 
 Not affiliated with any U.S. government agency.

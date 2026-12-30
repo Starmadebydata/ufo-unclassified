@@ -10,8 +10,6 @@ featured: true
 readingTime: "12 min read"
 ---
 
-# War.gov UFO Release 03: The New Files Are a Map of Evidence Gaps
-
 Release 03 is the most useful PURSUE batch so far if you read it as a research map instead of a revelation.
 
 The Department of War published the third release of declassified and historical Unidentified Anomalous Phenomena files on [June 12, 2026](https://www.war.gov/News/Releases/Release/Article/4515408/department-of-war-publishes-third-release-of-unidentified-anomalous-phenomena-f/). The files sit in the official [War.gov/UFO](https://www.war.gov/UFO/) portal, alongside the earlier batches from May 8 and May 22. The portal identifies Release 03 as cleared for release on June 12 and provides separate download packages for documents and videos.

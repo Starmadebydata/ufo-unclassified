@@ -15,6 +15,44 @@ export function getStaticPaths() {
 const { topic } = Astro.props;
 
 const topicSpotlights: Record<string, Array<{ href: string; label: string; title: string; body: string }>> = {
+  'pursue-release-09': [
+    {
+      href: '/documents/release-09-file-010-dow-uap-d276-smoke-object-aaro-memorandum-for-record-2026/',
+      label: 'Release 09 · AARO MFR',
+      title: 'DOW-UAP-D276 Smoke-Like Object MFR (2026)',
+      body: 'AARO witness debrief of two federal personnel at a sensitive national security site; AARO states the incident warrants further investigation.',
+    },
+    {
+      href: '/documents/release-09-file-011-dow-uap-pr171-general-samford-press-conference-part-1-washington-d-c-1952/',
+      label: 'Release 09 · 1952 Audio',
+      title: 'General Samford Press Conference (Parts 1–3 & Transcript)',
+      body: 'July 29, 1952 Pentagon press conference audio (PR171–PR173) and full transcript (D267) on the Washington, D.C. radar/visual wave.',
+    },
+    {
+      href: '/documents/release-09-file-068-faa-uap-d001-skywatch-incident-report-atlantic-ocean-2015/',
+      label: 'Release 09 · First FAA Files',
+      title: 'FAA SkyWatch Incident Reports (D001–D012)',
+      body: 'The first 12 FAA records in PURSUE, spanning Warning Area 72 encounters near Mach 1 (2015–2016) through 2024 civil and military sightings.',
+    },
+    {
+      href: '/documents/release-09-file-066-dow-uap-d275-u-s-navy-aviation-hazard-report-atlantic-ocean-2014/',
+      label: 'Release 09 · Navy Hazard',
+      title: 'U.S. Navy Atlantic Hazard Reports (D268–D275)',
+      body: 'Eight F/A-18 and EA-18G hazard reports in Warning Areas 72 & 386, including D275’s critical-risk assessment after four encounters in ten months.',
+    },
+    {
+      href: '/documents/release-09-file-080-nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-presidential-l/',
+      label: 'Release 09 · NARA Archive',
+      title: 'George W. Bush Library Emails (NARA-UAP-D001 & D002)',
+      body: 'Two informal 2004–2006 emails preserved by NARA relaying third-party Minot AFB and 1947 Roswell accounts with explicit provenance caveats.',
+    },
+    {
+      href: '/blog/war-gov-ufo-release-09-first-look/',
+      label: 'First Look Analysis',
+      title: 'First Look at PURSUE Release 09',
+      body: 'Full breakdown of all 81 Release 09 files, the first FAA SkyWatch reports, 1952 Washington wave records, and CSV metadata caveats.',
+    },
+  ],
   'pursue-release-08': [
     {
       href: '/documents/release-08-file-003-dow-uap-d165-unresolved-radar-detection-north-america-2023/',
@@ -243,6 +281,7 @@ function topicMatches(slug: string, doc: any): boolean {
   const title = doc.title.toLowerCase();
   const tags = doc.tags.join(' ').toLowerCase();
   if (slug === 'pursue-release-2026') return doc.dateReleased.startsWith('2026-');
+  if (slug === 'pursue-release-09') return (doc.releaseLabel || 'Release 01') === 'Release 09';
   if (slug === 'pursue-release-08') return (doc.releaseLabel || 'Release 01') === 'Release 08';
   if (slug === 'pursue-release-07') return (doc.releaseLabel || 'Release 01') === 'Release 07';
   if (slug === 'pursue-release-06') return (doc.releaseLabel || 'Release 01') === 'Release 06';
@@ -284,7 +323,7 @@ const topicSchema = {
   name: topic.title,
   description: topic.answer,
   url: canonicalUrl,
-  isPartOf: makeArchiveDatasetSchema(Astro.site),
+  isPartOf: makeArchiveDatasetSchema(Astro.site!),
   about: matchingDocs.slice(0, 12).map(doc => ({
     '@type': 'CreativeWork',
     name: doc.title,
@@ -314,7 +353,7 @@ function fileIconClass(type: string): string {
 }
 ---
 <BaseLayout title={topic.title} description={topic.description}>
-  <script type="application/ld+json" set:html={JSON.stringify(topicSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(topicSchema)} slot="head" />
 
   <section class="container-narrow py-12">
     <nav class="flex items-center gap-2 text-[10px] text-space-300 mb-6 font-mono tracking-wider uppercase">
@@ -388,6 +427,8 @@ function fileIconClass(type: string): string {
               <img
                 src={previewUrl}
                 alt={doc.title}
+                width="640"
+                height="360"
                 class="featured-thumb w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
               />

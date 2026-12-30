@@ -10,8 +10,6 @@ featured: true
 readingTime: "14 min read"
 ---
 
-# The CIA Robertson Panel of 1953: How 5 Scientists Dismissed UFOs in 5 Days
-
 In January 1953, the CIA asked five scientists to decide whether UFOs were a threat to national security.
 
 The scientists met for five days. They spent a total of 12 hours in formal sessions. They reviewed 23 cases out of 2,331 on file with the Air Force. That is about one percent of the available record.

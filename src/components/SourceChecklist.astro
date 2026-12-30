@@ -1,0 +1,37 @@
+---
+import type { ArticleChecklist } from '../data/articleChecklists';
+
+interface Props {
+  checklist: ArticleChecklist;
+}
+const { checklist } = Astro.props;
+---
+<section class="source-check" data-source-check aria-labelledby="source-check-title">
+  <div class="source-check__intro">
+    <h2 id="source-check-title">{checklist.title}</h2>
+    <p>{checklist.description}</p>
+  </div>
+  <fieldset>
+    <legend>Mark a step only after you have checked it against the cited source.</legend>
+    {checklist.items.map((item, index) => (
+      <label>
+        <input type="checkbox" value={index} />
+        <span>{item}</span>
+      </label>
+    ))}
+  </fieldset>
+  <p class="source-check__status" role="status" aria-live="polite">0 of {checklist.items.length} review steps checked</p>
+  <p class="source-check__note">A reading aid, not an authenticity score or a finding. Checks reset when you reload.</p>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-source-check]').forEach(container => {
+    const inputs = Array.from(container.querySelectorAll<HTMLInputElement>('input[type="checkbox"]'));
+    const status = container.querySelector<HTMLElement>('.source-check__status');
+    const update = () => {
+      const checked = inputs.filter(input => input.checked).length;
+      if (status) status.textContent = `${checked} of ${inputs.length} review steps checked`;
+    };
+    inputs.forEach(input => input.addEventListener('change', update));
+  });
+</script>

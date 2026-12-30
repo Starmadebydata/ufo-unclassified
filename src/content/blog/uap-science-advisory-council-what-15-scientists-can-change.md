@@ -10,8 +10,6 @@ featured: true
 readingTime: "14 min read"
 ---
 
-# The UAP Science Advisory Council: 15 Scientists Will Not Solve the Mystery. They Might Redefine It.
-
 In mid-June 2026, the White House announced a body that did not exist six months ago: a [UAP Science Advisory Council](https://defensescoop.com/2026/06/17/new-science-advisory-council-forms-to-help-us-government-resolve-the-uap-mystery/) composed of fifteen scientists, technologists, and researchers tasked with advising the US government on how to resolve the nature of unidentified anomalous phenomena through scientific methods.
 
 That sentence is worth reading twice. Not because it promises disclosure. Because it promises methodology.
@@ -23,7 +21,7 @@ The council was [established](https://disclosure.org/news/uap-science-advisory-c
 Here is what the council can change, what it cannot, and why the distinction is the article.
 
 <figure>
-  <img src="/blog-assets/uap-science-advisory-council-cover.jpg" alt="A government conference room with documents and monitors displaying sensor data — the setting where science meets national security" loading="lazy">
+  <img src="/blog-assets/uap-science-advisory-council-cover.jpg" alt="A government conference room with documents and monitors displaying sensor data — the setting where science meets national security" width="1344" height="768" loading="lazy">
   <figcaption>The UAP Science Advisory Council operates at the intersection of institutional science and national security — advising on methodology, not making conclusions.</figcaption>
 </figure>
 
@@ -97,7 +95,7 @@ That last limitation is where the Galileo Project becomes relevant.
 ## The Galileo Project: An Independent Parallel Track
 
 <figure>
-  <img src="/blog-assets/galileo-project-observatory-array.jpg" alt="Multi-sensor observatory array in the desert at dusk, with red and blue indicator lights glowing on the instruments" loading="lazy">
+  <img src="/blog-assets/galileo-project-observatory-array.jpg" alt="Multi-sensor observatory array in the desert at dusk, with red and blue indicator lights glowing on the instruments" width="1344" height="768" loading="lazy">
   <figcaption>The Galileo Project operates three observatories, including an advanced facility in Las Vegas with units separated by 10 kilometers for multi-sensor triangulation across infrared, optical, audio, and radio wavelengths.</figcaption>
 </figure>
 
@@ -130,7 +128,7 @@ That consistency matters. The chair of the advisory council is not saying the ex
 ## The 40 Percent Problem
 
 <figure>
-  <img src="/blog-assets/uap-40-percent-unresolved-data.jpg" alt="Research documents on a desk showing aerial phenomena statistics with 40 percent highlighted, sensor calibration diagrams, and analysis papers" loading="lazy">
+  <img src="/blog-assets/uap-40-percent-unresolved-data.jpg" alt="Research documents on a desk showing aerial phenomena statistics with 40 percent highlighted, sensor calibration diagrams, and analysis papers" width="1344" height="768" loading="lazy">
   <figcaption>AARO's own analysis found that approximately 40 percent of reported phenomena in the Western U.S. orbs case lacked a reasonable explanation — the category of problem the council exists to address.</figcaption>
 </figure>
 

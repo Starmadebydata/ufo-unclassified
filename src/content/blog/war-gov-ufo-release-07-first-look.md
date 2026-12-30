@@ -9,8 +9,6 @@ featured: true
 readingTime: "9 min read"
 ---
 
-# PURSUE Release 07: A First Look at War.gov's Seventh UFO File Drop
-
 The Department of War published [PURSUE Release 07](https://www.war.gov/UFO/release/07/) on October 23, 2026, the seventh batch of declassified and historical Unidentified Anomalous Phenomena files posted to [War.gov/UFO](https://www.war.gov/UFO/).
 
 This is a first look, not a full analysis. It is built from the releasing office's own description and metadata for each record, not from a page-by-page read of the PDFs, so every claim below is attributed to what the descriptions say. The aim is to tell you what is in the batch and which files deserve a closer read.

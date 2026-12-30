@@ -1,21 +1,22 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBar from '../components/SearchBar.tsx';
+import EvidenceLightTable from '../components/EvidenceLightTable.astro';
 import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { documents, getFeaturedDocuments, getAllYears } from '../data/documents';
 import { AGENCY_INFO, CATEGORY_INFO } from '../data/types';
 import type { Agency } from '../data/types';
-import { fileThumbnailUrl, makeArchiveDatasetSchema, SITE_NAME } from '../config';
-import { cultureItems } from '../data/culture';
+import { ARCHIVE_DOI_URL, fileThumbnailUrl, makeArchiveDatasetSchema, SITE_NAME } from '../config';
+
 
 const homeFaqs = [
   {
     q: 'What declassified UFO documents are in the PURSUE archive?',
-    a: 'The UFO Declassified archive indexes all 394 public records from U.S. government PURSUE Releases 01 through 08 (May–November 2026). These declassified UFO documents and UAP files span 1944 to 2026 across 12 source groups including the Department of War, FBI, NASA, CIA, DOE, State Department, National Archives, and local law enforcement.',
+    a: 'The UFO Declassified archive indexes all 475 public records from U.S. government PURSUE Releases 01 through 09 (May–December 2026). These declassified UFO documents and UAP files span 1947 to 2026 across 14 source groups including the Department of War, FBI, NASA, CIA, FAA, DOE, State Department, National Archives, and local law enforcement.',
   },
   {
     q: 'How is UFO Declassified different from war.gov/UFO?',
-    a: 'War.gov/UFO publishes raw release packages with inconsistent filenames and no cross-batch filtering. UFO Declassified adds full-text search across all 394 declassified UFO documents, an interactive world sighting map, a video and image browser, source-status provenance labels, and a CC BY 4.0 CSV dataset archived on Zenodo.',
+    a: 'War.gov/UFO publishes raw release packages with inconsistent filenames and no cross-batch filtering. UFO Declassified adds full-text search across all 475 declassified UFO documents, an interactive world sighting map, a video and image browser, source-status provenance labels, and a CC BY 4.0 CSV dataset archived on Zenodo.',
   },
   {
     q: 'Are the Pentagon UAP videos and FBI files raw sensor data?',
@@ -32,7 +33,7 @@ const homeJsonLd = {
       '@id': `${siteUrl}#website`,
       name: SITE_NAME,
       url: siteUrl,
-      description: 'Searchable public archive of 394 U.S. government declassified UFO documents and UAP files released under PURSUE Releases 01–08.',
+      description: 'Searchable public archive of 475 U.S. government declassified UFO documents and UAP files released under PURSUE Releases 01–09.',
       potentialAction: {
         '@type': 'SearchAction',
         target: `${siteUrl}documents/?q={search_term_string}`,
@@ -44,7 +45,30 @@ const homeJsonLd = {
       '@id': `${siteUrl}#organization`,
       name: SITE_NAME,
       url: siteUrl,
-      logo: `${siteUrl}favicon.svg`,
+      description: 'Independent public-interest archive organizing declassified U.S. government UAP and UFO documents released under the PURSUE initiative.',
+      foundingDate: '2026-05-08',
+      founder: {
+        '@type': 'Person',
+        name: 'Flynn Lin',
+        url: `${siteUrl}about/flynn-lin/`,
+      },
+      email: 'contact@ufo-declassified.com',
+      logo: {
+        '@type': 'ImageObject',
+        url: `${siteUrl}og-default.png`,
+        width: 1200,
+        height: 630,
+      },
+      contactPoint: {
+        '@type': 'ContactPoint',
+        contactType: 'editorial',
+        email: 'contact@ufo-declassified.com',
+        url: `${siteUrl}contact/`,
+      },
+      sameAs: [
+        ARCHIVE_DOI_URL,
+        'https://github.com/Starmadebydata/ufo-unclassified',
+      ],
     },
     makeArchiveDatasetSchema(siteUrl),
     {
@@ -78,11 +102,11 @@ const yearRange = earliestYear && latestYear ? `${earliestYear}-${latestYear}` :
 const videoDocs = documents.filter(d => d.files.some(f => f.type === 'video'));
 const audioDocs = documents.filter(d => d.files.some(f => f.type === 'audio'));
 const imageDocs = documents.filter(d => d.files.some(f => f.type === 'image'));
-const release08Docs = documents.filter(d => (d.releaseLabel || 'Release 01') === 'Release 08');
-const release08Files = release08Docs.reduce((sum, d) => sum + d.files.length, 0);
-const release08VideoDocs = release08Docs.filter(d => d.files.some(f => f.type === 'video' || f.type === 'audio')).length;
-const release08PdfDocs = release08Docs.filter(d => d.files.some(f => f.type === 'pdf')).length;
-const release08AgencyCount = new Set(release08Docs.map(d => d.agency)).size;
+const release09Docs = documents.filter(d => (d.releaseLabel || 'Release 01') === 'Release 09');
+const release09Files = release09Docs.reduce((sum, d) => sum + d.files.length, 0);
+const release09MediaDocs = release09Docs.filter(d => d.files.some(f => f.type === 'video' || f.type === 'audio')).length;
+const release09PdfDocs = release09Docs.filter(d => d.files.some(f => f.type === 'pdf')).length;
+const release09AgencyCount = new Set(release09Docs.map(d => d.agency)).size;
 const searchSuggestions = ['Apollo 12 UFO', 'Apollo 12 transcript', 'Apollo 17 UAP', '65 HS1 834228961', 'DOW UAP PR46'];
 
 function documentPreviewUrl(doc: any): string | undefined {
@@ -109,6 +133,7 @@ function fileIconClass(type: string): string {
 const entryPoints = [
   {
     href: '/documents/',
+    image: '/images/evidence-room/specimen-folder.webp',
     label: 'Full Database',
     title: 'Search every record',
     body: `Open the complete archive with ${totalDocs} declassified UFO documents and filters for agency, file type, year, and category.`,
@@ -116,6 +141,7 @@ const entryPoints = [
   },
   {
     href: '/tools/videos/',
+    image: '/images/evidence-room/specimen-tape.webp',
     label: 'Video Browser',
     title: 'Pentagon UAP videos',
     body: 'Watch and filter every declassified military and law-enforcement UAP video with direct links to source records and caveats.',
@@ -123,6 +149,7 @@ const entryPoints = [
   },
   {
     href: '/tools/images/',
+    image: '/images/evidence-room/specimen-lens.webp',
     label: 'Image Browser',
     title: 'UAP photos & renderings',
     body: 'Inspect declassified NASA lunar photos, FBI witness digital renderings, and historical aerial imagery in a filterable gallery.',
@@ -130,6 +157,7 @@ const entryPoints = [
   },
   {
     href: '/tools/map/',
+    image: '/images/evidence-room/tool-map.webp',
     label: 'Sighting Map',
     title: 'UFO sightings world map',
     body: 'Explore every mappable PURSUE record on an interactive world map with honest regional versus exact-site precision markers.',
@@ -137,6 +165,7 @@ const entryPoints = [
   },
   {
     href: '/topics/',
+    image: '/images/evidence-room/method-index.webp',
     label: 'Case Files',
     title: 'Living case files & guides',
     body: 'Start from curated hubs for Triangular UAP, the 1952 Tremonton film, Green Fireballs, FBI files, and NASA Apollo records.',
@@ -144,6 +173,7 @@ const entryPoints = [
   },
   {
     href: '/timeline/',
+    image: '/images/evidence-room/method-archive.webp',
     label: 'Timeline',
     title: 'Scan by year',
     body: 'Move through declassified UFO documents chronologically to compare 1940s flying-disc files with 2020s sensor reports.',
@@ -198,87 +228,41 @@ const trendingSearches = [
 ---
 <BaseLayout title="Home">
   <script type="application/ld+json" set:html={JSON.stringify(homeJsonLd)} slot="head" />
-  <section class="landing-hero relative overflow-hidden flex items-center">
-    <div class="absolute inset-0 z-0" aria-hidden="true">
-      <img 
-        src="/hero-bg.webp" 
-        alt="" 
-        width="1024"
-        height="1024"
-        class="w-full h-full object-cover object-center scale-110 blur-[2px]"
-        loading="eager"
-        fetchpriority="high"
-      />
-      <div class="absolute inset-0 bg-gradient-to-b from-space-950/82 via-space-950/58 to-space-950/96"></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-space-950/72 via-transparent to-space-950/72"></div>
+  <div class="home-release-bar">
+    <div class="container-narrow">
+      <p><strong>Release 09</strong> · {release09Docs.length} new records are now indexed</p>
+      <div>
+        <a href="/documents/?release=Release%2009">Open the batch</a>
+        <a href="/blog/war-gov-ufo-release-09-first-look/">Read the first look</a>
+      </div>
     </div>
-    <div class="absolute inset-0 hero-grid opacity-20 z-[1]"></div>
-    <div class="absolute inset-0 z-[1] pointer-events-none" style="background: repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,0,0,0.02) 3px, rgba(0,0,0,0.02) 6px);"></div>
-    <div class="absolute inset-0 overflow-hidden pointer-events-none z-[2]" aria-hidden="true">
-      <div class="absolute left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-glow/40 to-transparent" style="animation: scanDown 8s linear infinite;"></div>
-    </div>
+  </div>
 
-    <div class="container-narrow relative z-10 py-10 md:py-24">
-      <div class="mx-auto max-w-4xl text-center fade-up">
-        <div class="mb-5 md:mb-7 inline-block">
-          <span class="stamp-declassified">DECLASSIFIED — MAY 2026</span>
-        </div>
-
-        <a href="/documents/?release=Release%2008" class="release-alert mx-auto mb-5 md:mb-7" aria-label="Open War.gov Release 08 UFO files">
-          <span class="release-alert__marker">Release 08</span>
-          <span class="release-alert__text">
-            <strong>War.gov published the eighth UFO file release.</strong>
-            <span>{release08Docs.length} new records are now indexed.</span>
-          </span>
-          <span class="release-alert__cta">Open batch →</span>
-        </a>
-
-        <a href="/blog/war-gov-ufo-release-08-first-look/" class="news-alert mx-auto mb-5 md:mb-7" aria-label="Read the first look at PURSUE Release 08">
-          <span class="news-alert__marker">Nov 20</span>
-          <span class="news-alert__text">
-            <strong>First look at Release 08: 43 records, 3 new videos.</strong>
-            <span>A 2023 AARO radar slide, Senator Reid's AATIP/AAWSAP SAP letters, 1952 CIA memos, and Kelly Johnson's 1953 sighting.</span>
-          </span>
-          <span class="news-alert__cta">Read the first look →</span>
-        </a>
-
-        <h1 class="font-display text-3xl md:text-5xl lg:text-6xl font-black text-white leading-[1.12] mb-5 md:mb-6 tracking-wide uppercase glitch-text">
-          Declassified UFO Documents<br class="hidden sm:block"/>
-          <span class="glow-red">394 PURSUE UAP Files</span>
-        </h1>
-
-        <p class="text-base md:text-lg text-space-100 leading-relaxed mb-6 md:mb-8 max-w-2xl mx-auto font-light">
-          Search <strong class="text-white font-semibold">{totalDocs} declassified UFO documents</strong> and <strong class="text-white font-semibold">{totalFiles} official UAP files</strong> from War.gov PURSUE Releases 01–08 across DOW, FBI, NASA, CIA, and DOE.
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="container-narrow home-hero__grid">
+      <div class="home-hero__copy">
+        <h1 id="home-title" class="font-display">Declassified UFO Documents <span>{totalDocs} PURSUE UAP Files</span></h1>
+        <p class="home-hero__summary">
+          Search <strong>{totalDocs} declassified UFO documents</strong> and <strong>{totalFiles} official UAP files</strong> from War.gov PURSUE Releases 01–09 across DOW, FBI, NASA, CIA, FAA, and DOE.
         </p>
-
-        <div class="flex flex-wrap justify-center gap-5 md:gap-10 mb-7 md:mb-9">
+        <SearchBar client:load indexUrl="/search-index.json" suggestedQueries={searchSuggestions} />
+        <div class="home-hero__actions">
+          <a href="/documents/?release=Release%2009" class="home-button home-button--release" id="cta-release-09">View Release 09 files</a>
+          <a href="/documents/" class="home-button home-button--browse" id="cta-browse">Browse full database</a>
+        </div>
+        <dl class="home-stats" aria-label="Archive coverage">
           {[
             { val: totalDocs, label: 'Records' },
             { val: totalFiles, label: 'Files' },
             { val: videoDocs.length, label: 'Videos' },
             { val: audioDocs.length, label: 'Audio' },
             { val: governmentAgencyCount, label: 'Agencies' },
-          ].map((stat, i) => (
-            <div class="text-center group" style={`animation: fadeUp 0.5s ease-out ${i * 0.1}s both;`}>
-              <div class="text-xl md:text-3xl font-display font-black text-white tracking-wider group-hover:text-cyan-bright transition-colors">{stat.val}</div>
-              <div class="text-[10px] font-mono text-space-300 uppercase tracking-[0.18em] mt-1">{stat.label}</div>
-            </div>
+          ].map(stat => (
+            <div><dd>{stat.val}</dd><dt>{stat.label}</dt></div>
           ))}
-        </div>
-
-        <div class="mb-5 md:mb-7">
-          <SearchBar client:load indexUrl="/search-index.json" suggestedQueries={searchSuggestions} />
-        </div>
-
-        <div class="flex flex-col sm:flex-row gap-3 justify-center">
-          <a href="/documents/?release=Release%2008" class="release02-action inline-flex items-center justify-center gap-2 px-8 py-3 font-mono font-bold text-xs tracking-wider uppercase rounded transition-all" id="cta-release-08">
-            View Release 08 Files →
-          </a>
-          <a href="/documents/" class="primary-action inline-flex items-center justify-center gap-2 px-8 py-3 bg-cyan-glow/95 hover:bg-cyan-bright text-space-950 font-mono font-bold text-xs tracking-wider uppercase rounded transition-all hover:shadow-lg hover:shadow-cyan-glow/25" id="cta-browse">
-            Browse Full Database →
-          </a>
-        </div>
+        </dl>
       </div>
+      <EvidenceLightTable />
     </div>
   </section>
 
@@ -286,33 +270,39 @@ const trendingSearches = [
     <NewsletterSignup variant="home" />
   </section>
 
-  <section class="container-narrow pt-10 pb-4">
-    <div class="release02-briefing">
-      <div class="release02-copy">
-        <div class="release02-eyebrow">New public release · November 20, 2026</div>
-        <h2>War.gov Release 08 adds an eighth batch of UFO files</h2>
-        <p>
-          This 43-file batch brings back military video (three CENTCOM infrared/electro-optical clips from the Middle East) alongside an AARO preliminary analysis of an unresolved 2023 radar track over the western United States, eight AAWSAP/BAASS records including Senator Harry Reid's 2009 Special Access Program request and DIA's rejection memo, six 1952 CIA Office of Scientific Intelligence memos, and 25 historical Air Force reports from 1949 to 1966 including Lockheed Chief Engineer Kelly Johnson's 1953 California sighting.
-        </p>
-        <div class="release02-links">
-          <a href="/documents/?release=Release%2008">Browse Release 08</a>
-          <a href="/blog/war-gov-ufo-release-08-first-look/">Read the first look</a>
-        </div>
-      </div>
-      <div class="release02-metrics" aria-label="Release 08 file summary">
-        {[
-          { value: release08Docs.length, label: 'Records' },
-          { value: release08Files, label: 'Files' },
-          { value: release08PdfDocs, label: 'PDFs' },
-          { value: release08VideoDocs, label: 'Video/Audio' },
-          { value: release08AgencyCount, label: 'Agencies' },
-        ].map(item => (
-          <div class="release02-metric">
-            <span>{item.value}</span>
-            <small>{item.label}</small>
+  <section class="release-ledger" aria-labelledby="release-title">
+    <div class="container-narrow">
+      <div class="release-ledger__grid">
+        <div class="release-ledger__copy">
+          <p class="release-ledger__date">New public release · December 11, 2026</p>
+          <h2 id="release-title">War.gov Release 09 adds 81 files — including the first FAA SkyWatch reports</h2>
+          <p>
+            The largest single tranche to date adds 81 records across three agencies: 58 historical records from the July–September 1952 Washington, D.C., Maryland, and Virginia sighting wave (including Maj. Gen. John A. Samford's July 29, 1952 Pentagon press conference transcript and three-part audio), the first 12 Federal Aviation Administration SkyWatch incident reports (2015–2024), 8 U.S. Navy Aviation Hazard Reports over the Atlantic Ocean (2013–2019), a 2026 AARO Memorandum for Record on a reported "smoke-like object" at a national security site, and 2 National Archives emails from the George W. Bush Presidential Library.
+          </p>
+          <div class="release-ledger__links">
+            <a href="/documents/?release=Release%2009">Browse Release 09</a>
+            <a href="/blog/war-gov-ufo-release-09-first-look/">Read the first look</a>
           </div>
-        ))}
+        </div>
+        <figure class="release-ledger__visual">
+          <div class="release-ledger__stage">
+            <img src="/images/evidence-room/release-desert.webp" width="1240" height="312" alt="" loading="lazy" />
+            <svg class="release-ledger__scale" viewBox="0 0 140 36" width="140" height="36" aria-hidden="true"><path d="M2 18h136M2 12v12M36 14v8M70 12v12M104 14v8M138 12v12" stroke="currentColor" fill="none"/><circle cx="96" cy="18" r="7" fill="none" stroke="currentColor"/></svg>
+          </div>
+          <figcaption>Atmospheric AI illustration · no craft or evidentiary claims · SVG scale is a separate interface layer.</figcaption>
+        </figure>
       </div>
+      <dl class="release-ledger__metrics" aria-label="Release 09 file summary">
+        {[
+          { value: release09Docs.length, label: 'Records' },
+          { value: release09Files, label: 'Files' },
+          { value: release09PdfDocs, label: 'PDFs' },
+          { value: release09MediaDocs, label: 'Video / audio' },
+          { value: release09AgencyCount, label: 'Agencies' },
+        ].map(item => (
+          <div><dd>{item.value}</dd><dt>{item.label}</dt></div>
+        ))}
+      </dl>
     </div>
   </section>
 
@@ -322,7 +312,7 @@ const trendingSearches = [
         { label: 'Source', value: 'war.gov/UFO', detail: 'Public government release' },
         { label: 'Indexed', value: `${totalFiles} files`, detail: `${totalDocs} searchable records` },
         { label: 'Coverage', value: `${imageDocs.length} image sets`, detail: `${videoDocs.length} video and ${audioDocs.length} audio records` },
-        { label: 'Updated', value: 'November 20, 2026', detail: `${release08Docs.length} Release 08 records added` },
+        { label: 'Updated', value: 'December 11, 2026', detail: `${release09Docs.length} Release 09 records added` },
       ].map(item => (
         <div class="bg-space-900/95 p-5">
           <div class="text-[10px] font-mono uppercase tracking-[0.22em] text-space-300">{item.label}</div>
@@ -357,13 +347,15 @@ const trendingSearches = [
     </div>
     <p class="text-space-300 mb-8 text-sm font-mono">Choose the fastest route into the archive.</p>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4">
+    <div class="archive-paths">
       {entryPoints.map(item => (
-        <a href={item.href} class="doc-card p-5 group cursor-pointer">
-          <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-cyan-bright">{item.label}</div>
-          <h3 class="mt-4 font-display text-base font-bold text-white group-hover:text-cyan-bright transition-colors">{item.title}</h3>
-          <p class="mt-3 text-sm leading-relaxed text-space-200">{item.body}</p>
-          <div class="mt-5 text-[10px] font-mono uppercase tracking-[0.16em] text-space-300">{item.meta}</div>
+        <a href={item.href} class="archive-path">
+          <img src={item.image} width="560" height="315" alt="" loading="lazy" />
+          <div class="archive-path__copy">
+            <small>{item.label} · {item.meta}</small>
+            <h3>{item.title}</h3>
+            <p>{item.body}</p>
+          </div>
         </a>
       ))}
     </div>
@@ -405,6 +397,8 @@ const trendingSearches = [
               <img 
                 src={previewUrl}
                 alt={doc.title}
+                width="640"
+                height="360"
                 class="featured-thumb w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
               />
@@ -495,10 +489,10 @@ const trendingSearches = [
       </div>
       <div class="prose prose-invert max-w-none text-space-100 space-y-4 text-sm">
         <p>
-          The <strong class="text-white">Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)</strong> is a U.S. government initiative launched on May 8, 2026 to release declassified UFO documents and official UAP files through <a href="https://war.gov/UFO" target="_blank" rel="noopener" class="text-cyan-bright hover:underline">war.gov/UFO</a>.
+          The <strong class="text-white">Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)</strong> is a U.S. government initiative launched on May 8, 2026 to release declassified UFO documents and official UAP files through <a href="https://www.war.gov/UFO/" target="_blank" rel="noopener" class="text-cyan-bright hover:underline">war.gov/UFO</a>.
         </p>
         <p>
-          Across eight tranches published between May and November 2026, agencies including the Department of War (DOW), FBI, NASA, CIA, Department of Energy, State Department, National Archives, and Colorado local law enforcement have released <strong class="text-white">{totalDocs} indexed records</strong> spanning 1944 to 2026. UFO Declassified turns those raw release bundles into a searchable research archive with direct provenance links, source-status labels, an interactive <a href="/tools/map/" class="text-cyan-bright hover:underline">UFO sightings world map</a>, and an open CSV dataset (<a href="/tools/stats/" class="text-cyan-bright hover:underline">Archive Statistics &amp; Citation</a>).
+          Across nine tranches published between May and December 2026, agencies including the Department of War (DOW), FBI, NASA, CIA, FAA, Department of Energy, State Department, National Archives, and Colorado local law enforcement have released <strong class="text-white">{totalDocs} indexed records</strong> spanning 1947 to 2026. UFO Declassified turns those raw release bundles into a searchable research archive with direct provenance links, source-status labels, an interactive <a href="/tools/map/" class="text-cyan-bright hover:underline">UFO sightings world map</a>, and an open CSV dataset (<a href="/tools/stats/" class="text-cyan-bright hover:underline">Archive Statistics &amp; Citation</a>).
         </p>
       </div>
 
@@ -518,6 +512,7 @@ const trendingSearches = [
             <tr><td class="py-2 pr-4 text-cyan-bright">Release 03–04</td><td class="py-2 pr-4">Jun 12 &amp; Jul 10</td><td class="py-2 pr-4">CIA Robertson Panel (1953), Blue Book Special Report 14, Gemini 4 debriefings, 32 AARO/DOD videos</td><td class="py-2"><a href="/topics/pursue-release-04/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
             <tr><td class="py-2 pr-4 text-cyan-bright">Release 05–06</td><td class="py-2 pr-4">Aug 7 &amp; Oct 2</td><td class="py-2 pr-4">FBI FD-302 renderings, 1952 Tremonton Utah film (PR159), Ruppelt audio, AAWSAP DIRD papers, Colorado LLE</td><td class="py-2"><a href="/topics/pursue-release-06/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
             <tr><td class="py-2 pr-4 text-cyan-bright">Release 07–08</td><td class="py-2 pr-4">Oct 23 &amp; Nov 20</td><td class="py-2 pr-4">AARO Triangular UAP MFR (D176), Utah Ranch/BAASS (D174), Harry Reid 2009 SAP letters (D183/D185), D165 radar slide</td><td class="py-2"><a href="/topics/pursue-release-08/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
+            <tr><td class="py-2 pr-4 text-cyan-bright">Release 09</td><td class="py-2 pr-4">Dec 11</td><td class="py-2 pr-4">First 12 FAA SkyWatch reports, 8 Navy Atlantic hazard reports, 1952 Washington D.C. wave &amp; Gen. Samford audio, 2026 AARO MFR (D276), 2 NARA emails</td><td class="py-2"><a href="/topics/pursue-release-09/" class="text-cyan-bright hover:underline">Explore →</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -537,9 +532,50 @@ const trendingSearches = [
   </section>
 
   <style>
-    @keyframes scanDown {
-      from { top: -1px; }
-      to { top: 100%; }
+    .home-release-bar { border-bottom: 1px solid #66736a55; }
+    .home-release-bar .container-narrow { min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; font-size: .76rem; }
+    .home-release-bar p { margin: 0; color: var(--archive-muted); }
+    .home-release-bar strong { color: #e2a08e; font-weight: 650; }
+    .home-release-bar .container-narrow > div { display: flex; flex: none; gap: 1.25rem; }
+    .home-release-bar a { min-height: 44px; display: inline-flex; align-items: center; color: var(--archive-ink); }
+    .home-hero { padding-block: 4rem; }
+    .home-hero__grid { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(430px, .98fr); align-items: center; gap: 3.5rem; }
+    .home-hero__copy { min-width: 0; }
+    .home-hero h1 { margin: 0; max-width: 680px; font-size: clamp(3.5rem, 5.3vw, 5rem); font-weight: 430; line-height: .97; letter-spacing: -.045em; }
+    .home-hero h1 span { display: block; margin-top: 1.25rem; color: var(--archive-amber); font-family: var(--font-sans); font-size: clamp(1.05rem, 1.55vw, 1.3rem); font-weight: 560; letter-spacing: .015em; line-height: 1.3; }
+    .home-hero__summary { max-width: 610px; margin: 1.5rem 0 1.75rem; color: var(--archive-muted); font-size: .95rem; line-height: 1.75; }
+    .home-hero__summary strong { color: var(--archive-ink); font-weight: 580; }
+    .home-hero__actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.5rem; }
+    .home-button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; border: 1px solid var(--archive-border); border-radius: 2px; font-size: .78rem; font-weight: 650; text-decoration: none; }
+    .home-button--release { border-color: var(--archive-amber); background: var(--archive-amber); color: #171b17; }
+    .home-button--browse { color: var(--archive-ink); }
+    .home-button--browse:hover { border-color: var(--archive-teal); color: var(--archive-teal); }
+    .home-stats { display: grid; grid-template-columns: repeat(5, 1fr); margin: 2.1rem 0 0; padding-top: 1.25rem; border-top: 1px solid #66736a66; }
+    .home-stats div + div { padding-left: .8rem; border-left: 1px solid #66736a55; }
+    .home-stats dd { margin: 0 0 .1rem; color: var(--archive-ink); font-size: 1.35rem; font-weight: 540; font-variant-numeric: tabular-nums; line-height: 1.2; }
+    .home-stats dt { color: var(--archive-muted); font-size: .66rem; }
+    .release-ledger__scale { position: absolute; right: 1.25rem; bottom: 1.25rem; width: 140px; color: var(--archive-amber); }
+    @media (max-width: 1100px) {
+      .home-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(400px, .95fr); gap: 2rem; }
+      .home-hero h1 { font-size: 3.7rem; }
+    }
+    @media (max-width: 900px) {
+      .home-hero__grid { grid-template-columns: 1fr; }
+      .home-hero__copy { max-width: 680px; }
+      .home-hero { padding-block: 3rem; }
+      .home-hero h1 { font-size: clamp(3.4rem, 9vw, 4.8rem); }
+    }
+    @media (max-width: 600px) {
+      .home-release-bar .container-narrow { align-items: flex-start; flex-direction: column; gap: 0; padding-block: .5rem; }
+      .home-release-bar .container-narrow > div { width: 100%; justify-content: space-between; }
+      .home-hero { padding-block: 2.5rem; }
+      .home-hero h1 { font-size: clamp(3rem, 14vw, 4rem); }
+      .home-hero h1 span { margin-top: 1rem; font-size: 1rem; }
+      .home-hero__summary { font-size: .9rem; }
+      .home-hero__actions { display: grid; grid-template-columns: 1fr; }
+      .home-stats { grid-template-columns: repeat(3, 1fr); row-gap: 1rem; }
+      .home-stats div + div { padding-left: .65rem; }
+      .home-stats div:nth-child(4) { padding-left: 0; border-left: 0; }
     }
   </style>
 </BaseLayout>

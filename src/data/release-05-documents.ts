@@ -13,7 +13,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1950,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Montana & Utah, USA",
       "region": "North America",
@@ -33,7 +33,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D098_Film-Analysis-of-Unidentified-Objects_1953.pdf",
         "size": 65760070,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-D098, Film Analysis of Unidentified Objects, 1953."
       }
@@ -63,7 +63,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2002,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Afghanistan",
       "region": "Central Asia",
@@ -81,7 +81,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D025_Digital-Rendering_Airborne-Triangle_2002.jpg",
         "size": 2168856,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D025, Digital Rendering, \"Airborne Triangle,\" 2002."
       }
@@ -111,7 +111,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2023,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Colorado Springs, Colorado",
       "region": "North America",
@@ -129,7 +129,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D027_Digital-Rendering_Dark-Translucent-Triangle_2023.pdf",
         "size": 774734,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D027, Digital Rendering, \"Dark Translucent Triangle,\" 2023."
       }
@@ -159,7 +159,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2011,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI-UAP-D029 is the sole rendering the FBI prepared for FD-302 interview record FBI-UAP-D028, which documents \"Dark Triangle with Lights\" (2011). This image is an artistic interpretation of a reported incident potentially involving unidentified anomalous phenomena (UAP) in June or July of 2011. This image is based upon a first-hand description provided by two former U.S. military service members, as described in FBI-UAP-D028. The Federal Bureau of Investigation prepared this digital rendering in 2026 as a visual aid in support of the PURSUE initiative.",
     "keyFindings": [
@@ -171,7 +171,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D029_Digital-Rendering_Dark-Triangle-with-Lights_2011.jpg",
         "size": 123327,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D029, Digital Rendering, \"Dark Triangle with Lights,\" 2011."
       }
@@ -201,7 +201,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2023,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Colorado Springs, Colorado",
       "region": "North America",
@@ -219,7 +219,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D031_Digital-Rendering_Large-Triangle-with-Red-Lights_2023.jpg",
         "size": 649050,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D031, Digital Rendering, \"Large Triangle with Red Lights,\" 2023."
       }
@@ -249,7 +249,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -267,7 +267,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D038_Digital-Rendering-1_Multiple-Red-Lights_2026.pdf",
         "size": 119935,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D038, Digital Rendering 1, \"Multiple Red Lights,\" 2026."
       }
@@ -296,7 +296,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -314,7 +314,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D039_Digital-Rendering-2_Multiple-Red-Lights_2026.pdf",
         "size": 631040,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D039, Digital Rendering 2, \"Multiple Red Lights,\" 2026."
       }
@@ -344,7 +344,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -362,7 +362,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D041_Digital-Rendering-1_Multiple-Red-Lights_2026.pdf",
         "size": 652906,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D041, Digital Rendering 1, \"Multiple Red Lights,\" 2026."
       }
@@ -391,7 +391,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -409,7 +409,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D042_Digital-Rendering-2_Multiple-Red-Lights_2026.pdf",
         "size": 134379,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D042, Digital Rendering 2, \"Multiple Red Lights,\" 2026."
       }
@@ -438,7 +438,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1965,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Caribbean Sea (near Puerto Rico)",
       "region": "Caribbean",
@@ -458,7 +458,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-D022_Unidentified-Flying-Object-Reported-near-Puerto-Rico_1965.pdf",
         "size": 639051,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for CIA-UAP-D022, Unidentified Flying Object Reported near Puerto Rico, 1965."
       }
@@ -487,7 +487,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1965,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Caribbean Sea (near Puerto Rico)",
       "region": "Caribbean",
@@ -506,7 +506,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-D023_Briefing-Notes-for-Mr-Walter-Elder.pdf",
         "size": 205058,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for CIA-UAP-D023, Briefing Notes for Mr. Walter Elder."
       }
@@ -535,7 +535,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1963,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Bahia, Brazil",
       "region": "South America",
@@ -555,7 +555,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOS-UAP-D001_Diplomatic-Cable_Brazil_November-14-1963.pdf",
         "size": 848958,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for DOS-UAP-D001, Diplomatic Cable, Brazil, November 14, 1963."
       }
@@ -584,7 +584,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1963,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Bahia, Brazil",
       "region": "South America",
@@ -604,7 +604,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOS-UAP-D002_Diplomatic-Cable_Brazil_November-20-1963.pdf",
         "size": 1010496,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for DOS-UAP-D002, Diplomatic Cable, Brazil, November 20, 1963."
       }
@@ -633,7 +633,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1947,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Sweden",
       "region": "Europe",
@@ -653,7 +653,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D099_Intelligence-Review-of-Ghost-Rocket-Incidents_1947.pdf",
         "size": 1165464,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-D099, Intelligence Review of \"Ghost Rocket\" Incidents, 1947."
       }
@@ -683,7 +683,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1947,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "This file is a collection of U.S. Government memoranda and correspondence relating to \"Project Sign,\" a 1948 U.S. Air Force program to investigate reports of high-performance airborne objects. The documents characterize some of these reports as being consistent with \"real\" objects rather than fabrications or resulting from perceptual errors. The U.S. Air Force cites the reported characteristics of the phenomena, e.g., high speed and maneuverability, as exceeding known performance envelopes of U.S.",
     "keyFindings": [
@@ -697,7 +697,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D100_Air-Materiel-Command-Report-on-UFOs_1947-1948.pdf",
         "size": 40873795,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-D100, Air Materiel Command Report on Unidentified Flying Objects, 1947-1948."
       }
@@ -727,7 +727,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2021,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Gulf of Oman",
       "region": "Middle East",
@@ -747,7 +747,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D101_IIR_Unresolved-UAP-Report-Gulf-of-Oman_2021.pdf",
         "size": 6207177,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-D101, Intelligence Information Report, Unresolved UAP Report, Gulf of Oman, 2021."
       }
@@ -777,7 +777,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2021,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Gulf of Oman",
       "region": "Middle East",
@@ -797,7 +797,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887401.mp4",
         "size": 20921441,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR117, Unresolved UAP Report, Gulf of Oman, 2021.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887401.jpg"
@@ -828,7 +828,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2021,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Gulf of Oman",
       "region": "Middle East",
@@ -848,7 +848,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887407.mp4",
         "size": 24285664,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR118, Unresolved UAP Report, Gulf of Oman, 2021.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887407.jpg"
@@ -879,7 +879,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2021,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Gulf of Oman",
       "region": "Middle East",
@@ -899,7 +899,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887421.mp4",
         "size": 2137188,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR119, Unresolved UAP Report, Gulf of Oman, 2021.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887421.jpg"
@@ -930,7 +930,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2021,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Gulf of Oman",
       "region": "Middle East",
@@ -950,7 +950,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887427.mp4",
         "size": 10309926,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR120, Unresolved UAP Report, Gulf of Oman, 2021.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887427.jpg"
@@ -981,7 +981,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2021,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Gulf of Oman",
       "region": "Middle East",
@@ -1001,7 +1001,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887439.mp4",
         "size": 23888704,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR121, Unresolved UAP Report, Gulf of Oman, 2021.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887439.jpg"
@@ -1032,7 +1032,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2021,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Gulf of Oman",
       "region": "Middle East",
@@ -1052,7 +1052,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887446.mp4",
         "size": 16655319,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR122, Unresolved UAP Report, Gulf of Oman, 2021.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887446.jpg"
@@ -1083,7 +1083,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2019,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Pacific Ocean",
       "region": "Indo-Pacific",
@@ -1103,7 +1103,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887456.mp4",
         "size": 44374313,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR123, Unresolved UAP Report, Pacific Ocean, 2019.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887456.jpg"
@@ -1134,7 +1134,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2019,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Pacific Ocean",
       "region": "Indo-Pacific",
@@ -1154,7 +1154,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887460.mp4",
         "size": 64220001,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR124, Unresolved UAP Report, Pacific Ocean, 2019.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887460.jpg"
@@ -1185,7 +1185,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2019,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Pacific Ocean",
       "region": "Indo-Pacific",
@@ -1205,7 +1205,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887376.mp4",
         "size": 33432958,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR125, Unresolved UAP Report, Pacific Ocean, 2019.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887376.jpg"
@@ -1236,7 +1236,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2019,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Pacific Ocean",
       "region": "Indo-Pacific",
@@ -1256,7 +1256,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887380.mp4",
         "size": 76097072,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR126, Unresolved UAP Report, Pacific Ocean, 2019.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887380.jpg"
@@ -1286,7 +1286,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2019,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Pacific Ocean",
       "region": "Indo-Pacific",
@@ -1306,7 +1306,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887384.mp4",
         "size": 84200638,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR127, Unresolved UAP Report, Pacific Ocean, 2019.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887384.jpg"
@@ -1336,7 +1336,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2025,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Middle East",
       "region": "Middle East",
@@ -1354,7 +1354,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887390.mp4",
         "size": 52521786,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR134, Unresolved UAP Report, Middle East, 2025.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887390.jpg"
@@ -1385,7 +1385,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2023,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Middle East",
       "region": "Middle East",
@@ -1403,7 +1403,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887413.mp4",
         "size": 12254621,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR136, Unresolved UAP Report, Middle East, 2023.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887413.jpg"
@@ -1434,7 +1434,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2025,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Middle East",
       "region": "Middle East",
@@ -1452,7 +1452,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887419.mp4",
         "size": 11181518,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR142, Unresolved UAP Report, Middle East, 2025.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887419.jpg"
@@ -1483,7 +1483,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2023,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Middle East",
       "region": "Middle East",
@@ -1501,7 +1501,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887426.mp4",
         "size": 55174849,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for DOW-UAP-PR149, Unresolved UAP Report, Middle East, 2023.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887426.jpg"
@@ -1532,7 +1532,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 1963,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Bahia, Brazil",
       "region": "South America",
@@ -1552,7 +1552,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "EOP-UAP-D001_NASC-Inquiry-into-Bahia-Brazil-Incident_November-13-1963.pdf",
         "size": 126624,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for EOP-UAP-D001, NASC Inquiry into Bahia, Brazil Incident, November 13, 1963."
       }
@@ -1582,7 +1582,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2002,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Bagram, Afghanistan",
       "region": "Central Asia",
@@ -1601,7 +1601,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D024_FD-302_Airborne-Lights-and-Triangle_2002_2023-2024.pdf",
         "size": 1608243,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D024, FD-302, \"Airborne Lights and Triangle,\" 2002, 2023-2024."
       }
@@ -1631,7 +1631,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2023,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Colorado Springs, Colorado",
       "region": "North America",
@@ -1649,7 +1649,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D026_FD-302_Dark-Translucent-Triangle_2023.pdf",
         "size": 522591,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D026, FD-302, \"Dark Translucent Triangle,\" 2023."
       }
@@ -1679,7 +1679,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2011,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "This document is an FBI FD-302, a form the Federal Bureau of Investigation (FBI) uses to record interviews. This FD-302 records an April 2025 interview with two former U.S. military service members, in which the interviewees describe an incident potentially involving unidentified anomalous phenomena (UAP) in June or July of 2011. An FBI digital rendering based upon the observers' descriptions accompanies this document, under the title FBI-UAP-D029.",
     "keyFindings": [
@@ -1691,7 +1691,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D028_FD-302_Dark-Triangle-with-Lights_2011.pdf",
         "size": 1330526,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D028, FD-302, \"Dark Triangle with Lights,\" 2011."
       }
@@ -1721,7 +1721,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2023,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Colorado Springs, Colorado",
       "region": "North America",
@@ -1739,7 +1739,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D030_FD-302_Large-Triangle-with-Red-Lights_2023.pdf",
         "size": 456735,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D030, FD-302, \"Large Triangle with Red Lights,\" 2023."
       }
@@ -1769,7 +1769,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -1788,7 +1788,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D032_FD-302_Slow-moving-Objects_2026.pdf",
         "size": 1270489,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D032, FD-302, \"Slow-moving Objects,\" 2026."
       }
@@ -1817,7 +1817,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -1835,7 +1835,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D033_FD-302_Thermally-Elevated-Aerial-Object_2026.pdf",
         "size": 255185,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D033, FD-302, \"Thermally Elevated Aerial Object,\" 2026."
       }
@@ -1865,7 +1865,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -1883,7 +1883,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D037_FD-302_Multiple-Red-Lights_2026.pdf",
         "size": 583708,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D037, FD-302, \"Multiple Red Lights,\" 2026."
       }
@@ -1913,7 +1913,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -1931,7 +1931,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D040_FD-302_Multiple-Red-Lights_2026.pdf",
         "size": 1870080,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-D040, FD-302, \"Multiple Red Lights,\" 2026."
       }
@@ -1961,7 +1961,7 @@ export const release05Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-08-07",
     "releaseLabel": "Release 05",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America",
@@ -1979,7 +1979,7 @@ export const release05Documents: DeclassifiedDocument[] = [
         "type": "video",
         "filename": "DOD_111887430.mp4",
         "size": 1235067,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 05 source asset for FBI-UAP-PR007, \"Slow-moving Objects,\" 2026.",
         "thumbnailUrl": "/video-thumbnails/DOD_111887430.jpg"

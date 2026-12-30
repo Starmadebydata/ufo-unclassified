@@ -10,8 +10,6 @@ featured: false
 readingTime: "10 min read"
 ---
 
-# Every NASA Apollo UFO Photo Just Declassified — Full Analysis
-
 When the PURSUE initiative released its first batch of 162 declassified files on May 8, 2026, the NASA contribution immediately caught global attention. Twelve files spanning the Apollo and Gemini programs — including six high-resolution images from the lunar surface — were made publicly available for the first time.
 
 This article examines each NASA file in detail, placing them within their mission context and analyzing what they reveal.
@@ -155,7 +153,7 @@ The Skylab crews conducted extensive Earth observation experiments and photograp
 3. Scientific instruments aboard could potentially record phenomena
 4. The station's orientation could be adjusted for better observation
 
-[Read the Skylab debriefing →](https://war.gov/UFO)
+[Read the Skylab debriefing →](https://www.war.gov/UFO/)
 
 ---
 
@@ -175,7 +173,7 @@ The mission launched on November 11, 1966. However, the audio file is dated Dece
 
 The audio format itself is significant. In the Gemini era, voice communications were recorded on analog tapes. The fact that this recording survived and was identified for UAP-related disclosure suggests it contains content that reviewers in 2026 considered relevant.
 
-[Listen to the Gemini audio →](https://war.gov/UFO)
+[Listen to the Gemini audio →](https://www.war.gov/UFO/)
 
 ---
 
@@ -223,8 +221,8 @@ All twelve NASA files are available in our archive:
 - [Apollo 17 Visual Media](/documents/nasa-uap-vm6-apollo-17-1972/)
 - [Apollo 17 Science Debriefing (1973)](/documents/nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973/)
 - [Apollo 17 Technical Debriefing (1973)](/documents/nasa-uap-d6-apollo-17-technical-crew-debriefing-1973/)
-- [Skylab Technical Debriefing (1973)](https://war.gov/UFO)
-- [Gemini Audio Recording (1965)](https://war.gov/UFO)
+- [Skylab Technical Debriefing (1973)](https://www.war.gov/UFO/)
+- [Gemini Audio Recording (1965)](https://www.war.gov/UFO/)
 
 Browse the full archive by visiting our [NASA agency page →](/agencies/nasa/)
 

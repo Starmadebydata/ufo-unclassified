@@ -12,7 +12,7 @@ const years = documents.map(d => d.year).filter(Boolean) as number[];
 const releases = [...new Set(documents.map(d => d.releaseLabel || 'Release 01'))];
 
 const csvUrl = 'https://raw.githubusercontent.com/Starmadebydata/ufo-unclassified/main/dataset/uap-documents.csv';
-const zenodoSearchUrl = 'https://zenodo.org/api/records?q=%22PURSUE%20UAP%20Documents%20Dataset%22&sort=newest';
+const githubDatasetUrl = 'https://github.com/Starmadebydata/ufo-unclassified/tree/main/dataset';
 
 const citationExample =
   'UFO Declassified. "Utah Ranch Investigation Report, April 2010." U.S. Department of War, 2010. PURSUE Release 07, released October 23, 2026. https://ufo-declassified.com/documents/. Accessed November 2, 2026.';
@@ -30,7 +30,7 @@ const datasetCitation = `Starmadebydata. PURSUE UAP Documents Dataset. Zenodo. $
       <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider">For Journalists &amp; Researchers</h1>
       <p class="text-space-300 text-sm mt-3 max-w-2xl">
         UFO Declassified is an independent archive organizing the declassified UAP records published at
-        <a href="https://war.gov/UFO" class="text-cyan-bright hover:underline" rel="noopener">war.gov/UFO</a>
+        <a href="https://www.war.gov/UFO/" class="text-cyan-bright hover:underline" rel="noopener">war.gov/UFO</a>
         under the PURSUE initiative. Every claim on this site links to a source record. This page explains how to cite us, get the data, and what you may reuse.
       </p>
     </div>
@@ -73,8 +73,8 @@ const datasetCitation = `Starmadebydata. PURSUE UAP Documents Dataset. Zenodo. $
           — one row per record: agency, identifiers, dates, locations, summaries, file lists.
         </li>
         <li>
-          <a href={zenodoSearchUrl} class="text-cyan-bright hover:underline" rel="noopener">All published versions</a>
-          — for pinning an analysis to an exact release of the data.
+          <a href={githubDatasetUrl} class="text-cyan-bright hover:underline" rel="noopener">GitHub dataset mirror &amp; release history</a>
+          — full versioned CSV snapshots, changelog, and release tags for pinning an analysis to an exact dataset build.
         </li>
       </ul>
 
@@ -95,7 +95,7 @@ const datasetCitation = `Starmadebydata. PURSUE UAP Documents Dataset. Zenodo. $
       <div class="glass-panel p-6 my-8 radar-sweep">
         <h2 class="font-display text-lg font-bold text-white mb-3 uppercase tracking-wider">Working on a story or paper?</h2>
         <p class="mb-3">We can pull source files, verify a citation, or check whether a claim traces to an actual released record. Response is usually within one business day.</p>
-        <p><a href="mailto:contact@ufo-declassified.com" class="text-cyan-bright hover:underline font-mono">contact@ufo-declassified.com</a></p>
+        <p><!--email_off--><a href="mailto:contact@ufo-declassified.com" class="text-cyan-bright hover:underline font-mono">contact@ufo-declassified.com</a><!--/email_off--></p>
       </div>
 
     </div>

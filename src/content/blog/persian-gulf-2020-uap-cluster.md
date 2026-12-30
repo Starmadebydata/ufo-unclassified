@@ -10,8 +10,6 @@ featured: false
 readingTime: "12 min read"
 ---
 
-# The 2020 Persian Gulf UAP Cluster: Why These Military Files Belong Together
-
 The PURSUE archive is easiest to understand one file at a time. But the most interesting UAP patterns often appear when records are grouped by time, place, and reporting format.
 
 The 2020 Gulf records are one of those groups.
@@ -21,7 +19,7 @@ Across the Arabian Gulf, Persian Gulf, Arabian Sea, Strait of Hormuz, and broade
 This does not mean every file describes the same object or event. It means the records form a research neighborhood.
 
 <figure>
-  <img src="/blog-assets/dow-uap-d38-range-fouler-middle-east-may-2020.jpg" alt="Range Fouler Debrief Middle East May 2020" loading="lazy">
+  <img src="/blog-assets/dow-uap-d38-range-fouler-middle-east-may-2020.jpg" alt="Range Fouler Debrief Middle East May 2020" width="773" height="1000" loading="lazy">
   <figcaption>DOW-UAP-D38 is a strong entry point because it is a range fouler debrief, not just a generic mission report. That format matters.</figcaption>
 </figure>
 
@@ -32,11 +30,11 @@ These files are the core of the 2020 Gulf cluster:
 | Record | Region | Format | Why it matters |
 |---|---|---|---|
 | [DOW-UAP-D38](/documents/dow-uap-d38-range-fouler-debrief-middle-east-may-2020/) | Middle East | Range fouler debrief | Structured pilot or crew report format |
-| [DOW-UAP-D56](https://war.gov/UFO) | Arabian Sea | Range fouler debrief | Second debrief-style record in same broader theater |
-| [DOW-UAP-D60](https://war.gov/UFO) | Persian Gulf | Mission report | Operational mission context |
-| [DOW-UAP-D62](https://war.gov/UFO) | Strait of Hormuz | Mission report | Strategic chokepoint location |
-| [DOW-UAP-D63](https://war.gov/UFO) | Strait of Hormuz | Mission report | Follow-on record one month later |
-| [DOW-UAP-D64](https://war.gov/UFO) | Iran | Mission report | Regional continuity into late 2020 |
+| [DOW-UAP-D56](https://www.war.gov/UFO/) | Arabian Sea | Range fouler debrief | Second debrief-style record in same broader theater |
+| [DOW-UAP-D60](https://www.war.gov/UFO/) | Persian Gulf | Mission report | Operational mission context |
+| [DOW-UAP-D62](https://www.war.gov/UFO/) | Strait of Hormuz | Mission report | Strategic chokepoint location |
+| [DOW-UAP-D63](https://www.war.gov/UFO/) | Strait of Hormuz | Mission report | Follow-on record one month later |
+| [DOW-UAP-D64](https://www.war.gov/UFO/) | Iran | Mission report | Regional continuity into late 2020 |
 
 The pattern is not just "many files." It is many files in adjacent operational spaces, using multiple reporting formats.
 
@@ -59,11 +57,11 @@ That does not make the object extraordinary by default. It makes the report oper
 
 <div class="intel-gallery">
   <figure>
-    <img src="/blog-assets/dow-uap-d56-range-fouler-arabian-sea-august-2020.jpg" alt="Arabian Sea range fouler debrief from August 2020" loading="lazy">
+    <img src="/blog-assets/dow-uap-d56-range-fouler-arabian-sea-august-2020.jpg" alt="Arabian Sea range fouler debrief from August 2020" width="772" height="1000" loading="lazy">
     <figcaption>DOW-UAP-D56: a second range fouler record in the broader 2020 maritime theater.</figcaption>
   </figure>
   <figure>
-    <img src="/blog-assets/dow-uap-d62-strait-of-hormuz-september-2020.jpg" alt="Strait of Hormuz mission report from September 2020" loading="lazy">
+    <img src="/blog-assets/dow-uap-d62-strait-of-hormuz-september-2020.jpg" alt="Strait of Hormuz mission report from September 2020" width="775" height="1000" loading="lazy">
     <figcaption>DOW-UAP-D62: the Strait of Hormuz location makes this record strategically interesting even before interpretation.</figcaption>
   </figure>
 </div>
@@ -72,8 +70,8 @@ That does not make the object extraordinary by default. It makes the report oper
 
 Two records deserve to be read together:
 
-- [DOW-UAP-D62 - Strait of Hormuz, September 2020](https://war.gov/UFO)
-- [DOW-UAP-D63 - Strait of Hormuz, October 2020](https://war.gov/UFO)
+- [DOW-UAP-D62 - Strait of Hormuz, September 2020](https://www.war.gov/UFO/)
+- [DOW-UAP-D63 - Strait of Hormuz, October 2020](https://www.war.gov/UFO/)
 
 The location matters. The Strait of Hormuz is one of the world's most monitored maritime corridors. Military, commercial, and regional security activity all overlap there. A UAP report in that environment raises more questions than a report over an empty training range:
 
@@ -90,21 +88,21 @@ The same broader 2020 period also includes several video records. These should n
 
 <div class="intel-gallery">
   <figure>
-    <img src="/video-thumbnails/1006083_DOW-UAP-PR36_Unresolved_UAP_Report_Middle_East_May_2020.jpg" alt="Video thumbnail for PR36 Middle East May 2020" loading="lazy">
+    <img src="/video-thumbnails/1006083_DOW-UAP-PR36_Unresolved_UAP_Report_Middle_East_May_2020.jpg" alt="Video thumbnail for PR36 Middle East May 2020" width="1920" height="1080" loading="lazy">
     <figcaption>PR36: Middle East, May 2020. Use the video as a visual comparison point, not as automatic proof of the same event.</figcaption>
   </figure>
   <figure>
-    <img src="/video-thumbnails/1006097_DOW-UAP-PR42_Unresolved_UAP_Report_Middle_East_2020.jpg" alt="Video thumbnail for PR42 Middle East 2020" loading="lazy">
+    <img src="/video-thumbnails/1006097_DOW-UAP-PR42_Unresolved_UAP_Report_Middle_East_2020.jpg" alt="Video thumbnail for PR42 Middle East 2020" width="1920" height="1080" loading="lazy">
     <figcaption>PR42: Middle East, 2020. Video metadata can help map the visual record against the report cluster.</figcaption>
   </figure>
 </div>
 
 Useful video pages:
 
-- [PR36 - Middle East, May 2020](https://war.gov/UFO)
-- [PR37 - Middle East, 2020](https://war.gov/UFO)
-- [PR39 - Middle East, 2020](https://war.gov/UFO)
-- [PR42 - Middle East, 2020](https://war.gov/UFO)
+- [PR36 - Middle East, May 2020](https://www.war.gov/UFO/)
+- [PR37 - Middle East, 2020](https://www.war.gov/UFO/)
+- [PR39 - Middle East, 2020](https://www.war.gov/UFO/)
+- [PR42 - Middle East, 2020](https://www.war.gov/UFO/)
 
 ## How to Read the Cluster Without Forcing It
 
@@ -140,8 +138,8 @@ That is exactly the kind of set serious researchers look for. It offers more tha
 Use this order:
 
 1. Start with [DOW-UAP-D38](/documents/dow-uap-d38-range-fouler-debrief-middle-east-may-2020/) to understand the debrief format.
-2. Compare with [DOW-UAP-D56](https://war.gov/UFO) for format overlap.
-3. Move into mission reports [D60](https://war.gov/UFO), [D62](https://war.gov/UFO), and [D63](https://war.gov/UFO).
+2. Compare with [DOW-UAP-D56](https://www.war.gov/UFO/) for format overlap.
+3. Move into mission reports [D60](https://www.war.gov/UFO/), [D62](https://www.war.gov/UFO/), and [D63](https://www.war.gov/UFO/).
 4. Add the video pages as visual context.
 5. Only then write a claim about the cluster.
 

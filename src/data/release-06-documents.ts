@@ -13,7 +13,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Tremonton, Utah",
     "region": "North America",
@@ -32,7 +32,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D102_Project-Blue-Book-File-on-Tremonton-Film-Utah-1952.pdf",
       "size": 122031613,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D102, Project Blue Book File on Tremonton Film, Utah, 1952."
     }
@@ -62,7 +62,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2008,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -82,7 +82,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D110_AAWSAP-Statement-of-Objectives-July-18-2008.pdf",
       "size": 887936,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D110, AAWSAP Statement of Objectives, July 2008."
     }
@@ -150,7 +150,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2008,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -170,7 +170,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D111_AAWSAP-Solicitation-and-Original-Order-September-22-2008.pdf",
       "size": 15332800,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D111, AAWSAP Solicitation and Original Order, September 2008."
     }
@@ -238,7 +238,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2009,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -258,7 +258,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D117_AAWSAP-DIRD-Metallic-Glasses-for-Aerospace-Applications-December-14-2009.pdf",
       "size": 39346519,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D117, AAWSAP DIRD, Metallic Glasses for Aerospace Applications, December 2009."
     }
@@ -326,7 +326,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -346,7 +346,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D129_AAWSAP-DIRD-Metallic-Spintronics-March-23-2010.pdf",
       "size": 39422141,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D129, AAWSAP DIRD, Metallic Spintronics, March 2010."
     }
@@ -414,7 +414,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Boston, Massachusetts",
     "region": "North America",
@@ -433,7 +433,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D154_Transcript-of-a-Presentation-by-Captain-Edward-J-Ruppelt-1952.pdf",
       "size": 293205,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D154, Transcript of a Presentation by Captain Edward J. Ruppelt, 1952."
     }
@@ -459,7 +459,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Tremonton, Utah",
     "region": "North America",
@@ -478,7 +478,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985807.mp4",
       "size": 79818409,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR159, Historical Film of Reported UFOs, Utah, 1952.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023402/DOD_111985807.0000001/1000w_q95.jpg"
@@ -509,7 +509,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Boston, Massachusetts",
     "region": "North America",
@@ -527,7 +527,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "audio",
       "filename": "DOD_111985823.mp4",
       "size": 802527798,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "audio/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR160, Presentation by Captain Edward J. Ruppelt, 1952.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023407/DOD_111985823.0000001/1000w_q95.jpg"
@@ -552,7 +552,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -572,7 +572,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985834.mp4",
       "size": 7383993,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-PR001, Unresolved UAP Report, Colorado, 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023409/DOD_111985834.0000001/1000w_q95.jpg"
@@ -599,7 +599,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -619,7 +619,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985844.mp4",
       "size": 81434116,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-PR002, Unresolved UAP Report, Colorado, October 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023412/DOD_111985844.0000001/1000w_q95.jpg"
@@ -646,7 +646,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Tremonton, Utah",
     "region": "North America",
@@ -665,7 +665,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D103_Project-Blue-Book-Photo-File-Relating-to-Tremonton-Film-Utah-1952.pdf",
       "size": 1582551,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D103, Project Blue Book Photo File Relating to Tremonton Film, Utah, 1952."
     }
@@ -695,7 +695,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 1957,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "classification": "DECLASSIFIED",
   "summary": "This file contains the final personnel record of U.S. Navy Chief Warrant Officer Delbert C. Newhouse, who left naval service as a Chief Warrant Officer 4, then the highest Warrant Officer grade. In July 1952, Newhouse recorded 16mm motion-picture film near Tremonton, Utah; the film later became the subject of a Project Blue Book investigation. Project Blue Book was the U.S. Air Force program active from 1952 to 1969 that investigated the nature and origin of unidentified flying objects (UFOs). In addition to documenting routine assignments and training, the file records Newhouse’s career progression as a Photographer’s Mate, a Navy enlisted specialty responsible for photography and related imaging work. Project Blue Book investigators characterized Newhouse as an expert photographer based on his naval experience.",
   "keyFindings": [
@@ -708,7 +708,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D104_Final-Personnel-Record-for-Newhouse-Delbert-C-US-Navy-1957.pdf",
       "size": 172869366,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D104, Final Personnel Record for Newhouse, Delbert C., U.S. Navy, 1957."
     }
@@ -738,7 +738,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "classification": "DECLASSIFIED",
   "summary": "This file is an archival collection of U.S. Air Force Director of Intelligence records relating to reported “flying disc” incidents during the period from September through December 1952. Drawn from multiple governmental and non-governmental sources, it compiles a wide range of material associated with reported sightings and official handling of those observations, rather than presenting a single analytical conclusion on the nature or origin of “flying discs.” The contents include correspondence, memoranda, reporting forms, case summaries, distribution and routing material, and other administrative or intelligence-related documentation tied to flying-disc reporting and review during that period. Pages 26-36 of the file refer to an incident reported near Tremonton, Utah, in July 1952, in which a U.S. Navy Warrant Officer recorded film of unidentified objects that the Air Force later assessed were likely seabirds. Overall, the file is a broad documentary collection reflecting how such reports were recorded, circulated, and evaluated in late 1952.",
   "keyFindings": [
@@ -751,7 +751,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D105_US-Air-Force-Flying-Discs-File-September-December-1952.pdf",
       "size": 44436933,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D105, U.S. Air Force Flying Discs File, 1952."
     }
@@ -781,7 +781,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2022,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Iraq",
     "region": "Middle East",
@@ -801,7 +801,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D106_Mission-Report-Iraq-2022.pdf",
       "size": 762536,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D106, Mission Report, Iraq, 2022."
     }
@@ -828,7 +828,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2025,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Middle East",
     "region": "Middle East",
@@ -848,7 +848,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D107_Mission-Report-Middle-East-2025.pdf",
       "size": 176451,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D107, Mission Report, Middle East, 2025."
     }
@@ -874,7 +874,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2025,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Middle East",
     "region": "Middle East",
@@ -894,7 +894,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D108_Mission-Report-Middle-East-2025.pdf",
       "size": 172004,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D108, Mission Report, Middle East, 2025."
     }
@@ -920,7 +920,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2022,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Iraq",
     "region": "Middle East",
@@ -940,7 +940,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D109_Mission-Report-Middle-East-2022.pdf",
       "size": 148183,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D109, Mission Report, Middle East, 2022."
     }
@@ -967,7 +967,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2009,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -987,7 +987,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D112_AAWSAP-Contract-Modification-P00001-September-2-2009.pdf",
       "size": 542050,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D112, AAWSAP Contract Modification P00001, September 2009."
     }
@@ -1055,7 +1055,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -1075,7 +1075,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D113_AAWSAP-Contract-Modification-P00002-February-2-2010.pdf",
       "size": 836721,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D113, AAWSAP Contract Modification P00002, February 2010."
     }
@@ -1143,7 +1143,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -1163,7 +1163,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D114_AAWSAP-Contract-Modification-P00003-May-18-2010.pdf",
       "size": 2652681,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D114, AAWSAP Contract Modification P00003, May 2010."
     }
@@ -1231,7 +1231,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -1251,7 +1251,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D115_AAWSAP-Contract-Modification-P00004-May-18-2010.pdf",
       "size": 117687,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D115, AAWSAP Contract Modification P00004, May 2010."
     }
@@ -1319,7 +1319,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -1339,7 +1339,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D116_AAWSAP-Contract-Modification-P00005-September-28-2010.pdf",
       "size": 4374597,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D116, AAWSAP Contract Modification P00005, September 2010."
     }
@@ -1407,7 +1407,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2009,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1427,7 +1427,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D118_AAWSAP-DIRD-Aerospace-Applications-of-Programmable-Matter-December-14-2009.pdf",
       "size": 9863315,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D118, AAWSAP DIRD, Aerospace Applications of Programmable Matter, December 2009."
     }
@@ -1495,7 +1495,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1515,7 +1515,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D119_AAWSAP-DIRD-Biomaterials-January-7-2010.pdf",
       "size": 40222683,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D119, AAWSAP DIRD, Biomaterials, January 2010."
     }
@@ -1583,7 +1583,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1603,7 +1603,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D120_AAWSAP-DIRD-Materials-for-Advanced-Aerospace-Platforms-January-12-2010.pdf",
       "size": 43197219,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D120, AAWSAP DIRD, Materials for Advanced Aerospace Platforms, January 2010."
     }
@@ -1671,7 +1671,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1691,7 +1691,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D121_AAWSAP-DIRD-Pulsed-High-Power-Microwave-Source-Technology-January-28-2010.pdf",
       "size": 55616613,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D121, AAWSAP DIRD, Pulsed High-Power Microwave Source Technology, January 2010."
     }
@@ -1759,7 +1759,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1779,7 +1779,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D122_AAWSAP-DIRD-Invisibility-Cloaking-Theory-and-Experiments-March-2-2010.pdf",
       "size": 33674009,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D122, AAWSAP DIRD, Invisibility Cloaking Theory and Experiments, March 2010."
     }
@@ -1847,7 +1847,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1867,7 +1867,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D123_AAWSAP-DIRD-Positron-Aerospace-Propulsion-March-2-2010.pdf",
       "size": 39612491,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D123, AAWSAP DIRD, Positron Aerospace Propulsion, March 2010."
     }
@@ -1935,7 +1935,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1955,7 +1955,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D124_AAWSAP-DIRD-SpaceAccess-Where-Weve-Been-and-Where-We-Could-Go-March-8-2010.pdf",
       "size": 76210863,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D124, AAWSAP DIRD, Space Access: Where We’ve Been and Where We Could Go, March 2010."
     }
@@ -2023,7 +2023,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2043,7 +2043,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D125_AAWSA-DIRD-Inertial-Electrostatic-Confinement-Fusion-March-10-2010.pdf",
       "size": 106416864,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D125, AAWSAP DIRD, Inertial Electrostatic Confinement Fusion, March 2010."
     }
@@ -2111,7 +2111,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2131,7 +2131,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D126_AAWSAP-DIRD-Advanced-Nuclear-Propulsion-for-Manned-Deep-Space-Missions-March-11-2010.pdf",
       "size": 46636507,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D126, AAWSAP DIRD, Advanced Nuclear Propulsion for Manned Deep Space Missions, March 2010."
     }
@@ -2199,7 +2199,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2219,7 +2219,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D127_AAWSAP-DIRD-An-Introduction-to-the-Statistical-Drake-Equation-March-11-2010.pdf",
       "size": 57134045,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D127, AAWSAP DIRD, An Introduction to the Statistical Drake Equation, March 2010."
     }
@@ -2287,7 +2287,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2307,7 +2307,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D128_AAWSAP-DIRD-Anomalous-Acute-and-Subacute-Field-Effects-on-Human-Biological-Tissues-March-11-2010.pdf",
       "size": 45830558,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D128, AAWSAP DIRD, Anomalous Acute and Subacute Field Effects on Human Biological Tissues, March 2010."
     }
@@ -2375,7 +2375,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2395,7 +2395,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D130_AAWSAP-DIRD-Technological-Approaches-to-Controlling-External-Devices-March-23-2010.pdf",
       "size": 55276564,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D130, AAWSAP DIRD, Technological Approaches to Controlling External Devices, March 2010."
     }
@@ -2463,7 +2463,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2483,7 +2483,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D131_AAWSAP-DIRD-The-Role-of-Superconductors-in-Gravity-Research-March-23-2010.pdf",
       "size": 25389878,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D131, AAWSAP DIRD, The Role of Superconductors in Gravity Research, March 2010."
     }
@@ -2551,7 +2551,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2571,7 +2571,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D132_AAWSAP-DIRD-Advanced-Space-Propulsion-Based-on-Vacuum-SpacetimeMetric-Engineering-March-29-2010.pdf",
       "size": 22411001,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D132, AAWSAP DIRD, Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering, March 2010."
     }
@@ -2639,7 +2639,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2659,7 +2659,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D133_AAWSAP-DIRD-The-Space-Communication-Implications-of-Quantum-Entanglement-and-Nonlocality-March-30-2010.pdf",
       "size": 45406464,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D133, AAWSAP DIRD, The Space Communication Implications of Quantum Entanglement and Nonlocality, March 2010."
     }
@@ -2727,7 +2727,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2747,7 +2747,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D134_AAWSAP-DIRD-Maverick-Inventor-Versus-Corporate-Inventor-Where-Will-the-Next-Major-Innovations-Arise-March-30-2010.pdf",
       "size": 25627490,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D134, AAWSAP DIRD, Maverick Inventor Versus Corporate Inventor: Where Will the Next Major Innovations Arise, March 2010."
     }
@@ -2815,7 +2815,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2835,7 +2835,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D135_AAWSAP-DIRD-Antigravity-for-Aerospace-Applications-March-30-2010-V2.pdf",
       "size": 58982424,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D135, AAWSAP DIRD, Antigravity for Aerospace Applications, March 2010."
     }
@@ -2903,7 +2903,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -2923,7 +2923,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D136_AAWSAP-DIRD-Biosensors-and-BioMEMS-A-Survey-of-the-Present-Field-March-31-2010.pdf",
       "size": 59637229,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D136, AAWSAP DIRD, Biosensors and BioMEMS: A Survey of the Present Field, March 2010."
     }
@@ -2991,7 +2991,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3011,7 +3011,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D137_AAWSAP-DIRD-State-of-the-Art-and-Evolution-of-High-Energy-Lasers-March-31-2010.pdf",
       "size": 36030969,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D137, AAWSAP DIRD, State of the Art and Evolution of High-Energy Lasers, March 2010."
     }
@@ -3079,7 +3079,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3099,7 +3099,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D138_AAWSAP-DIRD-Warp-Drive-Dark-Energy-and-the-Manipulation-of-Extra-Dimensions-April-2-2010.pdf",
       "size": 46585170,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D138, AAWSAP DIRD, Warp Drive, Dark Energy, and the Manipulation of Extra Dimensions, April 2010."
     }
@@ -3167,7 +3167,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3187,7 +3187,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D139_AAWSAP-DIRD-Traversable-Wormholes-Stargates-and-Negative-Energy-April-6-2010.pdf",
       "size": 55292032,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D139, AAWSAP DIRD, Traversable Wormholes, Stargates, and Negative Energy, April 2010."
     }
@@ -3255,7 +3255,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3275,7 +3275,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D140_AAWSAP-DIRD-High-Frequency-Gravitational-Wave-Communications-April-6-2010.pdf",
       "size": 73548622,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D140, AAWSAP DIRD, High-Frequency Gravitational Wave Communications, April 2010."
     }
@@ -3343,7 +3343,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3363,7 +3363,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D141_AAWSAP-DIRD-Metamaterials-for-Aerospace-Applications-April-6-2010.pdf",
       "size": 48726370,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D141, AAWSAP DIRD, Metamaterials for Aerospace Applications, April 2010."
     }
@@ -3431,7 +3431,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3451,7 +3451,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D142_AAWSAP-DIRD-Concepts-for-Extracting-Energy-from-the-Quantum-Vacuum-April-6-2010.pdf",
       "size": 77220078,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D142, AAWSAP DIRD, Concepts for Extracting Energy from the Quantum Vacuum, April 2010."
     }
@@ -3519,7 +3519,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3539,7 +3539,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D143_AAWSAP-DIRD-Laser-Lightcraft-Nanosatellites-November-1-2010.pdf",
       "size": 87076089,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D143, AAWSAP DIRD, Laser Lightcraft Nanosatellites, November 2010."
     }
@@ -3607,7 +3607,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3627,7 +3627,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D144_AAWSAP-DIRD-Cockpits-in-the-Era-of-Breakthrough-Flight-November-1-2010.pdf",
       "size": 71512580,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D144, AAWSAP DIRD, Cockpits in the Era of Breakthrough Flight, November 2010."
     }
@@ -3695,7 +3695,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3715,7 +3715,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D145_AAWSAP-DIRD-Aneutronic-Fusion-Propulsion-I-November-1-2010.pdf",
       "size": 52515579,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D145, AAWSAP DIRD, Aneutronic Fusion Propulsion I, November 2010."
     }
@@ -3783,7 +3783,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3803,7 +3803,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D146_AAWSAP-DIRD-Aneutronic-Fusion-Propulsion-II-November-1-2010.pdf",
       "size": 43123572,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D146, AAWSAP DIRD, Aneutronic Fusion Propulsion II, November 2010."
     }
@@ -3871,7 +3871,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3891,7 +3891,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D147_AAWSAP-DIRD-Ultracapacitors-as-Energy-and-Power-Storage-Devices-November-1-2010.pdf",
       "size": 42227729,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D147, AAWSAP DIRD, Ultracapacitors as Energy and Power Storage Devices, November 2010."
     }
@@ -3959,7 +3959,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -3979,7 +3979,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D148_AAWSAP-DIRD-Detection-and-High-Resolution-Tracking-of-Vehicles-at-Hypersonic-Velocities-November-20-2010.pdf",
       "size": 48470373,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D148, AAWSAP DIRD, Detection and High-Resolution Tracking of Vehicles at Hypersonic Velocities, November 2010."
     }
@@ -4047,7 +4047,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -4067,7 +4067,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D149_AAWSAP-DIRD-MHD-Air-Breathing-Propulsion-and-Power-for-Aerospace-Applications-November-21-2010.pdf",
       "size": 42853776,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D149, AAWSAP DIRD, MHD Air Breathing Propulsion and Power for Aerospace Applications, November 2010."
     }
@@ -4135,7 +4135,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -4155,7 +4155,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D150_AAWSAP-DIRD-Quantum-Computing-and-Utilizing-Organic-Molecules-in-Automation-Technology-December-10-2010.pdf",
       "size": 73640604,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D150, AAWSAP DIRD, Quantum Computing and Utilizing Organic Molecules in Automation Technology, December 2010."
     }
@@ -4223,7 +4223,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -4243,7 +4243,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D151_AAWSAP-DIRD-Cognitive-Limits-on-Simultaneous-Control-of-Multiple-Unmanned-Spacecraft-December-15-2010.pdf",
       "size": 40463687,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D151, AAWSAP DIRD, Cognitive Limits on Simultaneous Control of Multiple Unmanned Spacecraft, December 2010."
     }
@@ -4311,7 +4311,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2011,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -4331,7 +4331,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D152_AAWSAP-DIRD-Negative-Mass-Propulsion-January-3-2011.pdf",
       "size": 33432261,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D152, AAWSAP DIRD, Negative Mass Propulsion, January 2011."
     }
@@ -4399,7 +4399,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2011,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -4419,7 +4419,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D153_AAWSAP-DIRD-Quantum-Tomography-of-Negative-Energy-States-in-the-Vacuum-January-11-2011.pdf",
       "size": 67407068,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-D153, AAWSAP DIRD, Quantum Tomography of Negative Energy States in the Vacuum, January 2011."
     }
@@ -4487,7 +4487,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2022,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Iraq",
     "region": "Middle East",
@@ -4507,7 +4507,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-PR130_Unresolved-UAP-Report-Iraq-2022.pdf",
       "size": 67687,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR130, Unresolved UAP Report, Iraq, 2022."
     }
@@ -4533,7 +4533,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2022,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Iraq",
     "region": "Middle East",
@@ -4553,7 +4553,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-PR131_Unresolved-UAP-Report-Iraq-2022.pdf",
       "size": 71752,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR131, Unresolved UAP Report, Iraq, 2022."
     }
@@ -4579,7 +4579,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2025,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Middle East",
     "region": "Middle East",
@@ -4599,7 +4599,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985772.mp4",
       "size": 80052070,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR133, Unresolved UAP Report, Middle East, 2025.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023396/DOD_111985772.0000001/1000w_q95.jpg"
@@ -4626,7 +4626,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2025,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Middle East",
     "region": "Middle East",
@@ -4646,7 +4646,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985782.mp4",
       "size": 22766393,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR135, Unresolved UAP Report, Middle East, 2025.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023397/DOD_111985782.0000001/1000w_q95.jpg"
@@ -4673,7 +4673,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2022,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "classification": "DECLASSIFIED",
   "summary": "The United States Central Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of 1 minute and 47 seconds of video footage from an electro-optical and infrared sensor aboard a U.S. military platform in 2022. An accompanying mission report, DOW-UAP-D109, described the UAP as “traveling at various speeds between 80-180 miles per hour.” Video Description: 00:00-00:05: No content. 00:06-00:08: An area of contrast transits the sensor field-of-view, entering from the top of the frame and exiting from the bottom. 00:09-00:15: No content. 00:16-00:26: The sensor pans to track the area of contrast, keeping it generally centered within the frame. 00:27-00:31: The sensor switches to electro-optical mode, and the object moves out of the sensor field-of-view from the left edge of the frame. 00:32-00:45: The sensor switches to infrared mode and pans to track the area of contrast, keeping it generally within the center of the frame. 00:46-01:10: The sensor switches to electro-optical mode and pans to track the area of contrast. 01:11-01:12: No content. 01:13-01:42: The sensor switches to infrared mode and pans to track the area of contrast. 01:43-01:47: The sensor switches to electro-optical mode and pans to track the area of contrast. This video description is provided for informational purposes only. Readers should not interpret any part of this description as reflecting an analytical judgment, investigative conclusion, or factual determination regarding the described event’s validity, nature, or significance.",
   "keyFindings": [
@@ -4687,7 +4687,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985790.mp4",
       "size": 64049840,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR140, Unresolved UAP Report, Middle East, 2022.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023398/DOD_111985790.0000001/1000w_q95.jpg"
@@ -4714,7 +4714,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2022,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Middle East",
     "region": "Middle East",
@@ -4734,7 +4734,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985798.mp4",
       "size": 138511243,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR141, Unresolved UAP Report, Middle East, 2022.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023400/DOD_111985798.0000001/1000w_q95.jpg"
@@ -4761,7 +4761,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Yellow Sea",
     "region": "East Asia",
@@ -4780,7 +4780,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985818.mp4",
       "size": 24071535,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR143, Unresolved UAP Report, Yellow Sea, 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023403/DOD_111985818.0000001/1000w_q95.jpg"
@@ -4805,7 +4805,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Yellow Sea",
     "region": "East Asia",
@@ -4824,7 +4824,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985820.mp4",
       "size": 31383900,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR144, Unresolved UAP Report, Yellow Sea, 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023404/DOD_111985820.0000001/1000w_q95.jpg"
@@ -4849,7 +4849,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "East China Sea",
     "region": "East Asia",
@@ -4868,7 +4868,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985821.mp4",
       "size": 71524244,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR148, Unresolved UAP Report, East China Sea, 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023405/DOD_111985821.0000001/1000w_q95.jpg"
@@ -4893,7 +4893,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Yellow Sea",
     "region": "East Asia",
@@ -4912,7 +4912,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985822.mp4",
       "size": 3232901,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR150, Unresolved UAP Report, Yellow Sea, 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023406/DOD_111985822.0000001/1000w_q95.jpg"
@@ -4937,7 +4937,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Yellow Sea",
     "region": "East Asia",
@@ -4956,7 +4956,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985832.mp4",
       "size": 60831396,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR151, Unresolved UAP Report, Yellow Sea, 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023408/DOD_111985832.0000001/1000w_q95.jpg"
@@ -4981,7 +4981,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Yellow Sea",
     "region": "East Asia",
@@ -5000,7 +5000,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985835.mp4",
       "size": 20977587,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for DOW-UAP-PR152, Unresolved UAP Report, Yellow Sea, 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023410/DOD_111985835.0000001/1000w_q95.jpg"
@@ -5025,7 +5025,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -5045,7 +5045,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "LLE-UAP-D001_Transcript-of-an-Unresolved-UAP-Report-Colorado-October-2023.pdf",
       "size": 137794,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-D001, Transcript of an Unresolved UAP Report, Colorado, October 2023."
     }
@@ -5071,7 +5071,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -5091,7 +5091,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "LLE-UAP-D002_Transcript-of-an-Unresolved-UAP-Report-Colorado-October-2023.pdf",
       "size": 318777,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-D002, Transcript of an Unresolved UAP Report, Colorado, October 2023."
     }
@@ -5117,7 +5117,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -5136,7 +5136,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "LLE-UAP-D003_Transcript-of-an-Unresolved-UAP-Report-Colorado-October-2023.pdf",
       "size": 141906,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-D003, Transcript of an Unresolved UAP Report, Colorado, October 2023."
     }
@@ -5162,7 +5162,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2024,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -5182,7 +5182,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "LLE-UAP-D004_Transcript-of-an-Unresolved-UAP-Report-Colorado-January-2024.pdf",
       "size": 175770,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-D004, Transcript of an Unresolved UAP Report, Colorado, January 2024."
     }
@@ -5208,7 +5208,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -5228,7 +5228,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985850.mp4",
       "size": 12620043,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-PR003, Unresolved UAP Report, Colorado, October 2023.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023414/DOD_111985850.0000001/1000w_q95.jpg"
@@ -5255,7 +5255,7 @@ export const release06Documents: DeclassifiedDocument[] = [
   "year": 2023,
   "dateReleased": "2026-09-18",
   "releaseLabel": "Release 06",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Colorado",
     "region": "North America",
@@ -5275,7 +5275,7 @@ export const release06Documents: DeclassifiedDocument[] = [
       "type": "video",
       "filename": "DOD_111985855.mp4",
       "size": 6614603,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "video/mp4",
       "description": "Official PURSUE Release 06 source asset for LLE-UAP-PR004, Unresolved UAP Report, Colorado, January 2024.",
       "thumbnailUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2609/1023416/DOD_111985855.0000001/1000w_q95.jpg"
