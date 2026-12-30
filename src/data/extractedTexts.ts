@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import path from 'node:path';
 
 export interface ExtractedRecordText {
   kind: 'pdf' | 'image-ocr' | 'audio-transcript';
@@ -18,19 +19,17 @@ let cachedCorpus: Record<string, ExtractedRecordText> | null = null;
 
 function loadCorpus(): Record<string, ExtractedRecordText> {
   if (cachedCorpus) return cachedCorpus;
-  try {
-    const jsonUrl = new URL('./extracted-texts.json', import.meta.url);
-    if (!fs.existsSync(jsonUrl)) {
-      cachedCorpus = {};
-      return cachedCorpus;
-    }
-    const raw = fs.readFileSync(jsonUrl, 'utf8');
-    cachedCorpus = JSON.parse(raw) as Record<string, ExtractedRecordText>;
-    return cachedCorpus;
-  } catch {
-    cachedCorpus = {};
-    return cachedCorpus;
+  const candidatePath = path.resolve(process.cwd(), 'src/data/extracted-texts.json');
+  if (!fs.existsSync(candidatePath)) {
+    throw new Error(`Missing required OCR/transcript corpus at ${candidatePath}`);
   }
+  const raw = fs.readFileSync(candidatePath, 'utf8');
+  const parsed = JSON.parse(raw) as Record<string, ExtractedRecordText>;
+  if (Object.keys(parsed).length === 0) {
+    throw new Error(`OCR/transcript corpus at ${candidatePath} is empty`);
+  }
+  cachedCorpus = parsed;
+  return cachedCorpus;
 }
 
 export function getExtractedText(slug: string): ExtractedRecordText | undefined {

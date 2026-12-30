@@ -191,14 +191,17 @@ const schema = {
 
   <article
     class="container-narrow py-12"
-    data-pagefind-body
-    data-pagefind-filter={`type:Document`}
-    data-pagefind-meta={`agency:${doc.agency},release:${releaseLabel},year:${undated ? 'Undated' : doc.year}`}
+    {...(!isThin ? { 'data-pagefind-body': '' } : {})}
+    data-pagefind-filter="type:Document"
+    data-agency={doc.agency}
+    data-release={releaseLabel}
+    data-year={undated ? 'Undated' : String(doc.year)}
+    data-pagefind-meta="agency[data-agency], release[data-release], year[data-year]"
   >
     <span hidden data-pagefind-filter={`agency:${doc.agency}`}>{doc.agency}</span>
     <span hidden data-pagefind-filter={`release:${releaseLabel}`}>{releaseLabel}</span>
 
-    <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-space-300 mb-6 font-mono tracking-wider uppercase">
+    <nav aria-label="Breadcrumb" data-pagefind-ignore class="flex items-center gap-2 text-xs text-space-300 mb-6 font-mono tracking-wider uppercase">
       <a href="/" class="hover:text-cyan-bright transition-colors">Home</a>
       <span>/</span>
       <a href="/documents/" class="hover:text-cyan-bright transition-colors">Documents</a>
@@ -469,7 +472,7 @@ const schema = {
         )}
       </div>
 
-      <aside class="space-y-6">
+      <aside class="space-y-6" data-pagefind-ignore>
         <section class="glass-panel p-5">
           <h2 class="font-display text-sm font-bold text-white uppercase tracking-wider">How to Cite</h2>
           <p class="mt-3 text-sm leading-relaxed text-space-100">{citationText}</p>
@@ -550,7 +553,7 @@ const schema = {
     </div>
 
     {(relatedAnalysis.caseFile || relatedAnalysis.articles.length > 0) && (
-      <section class="mt-12">
+      <section class="mt-12" data-pagefind-ignore>
         <div class="section-header">
           <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Deep-Dive Analysis &amp; Context</h2>
         </div>
@@ -582,7 +585,7 @@ const schema = {
     )}
 
     {relatedDocs.length > 0 && (
-      <section class="mt-12">
+      <section class="mt-12" data-pagefind-ignore>
         <div class="section-header">
           <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Related Records</h2>
         </div>

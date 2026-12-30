@@ -97,7 +97,8 @@ const faqLd = post.data.faqs && post.data.faqs.length > 0
     class="container-narrow py-12 max-w-3xl mx-auto"
     data-pagefind-body
     data-pagefind-filter="type:Analysis"
-    data-pagefind-meta={`year:${post.data.date.slice(0, 4)}`}
+    data-year={post.data.date.slice(0, 4)}
+    data-pagefind-meta="year[data-year]"
   >
     {/* Header */}
     <header class="article-header mb-10">

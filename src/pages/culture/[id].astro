@@ -159,7 +159,8 @@ const jsonLd = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
   <article
     class="culture-detail"
     style={coverStyle(item)}
-    {...(!isThinCulture(item) ? { 'data-pagefind-body': '', 'data-pagefind-filter': 'type:Reference', 'data-pagefind-meta': `year:${item.year}` } : {})}
+    data-year={String(item.year)}
+    {...(!isThinCulture(item) ? { 'data-pagefind-body': '', 'data-pagefind-filter': 'type:Reference', 'data-pagefind-meta': 'year[data-year]' } : {})}
   >
     <section class="culture-detail-hero relative overflow-hidden border-b border-cyan-glow/10">
       <div class="absolute inset-0 z-0" aria-hidden="true">

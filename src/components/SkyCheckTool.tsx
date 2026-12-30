@@ -71,14 +71,15 @@ const SOUND_OPTIONS: { value: SoundReport; label: string }[] = [
 
 function defaultEveningInput(): SkyObservationInput {
   const now = new Date();
-  const offsetMin = -now.getTimezoneOffset();
   const yyyy = now.getFullYear();
   const mm = String(now.getMonth() + 1).padStart(2, '0');
   const dd = String(now.getDate()).padStart(2, '0');
+  // Match the default Washington, D.C. preset timezone (UTC-05:00) so visitors
+  // in any timezone start on an authentic evening twilight scenario.
   return {
     localDate: `${yyyy}-${mm}-${dd}`,
     localTime: '21:15',
-    utcOffsetMinutes: offsetMin,
+    utcOffsetMinutes: -300,
     lat: 38.9072,
     lng: -77.0369,
     locationLabel: 'Washington, D.C., USA',
@@ -181,25 +182,27 @@ export default function SkyCheckTool({ archiveLocations }: Props) {
 
   const applyTimePreset = (mode: 'now' | 'last-night' | 'predawn') => {
     const now = new Date();
-    const offset = -now.getTimezoneOffset();
     if (mode === 'now') {
-      const yyyy = now.getFullYear();
-      const mm = String(now.getMonth() + 1).padStart(2, '0');
-      const dd = String(now.getDate()).padStart(2, '0');
-      const hh = String(now.getHours()).padStart(2, '0');
-      const mi = String(now.getMinutes()).padStart(2, '0');
-      setInput(prev => ({ ...prev, localDate: `${yyyy}-${mm}-${dd}`, localTime: `${hh}:${mi}`, utcOffsetMinutes: offset }));
+      // Shift current UTC clock into the selected location's UTC offset
+      const locTime = new Date(now.getTime() + input.utcOffsetMinutes * 60_000);
+      const yyyy = locTime.getUTCFullYear();
+      const mm = String(locTime.getUTCMonth() + 1).padStart(2, '0');
+      const dd = String(locTime.getUTCDate()).padStart(2, '0');
+      const hh = String(locTime.getUTCHours()).padStart(2, '0');
+      const mi = String(locTime.getUTCMinutes()).padStart(2, '0');
+      setInput(prev => ({ ...prev, localDate: `${yyyy}-${mm}-${dd}`, localTime: `${hh}:${mi}` }));
     } else if (mode === 'last-night') {
-      const d = new Date(now.getTime() - 86_400_000);
-      const yyyy = d.getFullYear();
-      const mm = String(d.getMonth() + 1).padStart(2, '0');
-      const dd = String(d.getDate()).padStart(2, '0');
-      setInput(prev => ({ ...prev, localDate: `${yyyy}-${mm}-${dd}`, localTime: '21:30', utcOffsetMinutes: offset }));
+      const locPrev = new Date(now.getTime() + input.utcOffsetMinutes * 60_000 - 86_400_000);
+      const yyyy = locPrev.getUTCFullYear();
+      const mm = String(locPrev.getUTCMonth() + 1).padStart(2, '0');
+      const dd = String(locPrev.getUTCDate()).padStart(2, '0');
+      setInput(prev => ({ ...prev, localDate: `${yyyy}-${mm}-${dd}`, localTime: '21:30' }));
     } else {
-      const yyyy = now.getFullYear();
-      const mm = String(now.getMonth() + 1).padStart(2, '0');
-      const dd = String(now.getDate()).padStart(2, '0');
-      setInput(prev => ({ ...prev, localDate: `${yyyy}-${mm}-${dd}`, localTime: '05:15', utcOffsetMinutes: offset }));
+      const locNow = new Date(now.getTime() + input.utcOffsetMinutes * 60_000);
+      const yyyy = locNow.getUTCFullYear();
+      const mm = String(locNow.getUTCMonth() + 1).padStart(2, '0');
+      const dd = String(locNow.getUTCDate()).padStart(2, '0');
+      setInput(prev => ({ ...prev, localDate: `${yyyy}-${mm}-${dd}`, localTime: '05:15' }));
     }
     setSatPasses(null);
   };
