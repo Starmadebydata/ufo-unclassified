@@ -10,8 +10,6 @@ featured: true
 readingTime: "8 min read"
 ---
 
-# PURSUE Release 06: A First Look at War.gov's Sixth UFO File Drop
-
 The Department of War published [PURSUE Release 06](https://www.war.gov/News/Releases/Release/Article/4604795/department-of-war-publishes-sixth-release-of-unidentified-anomalous-phenomena-f) on September 18, 2026, the sixth batch of declassified and historical Unidentified Anomalous Phenomena files posted to [War.gov/UFO](https://www.war.gov/UFO/).
 
 This is a first look, not a full analysis. The goal here is simple: tell you what is actually in the batch and which files deserve a closer read before the news cycle moves on.

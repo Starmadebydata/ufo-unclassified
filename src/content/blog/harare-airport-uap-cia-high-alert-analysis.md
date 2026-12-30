@@ -10,8 +10,6 @@ featured: true
 readingTime: "11 min read"
 ---
 
-# Harare Airport UAP: A CIA High-Alert Cable Is Not an Answer
-
 The Harare airport file is one of the most cinematic records in War.gov Release 03. That is also what makes it dangerous to read too quickly.
 
 The public record describes an unidentified object over Harare International Airport in Zimbabwe in July 2008. It was reportedly seen at high altitude, possibly by both radar and optical means. The object was described as disc-like, with a hollow center, rotating lights, beams of light, and a rapid ascent out of visual range. The incident was serious enough, according to the CIA cable, to contribute to a decision to place a Zimbabwe-related target on high alert.

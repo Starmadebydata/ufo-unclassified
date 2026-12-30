@@ -304,6 +304,15 @@ export const articleChecklists: Record<string, ArticleChecklist> = {
       'For Reid’s SAP correspondence, read the request and DIA’s rejection as separate records.',
     ],
   },
+  'war-gov-ufo-release-09-first-look': {
+    title: 'Release 09 provenance & era check',
+    description: 'Keep 1952 Air Force reports, modern FAA/Navy aviation logs, and informal NARA emails distinct.',
+    items: [
+      'Verify the December 11, 2026 tranche and confirm which of the 81 records (67 DOW, 12 FAA, 2 NARA) supports the claim.',
+      'For FAA SkyWatch and Navy Warning Area 72 reports, note whether ATC or military radar corroborated the aircrew visual report.',
+      'For NARA-UAP-D001 and D002, preserve the National Archives caveat that informal emails preserved in a presidential library are not official government findings.',
+    ],
+  },
   'western-us-orbs-release-03-analysis': {
     title: 'Western orb-analysis check',
     description: 'Preserve the difference between an unresolved residual and an origin assessment.',

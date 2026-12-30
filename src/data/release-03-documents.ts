@@ -12,7 +12,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1953,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-002 - Scientific Advisory Panel On Unidentified Flying Objects Report 1952 1953 is a PURSUE Release 03 document from Central Intelligence Agency, dated 1953. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -25,7 +25,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-002_Scientific-Advisory-Panel-on-Unidentified-Flying-Objects_Report_1952-1953.pdf",
         "size": 13250859,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-002 - Scientific Advisory Panel On Unidentified Flying Objects Report 1952 1953."
       }
@@ -55,7 +55,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1974,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-003 - THE CENTRAL INTELLIGENCE AGENCY AND OVERHEAD RECONNAISSANCE THE U 2 AND OXCART PROGRAMS 1954 1974 is a PURSUE Release 03 document from Central Intelligence Agency, dated 1974. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -68,7 +68,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-003-THE_CENTRAL_INTELLIGENCE_AGENCY_AND_OVERHEAD_RECONNAISSANCE-THE_U-2_AND_OXCART_PROGRAMS_1954-1974.pdf",
         "size": 46410093,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-003 - THE CENTRAL INTELLIGENCE AGENCY AND OVERHEAD RECONNAISSANCE THE U 2 AND OXCART PROGRAMS 1954 1974."
       }
@@ -98,7 +98,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-004 - CASE 17708 CLOSED AND DR LEON DAVIDSON is a PURSUE Release 03 document from Central Intelligence Agency, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -111,7 +111,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-004-CASE_17708_CLOSED_AND_DR_LEON_DAVIDSON.pdf",
         "size": 269741,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-004 - CASE 17708 CLOSED AND DR LEON DAVIDSON."
       }
@@ -141,7 +141,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-005 - GERMAN SCIENTISTS ARTICLE ON FLYING DISCS is a PURSUE Release 03 document from Central Intelligence Agency, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -154,7 +154,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-005-GERMAN_SCIENTISTS_ ARTICLE_ON_FLYING_DISCS.pdf",
         "size": 1107431,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-005 - GERMAN SCIENTISTS ARTICLE ON FLYING DISCS."
       }
@@ -184,7 +184,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-006 - Sighting Of Unconventional Aircraft is a PURSUE Release 03 document from Central Intelligence Agency, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -197,7 +197,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-006_Sighting_of_Unconventional_Aircraft.pdf",
         "size": 521075,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-006 - Sighting Of Unconventional Aircraft."
       }
@@ -227,7 +227,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1952,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-007 - Current Status Of Unidentified Flying Objects UFO Project is a PURSUE Release 03 document from Central Intelligence Agency, dated 1952. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -240,7 +240,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-007_Current_Status_of_Unidentified_Flying_Objects_UFO_Project.pdf",
         "size": 635609,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-007 - Current Status Of Unidentified Flying Objects UFO Project."
       }
@@ -270,7 +270,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-008 - SPECULATIVE PAPER BY N KARDASHEV AND A SAKHAROV is a PURSUE Release 03 document from Central Intelligence Agency, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -283,7 +283,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-008_SPECULATIVE_PAPER_BY_N_KARDASHEV_AND_A_SAKHAROV.pdf",
         "size": 419620,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-008 - SPECULATIVE PAPER BY N KARDASHEV AND A SAKHAROV."
       }
@@ -313,7 +313,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Budapest",
       "region": "Europe"
@@ -331,7 +331,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-009-UNKNOWN-FLYING_OBJECTS_OBERVED_OVER_BUDAPEST.pdf",
         "size": 27826,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-009 - UNKNOWN FLYING OBJECTS OBERVED OVER BUDAPEST."
       }
@@ -362,7 +362,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "USSR",
       "region": "Eurasia"
@@ -380,7 +380,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-010_REPORT_ON_CONVERSATIONS_WITH_SOVIET_SCIENTISTS_ON_SUBJECT_OF_UNIDENTIFIED_FLYING_OBJECTS_IS_THE_USSR.pdf",
         "size": 1673880,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-010 - REPORT ON CONVERSATIONS WITH SOVIET SCIENTISTS ON SUBJECT OF UNIDENTIFIED FLYING OBJECTS IS THE USSR."
       }
@@ -411,7 +411,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1973,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Sary Shagan",
       "region": "Central Asia"
@@ -429,7 +429,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-011-The_Sary_Shagan_Weapons_Testing_Range.pdf",
         "size": 396941,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-011 - The Sary Shagan Weapons Testing Range."
       }
@@ -460,7 +460,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-012 - Combatting Fatigue In Crewmembers is a PURSUE Release 03 document from Central Intelligence Agency, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -473,7 +473,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-012-Combatting_Fatigue_in_Crewmembers.pdf",
         "size": 1221729,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-012 - Combatting Fatigue In Crewmembers."
       }
@@ -503,7 +503,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-013 - Report Of Unusual Flying Object Sightings And Attendant Scientific Activity is a PURSUE Release 03 document from Central Intelligence Agency, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -516,7 +516,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-013-Report_of_Unusual_Flying_Object_Sightings_and_Attendant_Scientific_Activity.pdf",
         "size": 236547,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-013 - Report Of Unusual Flying Object Sightings And Attendant Scientific Activity."
       }
@@ -546,7 +546,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "United Kingdom",
       "region": "Europe"
@@ -564,7 +564,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-014_British_Activity_in_the_Field_of_Unidentified_Flying_Objects.pdf",
         "size": 286099,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-014 - British Activity In The Field Of Unidentified Flying Objects."
       }
@@ -595,7 +595,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1955,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-015 - Project Blue Book Special Report No 14 is a PURSUE Release 03 document from Central Intelligence Agency, dated 1955. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -608,7 +608,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-015-Project_Blue_Book_Special_Report_No_14.pdf",
         "size": 24433155,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-015 - Project Blue Book Special Report No 14."
       }
@@ -638,7 +638,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Ladakh, Nepal, Sikkim, and Bhutan",
       "region": "Asia"
@@ -656,7 +656,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-016-Sightings_of_Unidentified_Flying_Ojbects_in_Ladakh_Nepal_Sikkim_and_Bhutan.pdf",
         "size": 372322,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-016 - Sightings Of Unidentified Flying Objects In Ladakh Nepal Sikkim And Bhutan."
       }
@@ -687,7 +687,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "United States",
       "region": "North America"
@@ -705,7 +705,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-017_Placement_on_High_Alert_Due_to_Perceived_Aggressive_Foreign_Posturing.pdf",
         "size": 309146,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-017 - Placement On High Alert Due To Perceived Aggressive Foreign Posturing."
       }
@@ -736,7 +736,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "CIA-UAP-018 - Report Of Unusual Flying Object Sightings And Attendant Scientific Activity is a PURSUE Release 03 document from Central Intelligence Agency, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -749,7 +749,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-018_Report_of_Unusual_Flying_Object_Sightings_and_Attendant_Scientific_Activity.pdf",
         "size": 277577,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-018 - Report Of Unusual Flying Object Sightings And Attendant Scientific Activity."
       }
@@ -779,7 +779,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Australia",
       "region": "Indo-Pacific"
@@ -797,7 +797,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "CIA-UAP-019-Australian_Dept_of_Defense_Scientific_and_Intel_Aspects_of_the_UFO_Problem.pdf",
         "size": 1417100,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for CIA-UAP-019 - Australian Dept. Of Defense Scientific And Intel Aspects Of The UFO Problem."
       }
@@ -828,7 +828,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -848,7 +848,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764142-1920x1080-9000k.mp4",
         "size": 100957993,
         "thumbnailUrl": "/video-thumbnails/DOD_111764142-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764142 - 1920x1080 9000k."
       }
@@ -879,7 +879,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -899,7 +899,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764148-1920x1080-9000k.mp4",
         "size": 158586764,
         "thumbnailUrl": "/video-thumbnails/DOD_111764148-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764148 - 1920x1080 9000k."
       }
@@ -930,7 +930,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -950,7 +950,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764159-1920x1080-9000k.mp4",
         "size": 123247302,
         "thumbnailUrl": "/video-thumbnails/DOD_111764159-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764159 - 1920x1080 9000k."
       }
@@ -981,7 +981,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -1001,7 +1001,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764177-1920x1080-9000k.mp4",
         "size": 21072448,
         "thumbnailUrl": "/video-thumbnails/DOD_111764177-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764177 - 1920x1080 9000k."
       }
@@ -1032,7 +1032,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -1052,7 +1052,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764189-1920x1080-9000k.mp4",
         "size": 5668557,
         "thumbnailUrl": "/video-thumbnails/DOD_111764189-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764189 - 1920x1080 9000k."
       }
@@ -1083,7 +1083,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -1103,7 +1103,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764213-1920x1080-9000k.mp4",
         "size": 4027867,
         "thumbnailUrl": "/video-thumbnails/DOD_111764213-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764213 - 1920x1080 9000k."
       }
@@ -1134,7 +1134,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -1154,7 +1154,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764796-1920x1080-9000k.mp4",
         "size": 3212901468,
         "thumbnailUrl": "/video-thumbnails/DOD_111764796-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764796 - 1920x1080 9000k."
       }
@@ -1185,7 +1185,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -1205,7 +1205,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764902-1920x1080-9000k.mp4",
         "size": 1281077153,
         "thumbnailUrl": "/video-thumbnails/DOD_111764902-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764902 - 1920x1080 9000k."
       }
@@ -1236,7 +1236,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "AARO video release",
       "region": "Undisclosed"
@@ -1256,7 +1256,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "filename": "DOD_111764959-1920x1080-9000k.mp4",
         "size": 72024798,
         "thumbnailUrl": "/video-thumbnails/DOD_111764959-1920x1080-9000k.jpg",
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "video/mp4",
         "description": "Official PURSUE Release 03 source asset for DOD_111764959 - 1920x1080 9000k."
       }
@@ -1287,7 +1287,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -1305,7 +1305,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D077_Unresolved-Case-Analysis-Update_Western-United-States-Event.pdf",
         "size": 392347,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D077 - Unresolved Case Analysis Update Western United States Event."
       }
@@ -1336,7 +1336,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -1354,7 +1354,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D078_Notional-Map_Western-United-States-Event.pdf",
         "size": 585109,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D078 - Notional Map Western United States Event."
       }
@@ -1385,7 +1385,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -1403,7 +1403,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DoW-UAP-D079_Narrative-1_Western-US-Event.pdf",
         "size": 558749,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D079 - Narrative 1 Western US Event."
       }
@@ -1434,7 +1434,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -1452,7 +1452,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DoW-UAP-D080_Narrative-2_Western-US-Event.pdf",
         "size": 1062294,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D080 - Narrative 2 Western US Event."
       }
@@ -1483,7 +1483,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -1501,7 +1501,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DoW-UAP-D081_Narrative-3_Western-US-Event.pdf",
         "size": 555535,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D081 - Narrative 3 Western US Event."
       }
@@ -1532,7 +1532,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -1550,7 +1550,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DoW-UAP-D082_Narrative-4_Western-US-Event.pdf",
         "size": 607075,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D082 - Narrative 4 Western US Event."
       }
@@ -1581,7 +1581,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -1599,7 +1599,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DoW-UAP-D083_Narrative-5_Western-US-Event.pdf",
         "size": 579735,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D083 - Narrative 5 Western US Event."
       }
@@ -1630,7 +1630,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "DOW-UAP-D084 - US Army Flying Saucer Study 1949 is a PURSUE Release 03 document from Department of War, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -1643,7 +1643,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D084_USArmy-Flying-Saucer-Study_1949.pdf",
         "size": 10178660,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D084 - US Army Flying Saucer Study 1949."
       }
@@ -1673,7 +1673,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "DOW-UAP-D085 - Transmission Of CIA Scientific Advisory Panel Rept 1953 is a PURSUE Release 03 document from Department of War, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -1686,7 +1686,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953.pdf",
         "size": 5224870,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D085 - Transmission Of CIA Scientific Advisory Panel Rept 1953."
       }
@@ -1716,7 +1716,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "DOW-UAP-D086 - US Navy Report Of Flying Discs 1948 is a PURSUE Release 03 document from Department of War, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -1729,7 +1729,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D086_USNavy-Report-of-Flying-Discs_1948.pdf",
         "size": 4486402,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D086 - US Navy Report Of Flying Discs 1948."
       }
@@ -1759,7 +1759,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1949,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "DOW-UAP-D087 - US AirForce Analysis Of Flying Objects In The US 1 100 is a PURSUE Release 03 document from Department of War, dated 1949. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -1772,7 +1772,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D087_US-AirForce_Analysis-of-Flying-Objects-in-the-US_1-100.pdf",
         "size": 85362382,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D087 - US AirForce Analysis Of Flying Objects In The US 1 100."
       }
@@ -1802,7 +1802,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1949,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "DOW-UAP-D088 - US AirForce Analysis Of Flying Objects In The US 101 172 is a PURSUE Release 03 document from Department of War, dated 1949. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -1815,7 +1815,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "DOW-UAP-D088_US-AirForce_Analysis-of-Flying-Objects-in-the-US_101-172.pdf",
         "size": 34075288,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for DOW-UAP-D088 - US AirForce Analysis Of Flying Objects In The US 101 172."
       }
@@ -1845,7 +1845,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Colorado Springs",
       "region": "North America"
@@ -1863,7 +1863,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D001_FD-302_Unresolved-UAP-Report_ColoradoSprings_2022.pdf",
         "size": 383742,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D001 - FD 302 Unresolved UAP Report Colorado Springs 2022."
       }
@@ -1894,7 +1894,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Colorado Springs",
       "region": "North America"
@@ -1912,7 +1912,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022.pdf",
         "size": 979904,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D002 - FD 1057 Unresolved UAP Report Colorado Springs 2022."
       }
@@ -1943,7 +1943,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Colorado Springs",
       "region": "North America"
@@ -1961,7 +1961,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D003_Digital-Rendering_Unresolved-UAP-Report_ColoradoSprings_2022.pdf",
         "size": 3459421,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D003 - Digital Rendering Unresolved UAP Report Colorado Springs 2022."
       }
@@ -1992,7 +1992,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Northeastern United States",
       "region": "North America"
@@ -2010,7 +2010,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D004_FD-1057-02_Northeastern-US_2024.pdf",
         "size": 458059,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D004 - FD 1057 02 Northeastern US 2024."
       }
@@ -2041,7 +2041,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Northeastern United States",
       "region": "North America"
@@ -2059,7 +2059,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D005_FD-1057-04_Northeastern-US_2024.pdf",
         "size": 417487,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D005 - FD 1057 04 Northeastern US 2024."
       }
@@ -2090,7 +2090,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Northeastern United States",
       "region": "North America"
@@ -2108,7 +2108,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D006_FD-1057-05_Northeastern-US_2024.pdf",
         "size": 1020751,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D006 - FD 1057 05 Northeastern US 2024."
       }
@@ -2139,7 +2139,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Northeastern United States",
       "region": "North America"
@@ -2157,7 +2157,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D007_FD-1057-06_Northeastern-US_2024.pdf",
         "size": 494378,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D007 - FD 1057 06 Northeastern US 2024."
       }
@@ -2188,7 +2188,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Northeastern United States",
       "region": "North America"
@@ -2206,7 +2206,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D008_FD-1057-07_Northeastern-US_2024.pdf",
         "size": 265993,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D008 - FD 1057 07 Northeastern US 2024."
       }
@@ -2237,7 +2237,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI-UAP-D009 - FD 302 67 Northeastern Orb Sighting 2026 is a PURSUE Release 03 document from Federal Bureau of Investigation, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -2250,7 +2250,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D009_FD-302-67_Northeastern-Orb-Sighting_2026.pdf",
         "size": 1059058,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D009 - FD 302 67 Northeastern Orb Sighting 2026."
       }
@@ -2280,7 +2280,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI-UAP-D010 - FD 302 71 Northeastern Orb Sighting 2026 is a PURSUE Release 03 document from Federal Bureau of Investigation, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -2293,7 +2293,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D010_FD-302-71_Northeastern-Orb-Sighting_2026.pdf",
         "size": 289277,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D010 - FD 302 71 Northeastern Orb Sighting 2026."
       }
@@ -2323,7 +2323,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI-UAP-D011 - DFBI Correspondence Referral 1949 is a PURSUE Release 03 document from Federal Bureau of Investigation, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -2336,7 +2336,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D011_DFBI-Correspondence-Referral_1949.pdf",
         "size": 581575,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D011 - DFBI Correspondence Referral 1949."
       }
@@ -2366,7 +2366,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1967,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI-UAP-D012 - Newark Field Office 1952 1967 is a PURSUE Release 03 document from Federal Bureau of Investigation, dated 1967. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -2379,7 +2379,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D012_Newark-Field-Office_1952-1967.pdf",
         "size": 64461475,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D012 - Newark Field Office 1952 1967."
       }
@@ -2409,7 +2409,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1960,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI-UAP-D013 - WA UFO Investigation 1952 1960 is a PURSUE Release 03 document from Federal Bureau of Investigation, dated 1960. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -2422,7 +2422,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "FBI-UAP-D013_WA-UFO-Investigation_1952-1960.pdf",
         "size": 27195556,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D013 - WA UFO Investigation 1952 1960."
       }
@@ -2452,7 +2452,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2471,7 +2471,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D014_Digital-Rendering_Incident-1-1_Western-US-Event_2023.jpg",
         "size": 159866,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D014 - Digital Rendering Incident 1 1 Western US Event 2023."
       }
@@ -2502,7 +2502,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2521,7 +2521,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D015_Digital-Rendering_Incident-1-2_Western-US-Event_2023.jpg",
         "size": 159943,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D015 - Digital Rendering Incident 1 2 Western US Event 2023."
       }
@@ -2552,7 +2552,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2571,7 +2571,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D016_Digital-Rendering_Incident-2-1_Western-US-Event_2023.jpg",
         "size": 515380,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D016 - Digital Rendering Incident 2 1 Western US Event 2023."
       }
@@ -2602,7 +2602,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2621,7 +2621,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D017_Digital-Rendering_Incident-2-2_Western-US-Event_2023.jpg",
         "size": 515758,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D017 - Digital Rendering Incident 2 2 Western US Event 2023."
       }
@@ -2652,7 +2652,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2671,7 +2671,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D018_Digital-Rendering_Incident-2-3_Western-US-Event_2023.jpg",
         "size": 516279,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D018 - Digital Rendering Incident 2 3 Western US Event 2023."
       }
@@ -2702,7 +2702,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2721,7 +2721,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D019_Digital-Rendering_Incident-2-4_Western-US-Event_2023.jpg",
         "size": 517724,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D019 - Digital Rendering Incident 2 4 Western US Event 2023."
       }
@@ -2752,7 +2752,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2771,7 +2771,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D020_Digital-Rendering_Incident-2-5_Western-US-Event_2023.jpg",
         "size": 517863,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D020 - Digital Rendering Incident 2 5 Western US Event 2023."
       }
@@ -2802,7 +2802,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2821,7 +2821,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D021_Digital-Rendering_Incident-1-3_Western-US-Event_2023.jpg",
         "size": 954999,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D021 - Digital Rendering Incident 1 3 Western US Event 2023."
       }
@@ -2852,7 +2852,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2871,7 +2871,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D022_Digital-Rendering_Incident-2-6_Western-US-Event_2023.jpg",
         "size": 410345,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D022 - Digital Rendering Incident 2 6 Western US Event 2023."
       }
@@ -2902,7 +2902,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Western United States",
       "region": "North America"
@@ -2921,7 +2921,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "image",
         "filename": "FBI-UAP-D023_Digital-Rendering_Incident-2-7_Western-US-Event_2023.jpg",
         "size": 595554,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "image/jpeg",
         "description": "Official PURSUE Release 03 source asset for FBI-UAP-D023 - Digital Rendering Incident 2 7 Western US Event 2023."
       }
@@ -2952,7 +2952,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "ICA-UAP-D001 - Analysis Colorado Springs UAP Incident is a PURSUE Release 03 document from Intelligence Community Assessment, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -2965,7 +2965,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "ICA-UAP-D001_Analysis_Colorado-Springs-UAP-Incident.pdf",
         "size": 49557,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for ICA-UAP-D001 - Analysis Colorado Springs UAP Incident."
       }
@@ -2995,7 +2995,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 1963,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "NASA-UAP-D015 - Astronaut Scientific Debriefings 1962 1963 is a PURSUE Release 03 NASA crew-debriefing record. It adds spaceflight-era context to the archive and helps readers compare mission testimony with later UAP interpretations.",
     "keyFindings": [
@@ -3008,7 +3008,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D015_Astronaut-Scientific-Debriefings_1962-1963.pdf",
         "size": 103467300,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D015 - Astronaut Scientific Debriefings 1962 1963."
       }
@@ -3038,7 +3038,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Low Earth Orbit",
       "region": "Space"
@@ -3056,7 +3056,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D016_Preliminary-Gemini-4-Crew-Debriefing_Part1_1965.pdf",
         "size": 37882686,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D016 - Preliminary Gemini 4 Crew Debriefing Part1 1965."
       }
@@ -3087,7 +3087,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Low Earth Orbit",
       "region": "Space"
@@ -3105,7 +3105,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D017_Preliminary-Gemini-4-Crew-Debriefing_Part2_1965.pdf",
         "size": 32535399,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D017 - Preliminary Gemini 4 Crew Debriefing Part2 1965."
       }
@@ -3136,7 +3136,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Low Earth Orbit",
       "region": "Space"
@@ -3154,7 +3154,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D018_Gemini-4_Experiment-Debriefing_1967.pdf",
         "size": 160903752,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D018 - Gemini 4 Experiment Debriefing 1967."
       }
@@ -3185,7 +3185,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Low Earth Orbit",
       "region": "Space"
@@ -3203,7 +3203,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D019_Gemini-5-Technical-Debriefing_Part1_1965.pdf",
         "size": 24652260,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D019 - Gemini 5 Technical Debriefing Part1 1965."
       }
@@ -3234,7 +3234,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Low Earth Orbit",
       "region": "Space"
@@ -3252,7 +3252,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D020_Gemini-5-Technical-Debriefing_Part2_1965.pdf",
         "size": 37308319,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D020 - Gemini 5 Technical Debriefing Part2 1965."
       }
@@ -3283,7 +3283,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Low Earth Orbit",
       "region": "Space"
@@ -3301,7 +3301,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D021_Gemini-7-Technical-Debriefing_1965.pdf",
         "size": 26709168,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D021 - Gemini 7 Technical Debriefing 1965."
       }
@@ -3332,7 +3332,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Low Earth Orbit",
       "region": "Space"
@@ -3350,7 +3350,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "NASA-UAP-D022_Gemini-9-Debriefing_1966.pdf",
         "size": 85906525,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for NASA-UAP-D022 - Gemini 9 Debriefing 1966."
       }
@@ -3381,7 +3381,7 @@ export const release03Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-06-12",
     "releaseLabel": "Release 03",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "USG-UAP-D001 - Congress WhiteHouse UFO Correspondence 1998 is a PURSUE Release 03 document from U.S. Government, dated 2026. The June 12, 2026 batch expands the archive with historical intelligence files, FBI incident material, NASA Gemini records, and Western U.S. event documents.",
     "keyFindings": [
@@ -3394,7 +3394,7 @@ export const release03Documents: DeclassifiedDocument[] = [
         "type": "pdf",
         "filename": "USG-UAP-D001_Congress-WhiteHouse-UFO-Correspondence_1998.pdf",
         "size": 15771408,
-        "sourceUrl": "https://war.gov/UFO",
+        "sourceUrl": "https://www.war.gov/UFO/",
         "contentType": "application/pdf",
         "description": "Official PURSUE Release 03 source asset for USG-UAP-D001 - Congress WhiteHouse UFO Correspondence 1998."
       }

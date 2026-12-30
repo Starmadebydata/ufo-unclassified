@@ -10,8 +10,6 @@ featured: true
 readingTime: "11 min read"
 ---
 
-# War.gov Release 02 Is a Test of Evidence Discipline, Not Belief
-
 The second War.gov UFO release is already being pulled in two directions.
 
 One side wants a simple headline: the government released more UFO files, so the public must be closer to proof. The other side wants a simple dismissal: the files are unresolved, blurry, incomplete, and therefore not worth serious attention.

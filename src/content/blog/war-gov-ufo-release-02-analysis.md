@@ -10,8 +10,6 @@ featured: true
 readingTime: "10 min read"
 ---
 
-# War.gov UFO Release 02: What Changed in the May 22 PURSUE Files
-
 The second PURSUE tranche is not just an add-on to the first War.gov/UFO release. It changes the shape of the archive.
 
 Release 01 introduced the public database: FBI case material, Department of War mission reports, NASA Apollo-era records, State Department cables, National Archives files, and the first large set of military UAP videos. Release 02, published on May 22, 2026, adds a different mix: more modern military sensor video, seven NASA audio records, six document records from DOW, DOE, CIA, and ODNI, and several historical leads that connect UAP reporting to national security sites, nuclear-era research, and early spaceflight.

@@ -10,8 +10,6 @@ featured: true
 readingTime: "11 min read"
 ---
 
-# Apollo 12 UFO Files and Transcript: NASA Lunar Anomaly Field Guide
-
 The NASA files in PURSUE are the kind of material UFO researchers can spend hours with. They are not just "space photos." They sit at the intersection of astronaut field documentation, mission transcripts, lunar surface photography, and a UAP-focused release filter.
 
 That combination matters. A normal Apollo image is interesting. An Apollo image selected into a UAP declassification batch asks a sharper question: what did the review process see that made this frame relevant?

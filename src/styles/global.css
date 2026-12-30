@@ -231,7 +231,7 @@ h3.font-display { font-size: 1.5rem; }
   text-transform: uppercase;
 }
 .badge-dow, .badge-amber { background: #d0ae6d1a; color: var(--archive-amber); border-color: #d0ae6d66; }
-.badge-fbi, .badge-nasa, .badge-cyan, .badge-nara, .badge-odni { background: #78a69d1a; color: #b3d2c7; border-color: #78a69d66; }
+.badge-fbi, .badge-nasa, .badge-cyan, .badge-nara, .badge-odni, .badge-faa { background: #78a69d1a; color: #b3d2c7; border-color: #78a69d66; }
 .badge-dos, .badge-ica, .badge-lle, .badge-usg { background: #a7b0a61a; color: #d0d3c6; border-color: #a7b0a64d; }
 .badge-cia, .badge-doe { background: #c56a561a; color: #e2a08e; border-color: #c56a5666; }
 .stamp-declassified {

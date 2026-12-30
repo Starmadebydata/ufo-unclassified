@@ -10,8 +10,6 @@ featured: false
 readingTime: "10 min read"
 ---
 
-# Inside the FBI Physical Evidence Photos: A Lab-Style Guide for UFO Researchers
-
 Most UFO releases give researchers sightings, testimony, or blurry distant lights. The FBI Series B files are different. They present a set of physical evidence photographs - the kind of material that invites close inspection, comparison, and a more disciplined research method.
 
 The archive describes the set as twenty-four high-resolution physical evidence photographs from FBI case files related to UAP investigations. That does not mean the images prove a non-human origin. It means the Bureau treated something as evidence worthy of documentation, and that alone makes the set worth studying.

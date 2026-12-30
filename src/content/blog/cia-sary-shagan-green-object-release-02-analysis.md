@@ -10,8 +10,6 @@ featured: true
 readingTime: "12 min read"
 ---
 
-# CIA Sary Shagan Green Object: Intelligence Context, Not Proof
-
 The most interesting thing about CIA-UAP-D001 is not only the green object.
 
 It is where the object appears.

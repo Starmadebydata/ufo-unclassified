@@ -164,7 +164,7 @@ export function getImageEntries(): ImageEntry[] {
   return entries;
 }
 
-export const RELEASES = ['Release 01', 'Release 02', 'Release 03', 'Release 04', 'Release 05', 'Release 06', 'Release 07', 'Release 08'];
+export const RELEASES = ['Release 01', 'Release 02', 'Release 03', 'Release 04', 'Release 05', 'Release 06', 'Release 07', 'Release 08', 'Release 09'];
 
 // Derived so citation text and descriptions on /tools pages stay correct without
 // a manual find-and-replace every time a new release is added to RELEASES above.
@@ -179,4 +179,5 @@ export const RELEASE_COLORS: Record<string, string> = {
   'Release 06': '#f97316', // orange
   'Release 07': '#38bdf8', // sky
   'Release 08': '#34d399', // emerald
+  'Release 09': '#facc15', // gold
 };

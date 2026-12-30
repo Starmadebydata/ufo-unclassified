@@ -10,8 +10,6 @@ featured: true
 readingTime: "14 min read"
 ---
 
-# The UAP Science Advisory Council: 15 Scientists Will Not Solve the Mystery. They Might Redefine It.
-
 In mid-June 2026, the White House announced a body that did not exist six months ago: a [UAP Science Advisory Council](https://defensescoop.com/2026/06/17/new-science-advisory-council-forms-to-help-us-government-resolve-the-uap-mystery/) composed of fifteen scientists, technologists, and researchers tasked with advising the US government on how to resolve the nature of unidentified anomalous phenomena through scientific methods.
 
 That sentence is worth reading twice. Not because it promises disclosure. Because it promises methodology.

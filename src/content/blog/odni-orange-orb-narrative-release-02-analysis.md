@@ -10,8 +10,6 @@ featured: true
 readingTime: "11 min read"
 ---
 
-# ODNI Orange-Orb Narrative: Evidence, Not Verification
-
 The most cinematic document in War.gov Release 02 is not a video.
 
 It is a two-page narrative.

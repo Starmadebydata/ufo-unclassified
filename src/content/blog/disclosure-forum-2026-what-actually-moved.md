@@ -10,8 +10,6 @@ featured: true
 readingTime: "13 min read"
 ---
 
-# Disclosure Forum 2026: Washington Talked About UFOs for a Day. Here Is What Actually Moved.
-
 On June 25, 2026, a collection of lawmakers, former defense officials, and scientists gathered in the Kennedy Caucus Room of the Russell Senate Office Building to talk about UFOs for seven and a half hours. The [Disclosure Forum](https://forum.disclosure.org/), organized by the Disclosure Foundation, a nonpartisan nonprofit, ran from 9 a.m. to 4:30 p.m. It was free, public, and livestreamed on YouTube. It was not a congressional hearing. It had no subpoena power. No one was under oath.
 
 Some things moved. Most things did not. Telling the difference is the entire exercise.

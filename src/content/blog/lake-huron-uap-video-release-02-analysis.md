@@ -10,8 +10,6 @@ featured: true
 readingTime: "10 min read"
 ---
 
-# The Lake Huron UAP Video Shows Why Release 02 Still Needs Case Files
-
 The Lake Huron video is one of the most important records in War.gov Release 02, but not because it settles the case.
 
 It does almost the opposite. It shows why public UAP transparency cannot stop at video.

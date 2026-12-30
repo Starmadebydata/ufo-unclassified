@@ -12,7 +12,17 @@
 		"not_found_handling": "404-page"
 	},
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"head_sampling_rate": 0.05,
+		"logs": {
+			"enabled": true,
+			"head_sampling_rate": 0.05,
+			"persist": true,
+			"invocation_logs": true
+		},
+		"traces": {
+			"enabled": false
+		}
 	},
 	"r2_buckets": [
 		{

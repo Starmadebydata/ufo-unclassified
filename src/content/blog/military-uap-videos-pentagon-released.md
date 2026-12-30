@@ -11,8 +11,6 @@ featured: false
 readingTime: "8 min read"
 ---
 
-# Pentagon Military UAP Videos (PURSUE Releases 01–08): Complete Guide & What They Show
-
 *Updated December 10, 2026: Originally published to catalog the initial 28 military UAP videos from PURSUE Release 01, this guide now tracks the full multi-tranche expansion through PURSUE Release 08. To play and filter every clip in one place, open the [Pentagon UAP Video Browser](/tools/videos/).*
 
 The single largest visual category in the U.S. government's PURSUE archive isn't still photographs—it is official military and agency video. What began on May 8, 2026 with **28 Department of War ("PR") recordings** has expanded across eight public tranches into **more than 100 official UAP videos**, spanning the declassified 1952 Tremonton, Utah 16mm film through 2026 CENTCOM electro-optical and infrared encounters.

@@ -207,8 +207,8 @@ export const trackedClaims: TrackedClaim[] = [
     claimants: 'Viral X, TikTok, and YouTube repost accounts mixing pre-2026 media leaks with 2026 PURSUE video drops.',
     firstReported: '2026-05-10',
     status: 'clarified',
-    statusNote: 'None of the 119 official PURSUE video records across Releases 01 through 08 contains the 2018 Iraq "Jellyfish" aerostat clip. Official Iraq and CENTCOM thermal records in PURSUE carry DOW-UAP-PR identifiers such as DOW-UAP-PR130 (Iraq, 2022), DOW-UAP-PR131 (Iraq, 2022), and DOW-UAP-PR166/168/169 (Release 08).',
-    whatWouldConfirm: 'Resolved for Releases 01-08 by checking the full 119-video catalog. If AARO or DOW ever releases the 2018 aerostat file officially, it will carry a DOW-UAP-PR or DOW-UAP-D identifier on War.gov/UFO.',
+    statusNote: 'None of the 119 official PURSUE video records across Releases 01 through 09 contains the 2018 Iraq "Jellyfish" aerostat clip. Official Iraq and CENTCOM thermal records in PURSUE carry DOW-UAP-PR identifiers such as DOW-UAP-PR130 (Iraq, 2022), DOW-UAP-PR131 (Iraq, 2022), and DOW-UAP-PR166/168/169 (Release 08).',
+    whatWouldConfirm: 'Resolved for Releases 01-09 by checking the full 119-video catalog. If AARO or DOW ever releases the 2018 aerostat file officially, it will carry a DOW-UAP-PR or DOW-UAP-D identifier on War.gov/UFO.',
     sources: [
       { label: 'War.gov/UFO Official Portal', url: 'https://www.war.gov/UFO/' },
     ],
@@ -256,20 +256,21 @@ export const trackedClaims: TrackedClaim[] = [
   },
   {
     id: 'crash-retrieval-whistleblower-gap',
-    title: 'First-hand crash-retrieval whistleblower claims remain absent from PURSUE Releases 01–08',
+    title: 'First-hand crash-retrieval whistleblower claims remain absent from PURSUE Releases 01–09',
     claim: 'Publicly named UAP whistleblowers and media interviewees (including David Grusch, Jake Barber, and recovery-team claimants) describe U.S. crash-retrieval and psionic or helicopter recovery programs that have not surfaced in declassified PURSUE batches.',
     claimants: 'Named congressional witnesses and media interviewees (2023–2026).',
     firstReported: '2025-01-18',
     status: 'unverified',
-    statusNote: 'Across all 394 records in PURSUE Releases 01–08 — and nearly three months after the September 14, 2026 DOW civil/administrative NDA waiver — zero records document recovered non-human craft, crash-retrieval operations, or biological specimens.',
+    statusNote: 'Across all 475 records in PURSUE Releases 01–09 — and over three months after the September 14, 2026 DOW civil/administrative NDA waiver — zero official operational records document recovered non-human craft, crash-retrieval operations, or biological specimens. Release 09’s NARA-UAP-D001 is an informal 2006 email relaying a third-party claim about Minot AFB and carries an explicit National Archives caveat that archival provenance does not validate its contents.',
     whatWouldConfirm: 'Primary program documents, contract numbers, custody logs, or physical material verified by independent institutions, or insider-sourced records entering a future PURSUE release.',
     sources: [
       { label: 'DOW NDA Waiver Announcement', url: 'https://www.war.gov/News/Releases/Release/Article/4600020/department-of-war-issues-legal-waiver-to-authorize-unidentified-anomalous-pheno/' },
+      { label: 'War.gov Release 09 Announcement', url: 'https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/' },
     ],
     related: [
       { label: 'DOW NDA Waiver legal analysis', href: '/blog/dow-nda-waiver-pursue-whistleblower-pipeline/' },
-      { label: 'Eight Months of PURSUE Data Report', href: '/blog/eight-months-of-pursue-394-uap-records-data-report/' },
+      { label: 'Release 09 First Look (including NARA-UAP-D001)', href: '/blog/war-gov-ufo-release-09-first-look/' },
     ],
-    lastUpdated: '2026-12-10',
+    lastUpdated: '2026-12-30',
   },
 ];

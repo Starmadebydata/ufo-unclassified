@@ -170,6 +170,21 @@ export const EDITORIAL_OVERRIDES: Record<string, EditorialOverride> = {
     note: 'AARO computes a conditional 38.5-mile / 1,650 mph path across 8 civil radar detections over 84 seconds, while explicitly warning the data cannot establish all 8 hits came from one continuous object.',
     articleHref: '/blog/how-to-verify-viral-uap-claims-pursue-files/',
   },
+  'release-09-file-010-dow-uap-d276-smoke-object-aaro-memorandum-for-record-2026': {
+    labels: ['unresolved', 'context-gap'],
+    note: 'AARO states this 2026 witness debrief of a "self-contained, smoke-like object" warrants further investigation; the site identity and sensor corroboration remain redacted/undisclosed.',
+    articleHref: '/blog/war-gov-ufo-release-09-first-look/',
+  },
+  'release-09-file-080-nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-presidential-l': {
+    labels: ['context-gap'],
+    note: 'Informal 2006 email preserved in the George W. Bush Presidential Library relaying a third-party claim; NARA explicitly notes archival provenance does not validate the underlying allegation.',
+    articleHref: '/blog/war-gov-ufo-release-09-first-look/',
+  },
+  'release-09-file-081-nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concerning-a-flyi': {
+    labels: ['context-gap'],
+    note: 'Informal 2004 email preserved in the George W. Bush Presidential Library reproducing the 1947 Wilmot Roswell narrative; NARA notes archival inclusion does not constitute official validation.',
+    articleHref: '/blog/war-gov-ufo-release-09-first-look/',
+  },
 };
 
 export interface RecordEvidence {

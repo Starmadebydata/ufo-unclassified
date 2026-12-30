@@ -10,8 +10,6 @@ featured: true
 readingTime: "11 min read"
 ---
 
-# Colorado Springs UAP: A Low-Confidence Explanation Is Not a Closed Case
-
 The Colorado Springs UAP file is useful because it refuses to become either kind of easy story.
 
 It is not a dramatic alien-reveal story. The public record does not support that. It is also not a clean debunking story. The official explanation is explicitly low confidence. That makes the case one of the more instructive records in War.gov Release 03: it shows how a strange sighting can have a plausible natural explanation and still remain unresolved.

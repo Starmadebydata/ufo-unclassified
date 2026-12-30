@@ -11,8 +11,6 @@ featured: true
 readingTime: "13 min read"
 ---
 
-# Foo Fighters of WWII: The 415th Night Fighter Squadron Files
-
 The first military UAP reports in American history did not happen in 1947.
 
 They happened in November 1944, over the Rhine Valley, at 200 miles per hour, in a Bristol Beaufighter flown by the 415th Night Fighter Squadron.

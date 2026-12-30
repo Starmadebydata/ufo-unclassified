@@ -10,8 +10,6 @@ featured: false
 readingTime: "7 min read"
 ---
 
-# Orbs Launching Orbs: The Western US Event That Stumped Federal Agents
-
 Among the 162 files in the PURSUE Batch 1 release, one stands apart — not because of its age or institutional pedigree, but because of how recent, strange, and well-documented it is. The file titled **"Orbs Launching Orbs"** describes a series of observations in the Western United States that occurred on the same day the PURSUE initiative was announced: May 8, 2026.
 
 This is not a Cold War-era report or a decades-old crew debriefing. This happened yesterday.

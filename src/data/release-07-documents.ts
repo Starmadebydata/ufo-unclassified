@@ -13,7 +13,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1957,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Saudi Arabia",
     "region": "Middle East",
@@ -31,7 +31,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D155-Air_Intelligence_Information_Report_Saudi_Arabia-1957.pdf",
       "size": 1007345,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D155, Air Intelligence Information Report, Saudi Arabia, 1957.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D155-Air_Intelligence_Information_Report_Saudi_Arabia-1957.pdf"
@@ -56,7 +56,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -76,7 +76,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D174-Utah_Ranch_Investigation_Report_April_2010.pdf",
       "size": 7530234,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D174, Utah Ranch Investigation Report, April 2010.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D174-Utah_Ranch_Investigation_Report_April_2010.pdf"
@@ -110,7 +110,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2026,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Western United States",
     "region": "North America",
@@ -130,7 +130,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D176-Triangular_UAP_AARO_MFR_2026.pdf",
       "size": 995806,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D176, Triangular UAP AARO Memorandum for Record, 2026.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D176-Triangular_UAP_AARO_MFR_2026.pdf"
@@ -157,7 +157,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1955,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Catalina Island, California",
     "region": "North America",
@@ -175,7 +175,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D177_Unresolved_UAP_Report_Catalina_Island-1955.pdf",
       "size": 594417,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D177, Unresolved UAP Report, Catalina Island, 1955.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D177_Unresolved_UAP_Report_Catalina_Island-1955.pdf"
@@ -200,7 +200,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Catalina Island, California",
     "region": "North America",
@@ -218,7 +218,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D178_Unresolved_UAP_Report_Catalina_Island-1953.pdf",
       "size": 798058,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D178, Unresolved UAP Report, Catalina Island, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D178_Unresolved_UAP_Report_Catalina_Island-1953.pdf"
@@ -243,7 +243,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Catalina Island, California",
     "region": "North America",
@@ -261,7 +261,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D179_Unresolved_UAP_Report_Catalina_Island-1952.pdf",
       "size": 371801,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D179, Air Intelligence Information Report, Catalina Island, 1952.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D179_Unresolved_UAP_Report_Catalina_Island-1952.pdf"
@@ -286,7 +286,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1949,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Catalina Island, California",
     "region": "North America",
@@ -304,7 +304,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D181_Unresolved_UAP_Report_Catalina_Island-1949.pdf",
       "size": 369193,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D181, Unresolved UAP Report, Catalina Island, 1949.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D181_Unresolved_UAP_Report_Catalina_Island-1949.pdf"
@@ -329,7 +329,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2026,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Western United States",
     "region": "North America",
@@ -349,7 +349,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "FBI-UAP-D043-FD_302_Unidentified_Aerial_Object_Observation_Report-2026.pdf",
       "size": 5999698,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for FBI-UAP-D043, FD-302, Unidentified Aerial Object Observation Report, 2026.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/FBI-UAP-D043-FD_302_Unidentified_Aerial_Object_Observation_Report-2026.pdf"
@@ -376,7 +376,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1956,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Guam",
     "region": "Indo-Pacific",
@@ -394,7 +394,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D156-Air_Intelligence_Information_Report_Guam-1956.pdf",
       "size": 6437398,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D156, Air Intelligence Information Report, Guam, 1956.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D156-Air_Intelligence_Information_Report_Guam-1956.pdf"
@@ -419,7 +419,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1952,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Italy",
     "region": "Europe",
@@ -437,7 +437,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D157-Air-Intelligence_Information-Report-Italy-1953.pdf",
       "size": 9593789,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D157, Air Intelligence Information Report, Italy, 1952.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D157-Air-Intelligence_Information-Report-Italy-1953.pdf"
@@ -462,7 +462,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Canada",
     "region": "North America",
@@ -480,7 +480,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D158-Flying_Object_Report_Canada-1953.pdf",
       "size": 432779,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D158, Flying Object Report, Canada, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D158-Flying_Object_Report_Canada-1953.pdf"
@@ -505,7 +505,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Germany",
     "region": "Europe",
@@ -523,7 +523,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D159-Air_Intelligence_Information_Report_Germany-1953.pdf",
       "size": 446929,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D159, Air Intelligence Information Report, Germany, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D159-Air_Intelligence_Information_Report_Germany-1953.pdf"
@@ -548,7 +548,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Morocco",
     "region": "Africa",
@@ -566,7 +566,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D160-Air_Intelligence_Information_Report_Morocco-1953.pdf",
       "size": 867067,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D160, Air Intelligence Information Report, Morocco, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D160-Air_Intelligence_Information_Report_Morocco-1953.pdf"
@@ -591,7 +591,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Alaska",
     "region": "North America",
@@ -609,7 +609,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D161-Air_Intelligence_Information_Report_Alaska-1953.pdf",
       "size": 923088,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D161, Air Intelligence Information Report, Alaska, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D161-Air_Intelligence_Information_Report_Alaska-1953.pdf"
@@ -634,7 +634,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Alaska",
     "region": "North America",
@@ -652,7 +652,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D162-Air_Intelligence_Information_Report_Alaska-1953.pdf",
       "size": 1162905,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D162, Air Intelligence Information Report, Alaska, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D162-Air_Intelligence_Information_Report_Alaska-1953.pdf"
@@ -677,7 +677,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Sweden",
     "region": "Europe",
@@ -695,7 +695,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D163-Air_Intelligence_Information_Report_Sweden-1953.pdf",
       "size": 799883,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D163, Air Intelligence Information Report, Sweden, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D163-Air_Intelligence_Information_Report_Sweden-1953.pdf"
@@ -720,7 +720,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1953,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Indiana",
     "region": "North America",
@@ -739,7 +739,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D164-Flying_Object_Report_Indiana-1954.pdf",
       "size": 952569,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D164, Flying Object Report, Indiana, 1953.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D164-Flying_Object_Report_Indiana-1954.pdf"
@@ -764,7 +764,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2008,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -784,7 +784,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D166-MUFON-Reports_Prepared_for_BAASS-November_2008.pdf",
       "size": 9494587,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D166, MUFON Reports Prepared for BAASS, November 2008.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D166-MUFON-Reports_Prepared_for_BAASS-November_2008.pdf"
@@ -818,7 +818,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2008,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "San Francisco, California",
     "region": "North America",
@@ -838,7 +838,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D167-Project_Capella-December-2008.pdf",
       "size": 6732899,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D167, Project Capella, December 2008.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D167-Project_Capella-December-2008.pdf"
@@ -872,7 +872,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2008,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -892,7 +892,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D168-BAASS_Project_Management_Plan-December_2008.pdf",
       "size": 6670895,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D168, BAASS Project Management Plan, December 2008.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D168-BAASS_Project_Management_Plan-December_2008.pdf"
@@ -926,7 +926,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2009,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -946,7 +946,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D169-BAASS_Monthly_Report-March_2009.pdf",
       "size": 5559966,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D169, BAASS Monthly Report, March 2009.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D169-BAASS_Monthly_Report-March_2009.pdf"
@@ -980,7 +980,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2009,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1000,7 +1000,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D170-BAASS_Montly_Report_April_2009.pdf",
       "size": 7877622,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D170, BAASS Monthly Report, April 2009.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D170-BAASS_Montly_Report_April_2009.pdf"
@@ -1034,7 +1034,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2009,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1054,7 +1054,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D171-BAASS_Monthly_Report_June_2009.pdf",
       "size": 19315646,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D171, BAASS Monthly Report, June 2009.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D171-BAASS_Monthly_Report_June_2009.pdf"
@@ -1088,7 +1088,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2009,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1108,7 +1108,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D173-BAASS_Monthly_Report_November_2009.pdf",
       "size": 80416296,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D173, BAASS Monthly Report, November 2009.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D173-BAASS_Monthly_Report_November_2009.pdf"
@@ -1142,7 +1142,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 2010,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Las Vegas, Nevada",
     "region": "North America",
@@ -1162,7 +1162,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf",
       "size": 17324871,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf"
@@ -1196,7 +1196,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1954,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "classification": "DECLASSIFIED",
   "summary": "This file contains the final personnel record of U.S. Air Force officer Howard M. McCoy, who left service as a Colonel, a senior field-grade officer responsible for significant operational and administrative duties. From December 1946 to August 1949, Colonel McCoy served as Deputy Commanding General for Intelligence (T-2), and later as Chief of the Intelligence Department, Headquarters, Air Materiel Command, at what is now known as Wright-Patterson Air Force Base. During his tenure, the Air Force initiated two significant studies centering on unidentified anomalous phenomena: Project SIGN and Project GRUDGE. He was among the senior Air Force intelligence officers involved in the early design, administration, and execution of those programs.",
   "keyFindings": [
@@ -1208,7 +1208,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "DOW-UAP-D180_Final-Personnel-Record-for-McCoy-Howard-M-US-Air-Force-1954.pdf",
       "size": 94425425,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for DOW-UAP-D180, Final Personnel Record for McCoy, Howard M., U.S. Air Force, 1954.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D180_Final-Personnel-Record-for-McCoy-Howard-M-US-Air-Force-1954.pdf"
@@ -1233,7 +1233,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1963,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -1253,7 +1253,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "EOP-UAP-D002-Memo_on_Interagency_Coordination_for_the_Recovery_of_Foreign_Materiel-May_1963.pdf",
       "size": 146335,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for EOP-UAP-D002, Memorandum on Interagency Coordination for the Recovery of Foreign Materiel, May 1963.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/EOP-UAP-D002-Memo_on_Interagency_Coordination_for_the_Recovery_of_Foreign_Materiel-May_1963.pdf"
@@ -1280,7 +1280,7 @@ export const release07Documents: DeclassifiedDocument[] = [
   "year": 1962,
   "dateReleased": "2026-10-23",
   "releaseLabel": "Release 07",
-  "sourceUrl": "https://war.gov/UFO",
+  "sourceUrl": "https://www.war.gov/UFO/",
   "location": {
     "name": "Washington, D.C.",
     "region": "North America",
@@ -1300,7 +1300,7 @@ export const release07Documents: DeclassifiedDocument[] = [
       "type": "pdf",
       "filename": "USG-UAP-D002-Interagency_Correspondence_Concerning_Space_Fragments-1962_1964.pdf",
       "size": 38627899,
-      "sourceUrl": "https://war.gov/UFO",
+      "sourceUrl": "https://www.war.gov/UFO/",
       "contentType": "application/pdf",
       "description": "Official PURSUE Release 07 source asset for USG-UAP-D002, Interagency Correspondence Concerning Space Fragments, 1962-1964.",
       "url": "https://www.war.gov/medialink/ufo/release-07/documents/USG-UAP-D002-Interagency_Correspondence_Concerning_Space_Fragments-1962_1964.pdf"

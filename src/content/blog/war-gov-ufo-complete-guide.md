@@ -11,9 +11,7 @@ featured: true
 readingTime: "14 min read"
 ---
 
-# War.gov/UFO Complete Guide: All 394 PURSUE Files (Releases 01–08)
-
-On May 8, 2026, the United States government launched the public PURSUE archive for UAP (Unidentified Anomalous Phenomena) records through [War.gov/UFO](https://war.gov/UFO). Between May and November 2026, the government published **eight consecutive tranches totaling 394 indexed records** across 12 source groups—spanning 1944 wartime reports through 2026 military sensor clips.
+On May 8, 2026, the United States government launched the public PURSUE archive for UAP (Unidentified Anomalous Phenomena) records through [War.gov/UFO](https://www.war.gov/UFO/). Between May and November 2026, the government published **eight consecutive tranches totaling 394 indexed records** across 12 source groups—spanning 1944 wartime reports through 2026 military sensor clips.
 
 This updated guide covers all eight PURSUE batches (Releases 01–08), explains how the 2026 program differs from pre-2025 U.S. government UAP document releases, and links directly to the highest-signal primary files, interactive tools, and living case files.
 
@@ -128,7 +126,7 @@ These are standardized military reports documenting UAP encounters during operat
 
 - **DOW-UAP-D55**: A P-8A maritime patrol aircraft observed an unidentified low-flying object 55 nautical miles northwest of Latakia, Syria on November 18, 2016. The object was detected via EO/IR sensor traveling at approximately 500 knots and was observed passing between Russian naval vessels. [Read full analysis →](/documents/dow-uap-d55-mission-report-syria-november-2016/)
 
-- **DOW-UAP-D10**: A mission report from the Middle East in May 2022 documenting an unresolved UAP encounter with accompanying video evidence. [View document →](https://war.gov/UFO)
+- **DOW-UAP-D10**: A mission report from the Middle East in May 2022 documenting an unresolved UAP encounter with accompanying video evidence. [View document →](https://www.war.gov/UFO/)
 
 #### Range Fouler Debriefs (5 files)
 

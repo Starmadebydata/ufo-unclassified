@@ -9,8 +9,6 @@ featured: true
 readingTime: "6 min read"
 ---
 
-# DOW's New NDA Waiver Is Not Whistleblower Immunity. Here Is the Actual Legal Gap It Closes.
-
 On September 14, 2026, the Department of War [announced](https://www.war.gov/News/Releases/Release/Article/4600020/department-of-war-issues-legal-waiver-to-authorize-unidentified-anomalous-pheno/) a legal waiver authorizing current and former DOW personnel, civilians, and contractors to disclose UAP-related National Defense Information (NDI) directly to the PURSUE effort — without triggering breach-of-contract penalties under their Non-Disclosure Agreements (NDAs) or Special Access Program Indoctrination Agreements (SAPIAs).
 
 Read quickly, this sounds like the "whistleblower immunity" that Representative Anna Paulina Luna described building with the White House at the June 25 [Disclosure Forum](/blog/disclosure-forum-2026-what-actually-moved/). It is not the same thing. It is smaller, more specific, and worth reading exactly as written before anyone calls it immunity.

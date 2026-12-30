@@ -93,7 +93,7 @@ function encodingFormat(file: any): string {
 }
 
 function mediaSchema(file: any) {
-  const type = file.type === 'video' ? 'VideoObject' : file.type === 'audio' ? 'AudioObject' : file.type === 'image' ? 'ImageObject' : 'DigitalDocument';
+  const type = file.type === 'video' ? 'VideoObject' : file.type === 'audio' ? 'AudioObject' : file.type === 'image' ? 'ImageObject' : 'MediaObject';
   const description = file.description || `${doc.summary} Source file: ${file.filename}.`;
   const baseSchema = {
     '@type': type,
@@ -141,7 +141,8 @@ const schema = {
   ogType="article"
   noindex={isThinDocument(doc)}
 >
-  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
+  <meta property="article:published_time" content={doc.dateReleased} slot="head" />
 
   <article class="container-narrow py-12">
     <nav class="flex items-center gap-2 text-xs text-space-300 mb-6 font-mono tracking-wider uppercase">
@@ -165,14 +166,16 @@ const schema = {
 
       <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px overflow-hidden rounded border border-cyan-glow/18 bg-cyan-glow/10">
         {[
-          { label: 'Agency', value: agencyInfo.fullName },
-          { label: 'Record Year', value: undated ? 'Undated' : doc.year },
-          { label: 'Released', value: doc.dateReleased },
-          { label: 'Files', value: `${doc.files.length} total` },
+          { label: 'Agency', value: agencyInfo.fullName, dateTime: undefined },
+          { label: 'Record Year', value: undated ? 'Undated' : doc.year, dateTime: undefined },
+          { label: 'Released', value: doc.dateReleased, dateTime: doc.dateReleased },
+          { label: 'Files', value: `${doc.files.length} total`, dateTime: undefined },
         ].map(item => (
           <div class="bg-space-900/95 p-5">
             <div class="text-[11px] font-mono uppercase tracking-[0.22em] text-space-300">{item.label}</div>
-            <div class="mt-2 text-sm md:text-base font-semibold text-white">{item.value}</div>
+            <div class="mt-2 text-sm md:text-base font-semibold text-white">
+              {item.dateTime ? <time datetime={item.dateTime}>{item.value}</time> : item.value}
+            </div>
           </div>
         ))}
       </div>

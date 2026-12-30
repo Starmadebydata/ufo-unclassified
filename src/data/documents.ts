@@ -7,6 +7,7 @@ import { release05Documents } from './release-05-documents';
 import { release06Documents } from './release-06-documents';
 import { release07Documents } from './release-07-documents';
 import { release08Documents } from './release-08-documents';
+import { release09Documents } from './release-09-documents';
 
 export const release01Documents: DeclassifiedDocument[] = [
   {
@@ -19,7 +20,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI case-file record 65-HS1-834228961, 62-HQ-83894 Section 1. This page indexes the public image file and connects it to neighboring sections, serials, and FBI UAP evidence records.",
     "keyFindings": [],
@@ -52,7 +53,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "Folder cover for Section 10 (Serials 448 onward) of FBI Headquarters file 62-HQ-83894, the file number under which the FBI kept its UFO records. The image shows the envelope, not the case pages: a barcode label marked OPEN, several \"Copied for FOIPA\" stamps from the 1970s, a handwritten note for Serial 449 and a \"Use Care in Handling This File\" warning.",
     "keyFindings": [
@@ -91,7 +92,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI case-file record 65-HS1-834228961, 62-HQ-83894 Section 2. The record includes an image file and PDF, making it a stronger source page for readers searching the 65-HS1 / 62-HQ-83894 file series.",
     "keyFindings": [],
@@ -124,7 +125,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "Folder cover for Section 7 (Serials 302 to 343) of FBI Headquarters file 62-HQ-83894, the file number under which the FBI kept its UFO records. The image shows the envelope, not the case pages: a Central Records Center barcode label, several \"Copied for FOIPA\" stamps from the 1970s, a \"Do Not Destroy\" marking and FOIPA number 993087.",
     "keyFindings": [
@@ -163,7 +164,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "Folder cover for Section 8 (Serials 344 to 384) of FBI Headquarters file 62-HQ-83894, the file number under which the FBI kept its UFO records. The image shows the envelope, not the case pages: a barcode label, \"Copied for FOIPA\" stamps dated 1976 to 1979, two \"Do Not Destroy\" stamps and FOIPA number 993087.",
     "keyFindings": [
@@ -202,7 +203,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI case-file record 65-HS1-834228961, 62-HQ-83894 Serial 130. This entry includes a large public PDF and image file connected to the declassified FBI UFO case-file archive.",
     "keyFindings": [],
@@ -235,7 +236,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI case-file record 65-HS1-834228961, 62-HQ-83894 Serial 220. The entry is part of the same FBI file series as Sections 1, 7, 8, and 10.",
     "keyFindings": [],
@@ -268,7 +269,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "FBI case-file record 65-HS1-834228961, 62-HQ-83894 Sub A. Use this page as a companion entry to the main section and serial records in the FBI 62-HQ-83894 series.",
     "keyFindings": [],
@@ -301,7 +302,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "Eight FLIR/forward-looking infrared sensor images from FBI UAP investigations. Multiple images contain heavy redactions (black bars) obscuring portions of the thermal imagery.",
     "keyFindings": [],
@@ -409,7 +410,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "Twenty-four high-resolution physical evidence photographs from FBI case files related to UAP investigations. These images document physical evidence collected during field investigations.",
     "keyFindings": [],
@@ -557,7 +558,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "Three teams of federal law enforcement special agents independently observed orange \"orbs\" launching smaller red \"orbs\" over the Western United States at dusk over two separate days. The events were witnessed by multiple teams from varying locations.",
     "keyFindings": [],
@@ -589,7 +590,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Greece",
       "region": "Europe",
@@ -627,7 +628,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2026,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Indo-Pacific",
       "region": "Indo-Pacific",
@@ -665,7 +666,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2025,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Indo-Pacific",
       "region": "Indo-Pacific",
@@ -703,7 +704,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2025,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Djibouti",
       "region": "Africa",
@@ -741,7 +742,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2024,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "classification": "DECLASSIFIED",
     "summary": "Public composite sketch dated April 30, 2024, included in the PURSUE archive. This page indexes the image file and connects it to related UAP mission-report and evidence records.",
     "keyFindings": [],
@@ -773,7 +774,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2020,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Middle East",
       "region": "Middle East",
@@ -811,7 +812,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 2016,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Syria",
       "region": "Middle East",
@@ -849,7 +850,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1994,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Kazakhstan",
       "region": "Central Asia",
@@ -885,7 +886,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1985,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Papua New Guinea",
       "region": "Indo-Pacific",
@@ -921,7 +922,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1973,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -960,7 +961,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1973,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -999,7 +1000,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1972,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1044,7 +1045,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1972,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1089,7 +1090,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1969,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1134,7 +1135,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1969,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1173,7 +1174,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1969,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1218,7 +1219,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1969,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1257,7 +1258,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1969,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1296,7 +1297,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1969,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1335,7 +1336,7 @@ export const release01Documents: DeclassifiedDocument[] = [
     "year": 1969,
     "dateReleased": "2026-05-08",
     "releaseLabel": "Release 01",
-    "sourceUrl": "https://war.gov/UFO",
+    "sourceUrl": "https://www.war.gov/UFO/",
     "location": {
       "name": "Space",
       "region": "Space",
@@ -1366,7 +1367,7 @@ export const release01Documents: DeclassifiedDocument[] = [
   }
 ];
 
-export const documents: DeclassifiedDocument[] = [...release08Documents, ...release07Documents, ...release06Documents, ...release05Documents, ...release04Documents, ...release03Documents, ...release02Documents, ...release01Documents].sort((a, b) =>
+export const documents: DeclassifiedDocument[] = [...release09Documents, ...release08Documents, ...release07Documents, ...release06Documents, ...release05Documents, ...release04Documents, ...release03Documents, ...release02Documents, ...release01Documents].sort((a, b) =>
   b.dateReleased.localeCompare(a.dateReleased) || b.year - a.year || a.title.localeCompare(b.title)
 );
 
