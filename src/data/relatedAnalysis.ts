@@ -40,6 +40,15 @@ export function getRelatedAnalysis(
   // 1. Living Case File match
   let caseFile: CaseFileLink | undefined;
   if (
+    (rel === 'Release 09' && doc.year === 1952) ||
+    (rel === 'Release 08' && doc.agency === 'CIA' && doc.year === 1952)
+  ) {
+    caseFile = {
+      slug: 'washington-dc-1952-ufo-wave',
+      title: '1952 Washington, D.C. UFO Wave Case File (58 Files)',
+      label: 'Living Case File · Release 09 (1,446 Pages + 79.5 Min Audio)',
+    };
+  } else if (
     title.includes('aawsap') ||
     title.includes('baass') ||
     title.includes('reid') ||
@@ -111,7 +120,7 @@ export function getRelatedAnalysis(
   if (hay.includes('sary shagan') || (doc.agency === 'CIA' && hay.includes('ussr'))) {
     add('cia-sary-shagan-green-object-release-02-analysis');
   }
-  if (hay.includes('robertson') || hay.includes('tremonton') || hay.includes('ruppelt')) {
+  if (hay.includes('robertson') || hay.includes('tremonton') || hay.includes('ruppelt') || (rel === 'Release 09' && doc.year === 1952) || (rel === 'Release 08' && doc.agency === 'CIA' && doc.year === 1952)) {
     add('cia-robertson-panel-1953-ufo-report');
   }
   if (hay.includes('blue book') || hay.includes('battelle') || hay.includes('project sign')) {

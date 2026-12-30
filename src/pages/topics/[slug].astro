@@ -2,8 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { documents } from '../../data/documents';
 import { AGENCY_INFO, CATEGORY_INFO } from '../../data/types';
-import { archiveTopics, getTopicBySlug } from '../../data/topics';
-import { fileThumbnailUrl, makeArchiveDatasetSchema } from '../../config';
+import { archiveTopics } from '../../data/topics';
+import { fileThumbnailUrl, makeArchiveDatasetSchema, SITE_NAME } from '../../config';
 
 export function getStaticPaths() {
   return archiveTopics.map(topic => ({
@@ -13,8 +13,47 @@ export function getStaticPaths() {
 }
 
 const { topic } = Astro.props;
+const dossier = topic.dossier;
 
 const topicSpotlights: Record<string, Array<{ href: string; label: string; title: string; body: string }>> = {
+  'washington-dc-1952-ufo-wave': [
+    {
+      href: '/documents/release-09-file-001-dow-uap-d215-air-intelligence-information-report-washington-d-c-1952/',
+      label: 'July 20 · Andrews AFB & ARTC',
+      title: 'DOW-UAP-D215 Air Intelligence Report (11 Pages)',
+      body: 'Early-morning July 20, 1952 visual reports (00:05–05:30 local) alongside Washington ARTC radar tracks characterized as “the only positive report.”',
+    },
+    {
+      href: '/documents/release-09-file-015-dow-uap-d216-air-intelligence-information-report-washington-d-c-1952/',
+      label: 'July 19–20 · National Airport',
+      title: 'DOW-UAP-D216 Washington National Airport Radar Report',
+      body: 'Unidentified radar targets tracked by Washington National Airport and ARTC controllers alongside aircrew and ground visual accounts.',
+    },
+    {
+      href: '/documents/release-09-file-023-dow-uap-d225-air-intelligence-information-report-washington-d-c-1952/',
+      label: 'July 26 · Second Weekend Peak',
+      title: 'DOW-UAP-D225 Second-Weekend Radar Surge (11 Pages)',
+      body: 'Evening radar returns between 20:00 and 23:00 local at Washington ARTC and Andrews AFB Approach Control during the July 26 repeat wave.',
+    },
+    {
+      href: '/documents/release-09-file-058-dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952/',
+      label: 'July 29 · Pentagon Transcript',
+      title: 'DOW-UAP-D267 Gen. Samford Press Conference Transcript (29 Pages)',
+      body: 'Full 12,336-word official transcript of Maj. Gen. John A. Samford’s July 29 Pentagon briefing on radar returns, jet scrambles, and temperature inversions.',
+    },
+    {
+      href: '/documents/release-09-file-011-dow-uap-pr171-general-samford-press-conference-part-1-washington-d-c-1952/',
+      label: 'July 29 · Archival Audio (79.5m)',
+      title: 'PR171–PR173 General Samford Pentagon Audio Reels (Parts 1–3)',
+      body: 'Three restored archival audio recordings with full timestamped speech transcripts covering Part 1 (29m), Part 2 (34m), and Part 3 (16m).',
+    },
+    {
+      href: '/documents/release-09-file-056-dow-uap-d265-project-blue-book-july-1952-file-folder-1-washington-d-c-1952/',
+      label: 'Blue Book Folders · 410 Pages',
+      title: 'DOW-UAP-D265 & D266 Project Blue Book July 1952 Folders',
+      body: 'Two primary Project Blue Book July 1952 administrative folders (228 pages + 182 pages) paired with the 407-page March 1948–July 1952 file (D277).',
+    },
+  ],
   'pursue-release-09': [
     {
       href: '/documents/release-09-file-010-dow-uap-d276-smoke-object-aaro-memorandum-for-record-2026/',
@@ -289,6 +328,7 @@ function topicMatches(slug: string, doc: any): boolean {
   if (slug === 'pursue-release-04') return (doc.releaseLabel || 'Release 01') === 'Release 04';
   if (slug === 'pursue-release-03') return (doc.releaseLabel || 'Release 01') === 'Release 03';
   if (slug === 'pursue-release-02') return (doc.releaseLabel || 'Release 01') === 'Release 02';
+  if (slug === 'washington-dc-1952-ufo-wave') return (doc.releaseLabel || 'Release 01') === 'Release 09' && doc.year === 1952;
   if (slug === 'aawsap-baass-skinwalker-files') {
     return (
       title.includes('aawsap') ||
@@ -311,24 +351,73 @@ function topicMatches(slug: string, doc: any): boolean {
   return false;
 }
 
-const matchingDocs = documents.filter(doc => topicMatches(topic.slug, doc));
+const matchingDocs = documents
+  .filter(doc => topicMatches(topic.slug, doc))
+  .sort((a, b) =>
+    topic.slug === 'washington-dc-1952-ufo-wave'
+      ? a.date.localeCompare(b.date) || a.id.localeCompare(b.id)
+      : 0
+  );
 const totalFiles = matchingDocs.reduce((sum, doc) => sum + doc.files.length, 0);
 const agencyCount = new Set(matchingDocs.map(doc => doc.agency)).size;
 const years = [...new Set(matchingDocs.map(doc => doc.year))].sort((a, b) => a - b);
-const yearRange = years.length ? `${years[0]}-${years[years.length - 1]}` : 'N/A';
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
+const yearRange = years.length
+  ? (years[0] === years[years.length - 1] ? String(years[0]) : `${years[0]}-${years[years.length - 1]}`)
+  : 'N/A';
+const siteUrl = Astro.site?.href || 'https://ufo-declassified.com/';
+const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href;
+
+const graphNodes: Record<string, unknown>[] = [
+  {
+    '@type': 'CollectionPage',
+    name: topic.title,
+    description: topic.answer,
+    url: canonicalUrl,
+    ...(dossier ? { datePublished: dossier.publishedDate, dateModified: dossier.publishedDate } : {}),
+    author: {
+      '@type': 'Person',
+      name: 'Flynn Lin',
+      url: `${siteUrl}about/flynn-lin/`,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: SITE_NAME,
+      url: siteUrl,
+    },
+    isPartOf: makeArchiveDatasetSchema(siteUrl),
+    about: matchingDocs.slice(0, 12).map(doc => ({
+      '@type': 'CreativeWork',
+      name: doc.title,
+      url: new URL(`/documents/${doc.slug}/`, siteUrl).href,
+    })),
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
+      { '@type': 'ListItem', position: 2, name: 'Research Topics', item: `${siteUrl}topics/` },
+      { '@type': 'ListItem', position: 3, name: topic.shortTitle, item: canonicalUrl },
+    ],
+  },
+];
+
+if (dossier?.faqs?.length) {
+  graphNodes.push({
+    '@type': 'FAQPage',
+    mainEntity: dossier.faqs.map(item => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a,
+      },
+    })),
+  });
+}
+
 const topicSchema = {
   '@context': 'https://schema.org',
-  '@type': 'CollectionPage',
-  name: topic.title,
-  description: topic.answer,
-  url: canonicalUrl,
-  isPartOf: makeArchiveDatasetSchema(Astro.site!),
-  about: matchingDocs.slice(0, 12).map(doc => ({
-    '@type': 'CreativeWork',
-    name: doc.title,
-    url: new URL(`/documents/${doc.slug}/`, Astro.site).href,
-  })),
+  '@graph': graphNodes,
 };
 
 function documentPreviewUrl(doc: any): string | undefined {
@@ -351,16 +440,24 @@ function fileIconClass(type: string): string {
   if (type === 'audio') return 'file-icon-audio';
   return 'file-icon-image';
 }
+
+function cardExcerpt(text: string, maxChars = 185): string {
+  const clean = (text || '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxChars) return clean;
+  const cut = clean.slice(0, maxChars);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > 80 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:!?-]+$/, '')}…`;
+}
 ---
 <BaseLayout title={topic.title} description={topic.description}>
-  <script type="application/ld+json" set:html={JSON.stringify(topicSchema)} slot="head" />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(topicSchema)} slot="head" />
 
-  <section
+  <article
     class="container-narrow py-12"
     data-pagefind-body
     data-pagefind-filter="type:Case File"
   >
-    <nav class="flex items-center gap-2 text-[10px] text-space-300 mb-6 font-mono tracking-wider uppercase">
+    <nav aria-label="Breadcrumb" data-pagefind-ignore class="flex items-center gap-2 text-[10px] text-space-300 mb-6 font-mono tracking-wider uppercase">
       <a href="/" class="hover:text-cyan-bright transition-colors">Home</a>
       <span>/</span>
       <a href="/topics/" class="hover:text-cyan-bright transition-colors">Topics</a>
@@ -368,19 +465,37 @@ function fileIconClass(type: string): string {
       <span class="text-space-100 truncate max-w-[240px]">{topic.shortTitle}</span>
     </nav>
 
-    <div class="section-header">
-      <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider">{topic.title}</h1>
-    </div>
+    <header class="mb-6">
+      <div class="section-header">
+        <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider">{topic.title}</h1>
+      </div>
+      {dossier && (
+        <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-space-300 font-mono">
+          <span>Compiled by <a href="/about/flynn-lin/" class="text-cyan-bright hover:underline">Flynn Lin</a> (<a href="/about/" class="hover:text-cyan-bright transition-colors">UFO Declassified Editorial Desk</a>)</span>
+          <span>·</span>
+          <span>Updated <time datetime={dossier.publishedDate}>{dossier.publishedDisplay}</time></span>
+          <span>·</span>
+          <a href="/contact/" class="hover:text-cyan-bright transition-colors">Report a correction</a>
+        </div>
+      )}
+    </header>
 
     <div class="glass-panel p-6 md:p-8">
       <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-cyan-bright mb-3">Direct Answer</div>
       <p class="text-space-50 text-base leading-relaxed">{topic.answer}</p>
+      {dossier && (
+        <div class="mt-4 pt-4 border-t border-cyan-glow/15 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono text-space-200">
+          {dossier.totalPagesLabel && <span>Archive scope: <strong class="text-white">{dossier.totalPagesLabel}</strong></span>}
+          {dossier.totalAudioLabel && <span>Audio: <strong class="text-white">{dossier.totalAudioLabel}</strong></span>}
+          {dossier.extractedWordsLabel && <span>Full-text OCR/Transcripts: <strong class="text-cyan-bright">{dossier.extractedWordsLabel}</strong></span>}
+        </div>
+      )}
     </div>
 
     {spotlightItems.length > 0 && (
-      <div class="mt-6">
+      <section aria-labelledby="search-paths-heading" class="mt-8">
         <div class="section-header">
-          <h2 class="font-display text-base font-bold text-white uppercase tracking-wider">Common Search Paths</h2>
+          <h2 id="search-paths-heading" class="font-display text-base font-bold text-white uppercase tracking-wider">Anchor Primary Records</h2>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
           {spotlightItems.map(item => (
@@ -391,7 +506,7 @@ function fileIconClass(type: string): string {
             </a>
           ))}
         </div>
-      </div>
+      </section>
     )}
 
     <div class="status-strip mt-6 grid grid-cols-1 sm:grid-cols-4 gap-px overflow-hidden rounded border border-cyan-glow/18 bg-cyan-glow/10">
@@ -412,9 +527,159 @@ function fileIconClass(type: string): string {
         <div class="mt-2 font-display text-lg font-bold text-white">{yearRange}</div>
       </div>
     </div>
-  </section>
 
-  <section class="container-narrow pb-16">
+    {dossier && (
+      <>
+        <section aria-labelledby="dossier-phases-heading" class="mt-10">
+          <div class="section-header">
+            <h2 id="dossier-phases-heading" class="font-display text-lg md:text-xl font-bold text-white uppercase tracking-wider">
+              Chronology of the 58 Declassified Wave Records
+            </h2>
+          </div>
+          <p class="text-sm text-space-200 leading-relaxed mb-5 max-w-4xl">
+            {dossier.phasesIntro}
+          </p>
+          <div
+            tabindex="0"
+            role="region"
+            aria-labelledby="dossier-phases-caption"
+            class="doc-card p-5 overflow-x-auto"
+          >
+            <table class="w-full text-left border-collapse text-xs">
+              <caption id="dossier-phases-caption" class="sr-only">{dossier.phasesCaption}</caption>
+              <thead>
+                <tr class="border-b border-space-700 text-space-200 uppercase font-mono">
+                  <th scope="col" class="py-2.5 pr-4">Wave Phase</th>
+                  <th scope="col" class="py-2.5 pr-4 whitespace-nowrap">Document Dates</th>
+                  <th scope="col" class="py-2.5 pr-4 text-right">Records</th>
+                  <th scope="col" class="py-2.5 pr-4">Anchor Files</th>
+                  <th scope="col" class="py-2.5">Documentary Scope</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-space-800 text-space-200">
+                {dossier.phases.map(row => (
+                  <tr>
+                    <th scope="row" class="py-3 pr-4 font-semibold text-white align-top">{row.phase}</th>
+                    <td class="py-3 pr-4 font-mono whitespace-nowrap align-top">{row.dates}</td>
+                    <td class="py-3 pr-4 font-mono text-right text-cyan-bright font-bold align-top">{row.records}</td>
+                    <td class="py-3 pr-4 font-mono text-amber-bright align-top">{row.anchorIds}</td>
+                    <td class="py-3 leading-relaxed align-top">{row.summary}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section aria-labelledby="dossier-aftermath-heading" class="mt-10">
+          <div class="section-header">
+            <h2 id="dossier-aftermath-heading" class="font-display text-lg md:text-xl font-bold text-white uppercase tracking-wider">
+              {dossier.aftermathHeading}
+            </h2>
+          </div>
+          <p class="text-sm text-space-200 leading-relaxed mb-5 max-w-4xl">
+            {dossier.aftermathIntro} For full narrative context, compare our <a href="/blog/war-gov-ufo-release-09-first-look/" class="text-cyan-bright hover:underline">Release 09 first look</a> and <a href="/blog/cia-robertson-panel-1953-ufo-report/" class="text-cyan-bright hover:underline">1953 CIA Robertson Panel breakdown</a>.
+          </p>
+          <div
+            tabindex="0"
+            role="region"
+            aria-labelledby="dossier-aftermath-caption"
+            class="doc-card p-5 overflow-x-auto"
+          >
+            <table class="w-full text-left border-collapse text-xs">
+              <caption id="dossier-aftermath-caption" class="sr-only">{dossier.aftermathHeading}</caption>
+              <thead>
+                <tr class="border-b border-space-700 text-space-200 uppercase font-mono">
+                  <th scope="col" class="py-2.5 pr-4">Record ID</th>
+                  <th scope="col" class="py-2.5 pr-4 whitespace-nowrap">Date</th>
+                  <th scope="col" class="py-2.5 pr-4">Batch / Agency</th>
+                  <th scope="col" class="py-2.5">Institutional Role</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-space-800 text-space-200">
+                {dossier.aftermath.map(item => (
+                  <tr>
+                    <th scope="row" class="py-3 pr-4 font-mono font-semibold align-top">
+                      <a href={item.href} class="text-cyan-bright hover:underline">{item.recordId}</a>
+                    </th>
+                    <td class="py-3 pr-4 font-mono whitespace-nowrap align-top">{item.date}</td>
+                    <td class="py-3 pr-4 font-mono whitespace-nowrap align-top">{item.release} · {item.agency}</td>
+                    <td class="py-3 leading-relaxed align-top">{item.role}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section aria-labelledby="dossier-boundaries-heading" class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="doc-card p-6">
+            <h2 id="dossier-boundaries-heading" class="font-display text-base font-bold text-white uppercase tracking-wider mb-3">
+              {dossier.evidenceBoundaryHeading}
+            </h2>
+            <p class="text-xs text-space-200 leading-relaxed mb-3">
+              <strong class="text-white">Documented facts:</strong> {dossier.evidenceBoundaryConfirmed}
+            </p>
+            <p class="text-xs text-space-300 leading-relaxed">
+              <strong class="text-white">Evidence limits &amp; caveats:</strong> {dossier.evidenceBoundaryLimits}
+            </p>
+          </div>
+
+          <div class="doc-card p-6 flex flex-col justify-between gap-5">
+            <div>
+              <h2 class="font-display text-base font-bold text-white uppercase tracking-wider mb-3">
+                Primary Sources &amp; Terminology
+              </h2>
+              <ul class="space-y-2 text-xs text-space-200">
+                {dossier.externalSources.map(src => (
+                  <li>
+                    <a href={src.href} target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">
+                      {src.label} ↗
+                    </a>
+                    <span class="text-space-300"> — {src.note}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-amber-bright mb-2">Key Terms in These Files</div>
+              <div class="flex flex-wrap gap-2">
+                {dossier.glossaryLinks.map(g => (
+                  <a href={g.href} class="px-2.5 py-1 rounded border border-cyan-glow/20 bg-space-900/80 text-[11px] font-mono text-space-100 hover:border-cyan-bright hover:text-cyan-bright transition-colors">
+                    {g.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {dossier.faqs.length > 0 && (
+          <section aria-labelledby="dossier-faq-heading" class="mt-10">
+            <div class="section-header">
+              <h2 id="dossier-faq-heading" class="font-display text-lg md:text-xl font-bold text-white uppercase tracking-wider">
+                Frequently Asked Questions
+              </h2>
+            </div>
+            <div class="space-y-3">
+              {dossier.faqs.map(faq => (
+                <details class="doc-card p-5" name="topic-faq">
+                  <summary class="text-sm font-semibold text-white cursor-pointer">
+                    {faq.q}
+                  </summary>
+                  <p class="mt-3 text-xs text-space-200 leading-relaxed">
+                    {faq.a}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
+      </>
+    )}
+  </article>
+
+  <section class="container-narrow pb-16" data-pagefind-ignore>
     <div class="section-header">
       <h2 class="font-display text-lg md:text-xl font-bold text-white uppercase tracking-wider">Records in This Topic</h2>
     </div>
@@ -451,11 +716,11 @@ function fileIconClass(type: string): string {
           )}
           <div class="p-4">
             <h3 class="font-semibold text-white text-sm leading-snug mb-2 group-hover:text-cyan-bright transition-colors line-clamp-2">{doc.title}</h3>
-            <p class="text-xs leading-relaxed text-space-200 line-clamp-3">{doc.summary}</p>
+            <p class="text-xs leading-relaxed text-space-200 line-clamp-3">{cardExcerpt(doc.summary)}</p>
             <div class="mt-3 flex flex-wrap items-center gap-2 text-[10px] text-space-300 font-mono">
               <span>{doc.releaseLabel || 'Release 01'}</span>
               <span>{CATEGORY_INFO[doc.category]?.label}</span>
-              <span>{doc.year}</span>
+              <span>{doc.date}</span>
               <span>{doc.files.length} file{doc.files.length > 1 ? 's' : ''}</span>
             </div>
           </div>

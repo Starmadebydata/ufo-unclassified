@@ -75,7 +75,7 @@ Taken together, the Navy hazard reports and FAA SkyWatch filings underscore why 
 
 ## The 1952 Washington, D.C. Sighting Wave and General Samford's Audio
 
-By count, 58 of Release 09's 81 records document the July–September 1952 Washington, D.C., Maryland, and Virginia "flying saucer" wave — the exact surge that preceded the [1952 CIA memos in Release 08](/blog/war-gov-ufo-release-08-first-look/) and the [January 1953 CIA Robertson Panel](/blog/cia-robertson-panel-1953-ufo-report/).
+By count, 58 of Release 09's 81 records document the July–September 1952 Washington, D.C., Maryland, and Virginia "flying saucer" wave — now unified chronologically in our [1952 Washington, D.C. UFO Wave Living Case File](/topics/washington-dc-1952-ufo-wave/) — the exact surge that preceded the [1952 CIA memos in Release 08](/blog/war-gov-ufo-release-08-first-look/) and the [January 1953 CIA Robertson Panel](/blog/cia-robertson-panel-1953-ufo-report/).
 
 Key anchors in this historical package include:
 
@@ -103,7 +103,8 @@ As in Release 08, researchers downloading the raw War.gov Release 09 spreadsheet
 
 Every Release 09 file is now indexed across the site with source links, provenance labels, and direct citation blocks:
 
-- Browse all 81 records in the [Document Database](/documents/?release=Release%2009) or the [PURSUE Release 09 Topic Hub](/topics/pursue-release-09/).
+- Browse all 81 records in the [Document Database](/documents/?release=Release%2009), the [PURSUE Release 09 Topic Hub](/topics/pursue-release-09/), or the dedicated [1952 Washington, D.C. UFO Wave Case File](/topics/washington-dc-1952-ufo-wave/).
+- Decode recurring acronyms (`AIIR`, `CIRVIS`, `Range Fouler`, `SkyWatch`, `MFR`, and FOIA redaction codes) in the [UAP & FOIA Glossary](/glossary/).
 - Compare Release 09 against Releases 01–08 in the [Release Comparator](/tools/compare/) or check updated 475-record totals in [Archive Statistics](/tools/stats/).
 - Filter the new agency sections for [FAA](/agencies/faa/) and [NARA](/agencies/nara/), inspect source-status notes in the [Evidence Explorer](/tools/evidence/), or plot the new state and Atlantic pins on the [Sighting Map](/tools/map/).
 

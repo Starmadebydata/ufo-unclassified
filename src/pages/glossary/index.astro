@@ -1,0 +1,419 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  FOIA_EXEMPTION_ROWS,
+  GLOSSARY_CATEGORIES,
+  GLOSSARY_ENTRIES,
+  GLOSSARY_FAQS,
+} from '../../data/glossary';
+import { makeArchiveDatasetSchema, SITE_NAME } from '../../config';
+
+const publishedDate = '2026-12-30';
+const publishedDisplay = 'December 30, 2026';
+
+const siteUrl = Astro.site?.href || 'https://ufo-declassified.com/';
+const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href;
+const sortedEntries = [...GLOSSARY_ENTRIES].sort((a, b) => a.term.localeCompare(b.term));
+
+const glossaryJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'DefinedTermSet',
+      '@id': `${canonicalUrl}#termset`,
+      name: 'Declassified UAP, Military & FOIA Archive Glossary',
+      description:
+        'Primary-source definitions of 29 military sensor acronyms, intelligence forms, FOIA exemption codes, and Cold War archival designations appearing across U.S. government PURSUE Releases 01–09.',
+      url: canonicalUrl,
+      datePublished: publishedDate,
+      dateModified: publishedDate,
+      author: {
+        '@type': 'Person',
+        name: 'Flynn Lin',
+        url: `${siteUrl}about/flynn-lin/`,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        url: siteUrl,
+      },
+      isPartOf: makeArchiveDatasetSchema(siteUrl),
+      hasDefinedTerm: sortedEntries.map(entry => ({
+        '@type': 'DefinedTerm',
+        name: entry.term,
+        alternateName: entry.expansion,
+        description: entry.shortDefinition,
+        url: `${canonicalUrl}#${entry.id}`,
+        inDefinedTermSet: `${canonicalUrl}#termset`,
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
+        { '@type': 'ListItem', position: 2, name: 'UAP & FOIA Glossary', item: canonicalUrl },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: GLOSSARY_FAQS.map(item => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
+  ],
+};
+
+const citationText = `Lin, Flynn. "Declassified UAP, Military & FOIA Archive Glossary." UFO Declassified, published ${publishedDisplay}. ${canonicalUrl}.`;
+---
+<BaseLayout
+  title="Declassified UAP, Military & FOIA Glossary (Range Fouler, FD-302, SAPIA, DIRD)"
+  description="Primary-source glossary of 29 military UAP acronyms, FBI/AARO form codes, FOIA redaction exemptions, and Cold War Air Force terms linked directly to declassified PURSUE records."
+>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(glossaryJsonLd)} slot="head" />
+
+  <article
+    class="container-narrow py-12"
+    data-pagefind-body
+    data-pagefind-filter="type:Glossary"
+  >
+    <nav aria-label="Breadcrumb" data-pagefind-ignore class="flex items-center gap-2 text-[10px] text-space-300 mb-6 font-mono tracking-wider uppercase">
+      <a href="/" class="hover:text-cyan-bright transition-colors">Home</a>
+      <span>/</span>
+      <span class="text-space-100">UAP &amp; FOIA Glossary</span>
+    </nav>
+
+    <header class="mb-8">
+      <div class="flex flex-wrap items-center gap-2.5 mb-3">
+        <span class="stamp-declassified">REFERENCE LEXICON</span>
+        <span class="badge badge-cyan">{sortedEntries.length} Verified Terms</span>
+      </div>
+      <h1 class="font-display text-2xl md:text-3xl font-bold text-white uppercase tracking-wider mb-4">
+        Declassified UAP, Military &amp; FOIA Glossary
+      </h1>
+      <p class="text-base text-space-100 max-w-4xl leading-relaxed">
+        The <strong>UFO Declassified Glossary</strong> defines {sortedEntries.length} operational acronyms, intelligence form numbers, FOIA redaction codes, and Cold War investigative designations found across U.S. government <a href="/topics/pursue-release-2026/" class="text-cyan-bright hover:underline">PURSUE Releases 01–09</a>. Every definition distinguishes official statutory or military usage from public speculation and links straight to primary records in the <a href="/documents/" class="text-cyan-bright hover:underline">Document Database</a>.
+      </p>
+      <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-space-300 font-mono">
+        <span>By <a href="/about/flynn-lin/" class="text-cyan-bright hover:underline">Flynn Lin</a> (<a href="/about/" class="hover:text-cyan-bright transition-colors">UFO Declassified Editorial Desk</a>)</span>
+        <span>·</span>
+        <span>Published <time datetime={publishedDate}>{publishedDisplay}</time></span>
+        <span>·</span>
+        <a href="/contact/" class="hover:text-cyan-bright transition-colors">Suggest a term or correction</a>
+      </div>
+    </header>
+
+    {/* Interactive Filter & Jump Navigation */}
+    <section aria-labelledby="glossary-filter-heading" data-pagefind-ignore class="glass-panel p-5 md:p-6 mb-10">
+      <h2 id="glossary-filter-heading" class="sr-only">Filter Glossary Terms</h2>
+      <search>
+        <div class="flex flex-col md:flex-row md:items-end gap-4">
+          <div class="flex-1">
+            <label for="glossary-filter-input" class="block text-[10px] font-mono uppercase tracking-[0.2em] text-cyan-bright mb-2">
+              Filter by acronym, form number, or keyword
+            </label>
+            <input
+              id="glossary-filter-input"
+              type="search"
+              placeholder="e.g. Range Fouler, FD-302, SAPIA, ATFLIR, CIRVIS, (b)(6)..."
+              class="w-full rounded border border-cyan-glow/25 bg-space-950/90 px-3.5 py-2.5 text-sm text-white placeholder:text-space-400 focus:border-cyan-bright focus:outline-none"
+            />
+          </div>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+            <button
+              type="button"
+              data-cat="all"
+              aria-pressed="true"
+              class="glossary-cat-btn px-3 py-2 rounded border border-cyan-bright bg-cyan-glow/15 text-cyan-bright font-mono text-[11px] uppercase tracking-wider cursor-pointer"
+            >
+              All ({sortedEntries.length})
+            </button>
+            {GLOSSARY_CATEGORIES.map(cat => {
+              const count = sortedEntries.filter(e => e.category === cat).length;
+              return (
+                <button
+                  type="button"
+                  data-cat={cat}
+                  aria-pressed="false"
+                  class="glossary-cat-btn px-3 py-2 rounded border border-space-700 bg-space-900/70 text-space-200 hover:border-cyan-glow/40 hover:text-white font-mono text-[11px] uppercase tracking-wider cursor-pointer"
+                >
+                  {cat} ({count})
+                </button>
+              );
+            })}
+          </div>
+        </div>
+        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-space-300">
+          <div id="glossary-live-count" aria-live="polite">
+            Showing all {sortedEntries.length} glossary definitions
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            {sortedEntries.map(entry => (
+              <a
+                href={`#${entry.id}`}
+                class="px-1.5 py-0.5 rounded bg-space-900/90 border border-space-800 text-[10px] text-space-300 hover:border-cyan-glow/40 hover:text-cyan-bright transition-colors"
+              >
+                {entry.term}
+              </a>
+            ))}
+          </div>
+        </div>
+      </search>
+    </section>
+
+    {/* Full Glossary Definition Entries */}
+    <section aria-labelledby="glossary-entries-heading" class="mb-14">
+      <div class="section-header">
+        <h2 id="glossary-entries-heading" class="font-display text-xl font-bold text-white uppercase tracking-wider">
+          Archive Term Definitions (A–Z)
+        </h2>
+      </div>
+      <div id="glossary-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {sortedEntries.map(entry => (
+          <article
+            id={entry.id}
+            data-glossary-card
+            data-category={entry.category}
+            data-search={`${entry.term} ${entry.expansion} ${entry.category} ${entry.shortDefinition} ${entry.archiveContext}`.toLowerCase()}
+            class="doc-card p-5 scroll-mt-24 flex flex-col justify-between gap-4"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-[10px] font-mono uppercase tracking-[0.18em] text-amber-bright">
+                  {entry.category}
+                </span>
+                <a
+                  href={`#${entry.id}`}
+                  aria-label={`Permalink to ${entry.term}`}
+                  class="text-[10px] font-mono text-space-400 hover:text-cyan-bright transition-colors"
+                >
+                  #{entry.id}
+                </a>
+              </div>
+              <h3 class="font-display text-lg font-bold text-white leading-snug">
+                {entry.term}
+              </h3>
+              <p class="text-xs font-mono text-cyan-bright/90 mt-1 mb-3">
+                {entry.expansion}
+              </p>
+              <p class="text-xs text-space-100 leading-relaxed mb-2.5">
+                {entry.shortDefinition}
+              </p>
+              <p class="text-xs text-space-300 leading-relaxed">
+                <strong class="text-space-100">Archive context:</strong> {entry.archiveContext}
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-space-800 space-y-2" data-pagefind-ignore>
+              <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-mono">
+                <span class="text-space-400 uppercase text-[10px]">Primary files:</span>
+                {entry.exampleDocs.map(docLink => (
+                  <a
+                    href={docLink.href}
+                    class="px-2 py-0.5 rounded border border-cyan-glow/20 bg-space-900/90 text-cyan-bright hover:border-cyan-bright transition-colors"
+                  >
+                    {docLink.label}
+                  </a>
+                ))}
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono pt-1">
+                {entry.relatedPage ? (
+                  <a href={entry.relatedPage.href} class="text-amber-bright hover:underline">
+                    {entry.relatedPage.label} →
+                  </a>
+                ) : (
+                  <span />
+                )}
+                <a
+                  href={`/documents/?q=${encodeURIComponent(entry.searchQuery)}`}
+                  class="text-space-300 hover:text-cyan-bright transition-colors"
+                >
+                  Search “{entry.searchQuery}” ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+      <p id="glossary-empty-msg" hidden class="mt-6 text-sm font-mono text-space-300">
+        No glossary entries match that filter. Clear your search box or search the full <a href="/documents/" class="text-cyan-bright hover:underline">475-record Document Database</a> directly.
+      </p>
+    </section>
+
+    {/* FOIA Exemption Codes Reference Matrix */}
+    <section aria-labelledby="foia-table-heading" class="mb-14">
+      <div class="section-header">
+        <h2 id="foia-table-heading" class="font-display text-xl font-bold text-white uppercase tracking-wider">
+          Common FOIA Redaction Codes in Declassified UAP Files
+        </h2>
+      </div>
+      <p class="text-sm text-space-200 max-w-4xl mb-5 leading-relaxed">
+        When federal agencies redact passages under the <a href="https://www.foia.gov/" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline">Freedom of Information Act (5 U.S.C. § 552)</a>, reviewers stamp the statutory exemption code beside the masked box. Understanding these five codes prevents mistaking routine privacy redactions for classified technical claims.
+      </p>
+      <div
+        tabindex="0"
+        role="region"
+        aria-labelledby="foia-table-caption"
+        class="doc-card p-5 overflow-x-auto"
+      >
+        <table class="w-full text-left border-collapse text-xs">
+          <caption id="foia-table-caption" class="sr-only">
+            Five most frequent FOIA statutory exemption codes observed across PURSUE UAP document releases
+          </caption>
+          <thead>
+            <tr class="border-b border-space-700 text-space-200 uppercase font-mono">
+              <th scope="col" class="py-2.5 pr-4 whitespace-nowrap">Code</th>
+              <th scope="col" class="py-2.5 pr-4">Statutory Ground</th>
+              <th scope="col" class="py-2.5 pr-4">Legal Scope</th>
+              <th scope="col" class="py-2.5">Typical Effect in PURSUE Releases</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-space-800 text-space-200">
+            {FOIA_EXEMPTION_ROWS.map(row => (
+              <tr>
+                <th scope="row" class="py-3 pr-4 font-mono font-bold text-amber-bright whitespace-nowrap align-top">
+                  {row.code}
+                </th>
+                <td class="py-3 pr-4 font-semibold text-white align-top">{row.statuteLabel}</td>
+                <td class="py-3 pr-4 leading-relaxed align-top">{row.scope}</td>
+                <td class="py-3 leading-relaxed align-top">{row.archiveEffect}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {/* Primary Sources & Editorial Verification */}
+    <section aria-labelledby="glossary-sources-heading" class="mb-12 doc-card p-6">
+      <h2 id="glossary-sources-heading" class="font-display text-lg font-bold text-white uppercase tracking-wider mb-3">
+        Primary Authorities &amp; Verification Methodology
+      </h2>
+      <p class="text-xs text-space-200 leading-relaxed mb-4">
+        Every definition on this page is verified directly against official U.S. government source publications and declassified documents indexed in this archive rather than secondary forum wikis. Where public usage diverges from statutory or military meaning (such as “unresolved,” “range fouler,” or “SAPIA waiver”), the entry flags that boundary explicitly.
+      </p>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs text-space-200">
+        <li>
+          <a href="https://www.war.gov/UFO/" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">
+            War.gov/UFO PURSUE Portal ↗
+          </a>
+          <span class="text-space-300"> — Official release descriptions, metadata tables, and provenance caveats.</span>
+        </li>
+        <li>
+          <a href="https://www.aaro.mil/" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">
+            All-domain Anomaly Resolution Office (AARO) ↗
+          </a>
+          <span class="text-space-300"> — Statutory UAP definitions, reporting terminology, and historical review reports.</span>
+        </li>
+        <li>
+          <a href="https://www.foia.gov/" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">
+            U.S. Department of Justice FOIA.gov ↗
+          </a>
+          <span class="text-space-300"> — Official statutory guide to 5 U.S.C. § 552(b) exemption codes.</span>
+        </li>
+        <li>
+          <a href="https://www.archives.gov/research/topics/uaps" target="_blank" rel="noopener noreferrer" class="text-cyan-bright hover:underline font-semibold">
+            National Archives (NARA) UAP Collection ↗
+          </a>
+          <span class="text-space-300"> — Federal archival context for Project Blue Book, Project Sign, and USAF Record Group 341.</span>
+        </li>
+      </ul>
+    </section>
+
+    {/* Self-Contained GEO FAQs */}
+    <section aria-labelledby="glossary-faq-heading" class="mb-10">
+      <div class="section-header">
+        <h2 id="glossary-faq-heading" class="font-display text-xl font-bold text-white uppercase tracking-wider">
+          Frequently Asked Questions
+        </h2>
+      </div>
+      <div class="space-y-3">
+        {GLOSSARY_FAQS.map(faq => (
+          <details class="doc-card p-5" name="glossary-faq">
+            <summary class="text-sm font-semibold text-white cursor-pointer">
+              {faq.q}
+            </summary>
+            <p class="mt-3 text-xs text-space-200 leading-relaxed">
+              {faq.a}
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="glossary-cite-heading" class="glass-panel p-5">
+      <h2 id="glossary-cite-heading" class="font-display text-base font-bold text-white uppercase tracking-wider mb-2">
+        How to Cite This Glossary
+      </h2>
+      <p class="text-xs font-mono text-space-200 leading-relaxed">{citationText}</p>
+    </section>
+  </article>
+
+  <script>
+    const input = document.getElementById('glossary-filter-input') as HTMLInputElement | null;
+    const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('.glossary-cat-btn'));
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-glossary-card]'));
+    const liveCount = document.getElementById('glossary-live-count');
+    const emptyMsg = document.getElementById('glossary-empty-msg');
+
+    if (input && cards.length > 0) {
+      let activeCategory = 'all';
+      let isComposing = false;
+
+      const applyFilter = () => {
+        const q = (input.value || '').trim().toLowerCase();
+        let visible = 0;
+
+        for (const card of cards) {
+          const catMatch = activeCategory === 'all' || card.dataset.category === activeCategory;
+          const textMatch = !q || (card.dataset.search || '').includes(q);
+          const show = catMatch && textMatch;
+          card.hidden = !show;
+          if (show) visible++;
+        }
+
+        if (liveCount) {
+          liveCount.textContent =
+            visible === cards.length
+              ? `Showing all ${cards.length} glossary definitions`
+              : `Showing ${visible} of ${cards.length} glossary definitions`;
+        }
+        if (emptyMsg) {
+          emptyMsg.hidden = visible > 0;
+        }
+      };
+
+      input.addEventListener('compositionstart', () => {
+        isComposing = true;
+      });
+      input.addEventListener('compositionend', () => {
+        isComposing = false;
+        applyFilter();
+      });
+      input.addEventListener('input', () => {
+        if (!isComposing) applyFilter();
+      });
+
+      for (const btn of buttons) {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat || 'all';
+          for (const other of buttons) {
+            const selected = other === btn;
+            other.setAttribute('aria-pressed', String(selected));
+            other.classList.toggle('border-cyan-bright', selected);
+            other.classList.toggle('bg-cyan-glow/15', selected);
+            other.classList.toggle('text-cyan-bright', selected);
+            other.classList.toggle('border-space-700', !selected);
+            other.classList.toggle('bg-space-900/70', !selected);
+            other.classList.toggle('text-space-200', !selected);
+          }
+          applyFilter();
+        });
+      }
+    }
+  </script>
+</BaseLayout>

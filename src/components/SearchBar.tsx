@@ -130,7 +130,17 @@ export default function SearchBar({ documents, indexUrl = '/search-index.json', 
             const typeLabel = item.filters?.type?.[0] || 'Record';
             const release = item.meta?.release || item.filters?.release?.[0] || '';
             const year = item.meta?.year || '';
-            const badge = agency || (typeLabel === 'Analysis' ? 'BLOG' : typeLabel === 'Research Tool' ? 'TOOL' : typeLabel === 'Case File' ? 'CASE' : 'DOC');
+            const badge =
+              agency ||
+              (typeLabel === 'Analysis'
+                ? 'BLOG'
+                : typeLabel === 'Research Tool'
+                  ? 'TOOL'
+                  : typeLabel === 'Case File'
+                    ? 'CASE'
+                    : typeLabel === 'Glossary'
+                      ? 'TERM'
+                      : 'DOC');
             const badgeColor = AGENCY_COLORS[badge] || '#9fc4b8';
             const metaParts = [typeLabel, release, year].filter(Boolean);
 

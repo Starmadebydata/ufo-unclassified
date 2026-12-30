@@ -1,3 +1,45 @@
+export interface TopicPhaseRow {
+  phase: string;
+  dates: string;
+  records: number;
+  anchorIds: string;
+  summary: string;
+}
+
+export interface TopicAftermathRow {
+  recordId: string;
+  date: string;
+  release: string;
+  agency: string;
+  href: string;
+  role: string;
+}
+
+export interface TopicFaq {
+  q: string;
+  a: string;
+}
+
+export interface TopicDossier {
+  publishedDate: string;
+  publishedDisplay: string;
+  totalPagesLabel?: string;
+  totalAudioLabel?: string;
+  extractedWordsLabel?: string;
+  phasesCaption: string;
+  phasesIntro: string;
+  phases: TopicPhaseRow[];
+  aftermathHeading: string;
+  aftermathIntro: string;
+  aftermath: TopicAftermathRow[];
+  evidenceBoundaryHeading: string;
+  evidenceBoundaryConfirmed: string;
+  evidenceBoundaryLimits: string;
+  glossaryLinks: Array<{ href: string; label: string }>;
+  externalSources: Array<{ href: string; label: string; note: string }>;
+  faqs: TopicFaq[];
+}
+
 export interface ArchiveTopic {
   slug: string;
   title: string;
@@ -6,6 +48,7 @@ export interface ArchiveTopic {
   answer: string;
   criteriaLabel: string;
   searchHint: string;
+  dossier?: TopicDossier;
 }
 
 export const archiveTopics: ArchiveTopic[] = [
@@ -89,6 +132,158 @@ export const archiveTopics: ArchiveTopic[] = [
     answer: 'PURSUE Release 02 is the second public tranche of UAP files posted on May 22, 2026. It adds military sensor videos, NASA audio excerpts, historical intelligence records, Department of Energy material, and ODNI narrative material to the searchable UFO Declassified archive.',
     criteriaLabel: 'Release 02 records from May 22, 2026',
     searchHint: 'Release 02, May 22 2026, Sandia, NASA audio',
+  },
+  {
+    slug: 'washington-dc-1952-ufo-wave',
+    title: '1952 Washington, D.C. UFO Wave Case File (58 Declassified Files)',
+    shortTitle: '1952 Washington Wave',
+    description: 'Living case file unifying all 58 declassified 1952 Washington, D.C., Maryland, and Virginia UFO wave files in PURSUE Release 09 (1,446 PDF pages + 79.5 minutes of General Samford Pentagon press conference audio) plus downstream CIA OSI and Robertson Panel records.',
+    answer: 'The 1952 Washington, D.C. UFO Wave Case File unifies all 58 declassified U.S. Air Force records from PURSUE Release 09 (December 11, 2026) covering the July–September 1952 radar and visual surge over Washington, D.C., Maryland, and Virginia. Together they span 1,446 scanned PDF pages, 79.5 minutes of Major General John A. Samford’s July 29, 1952 Pentagon press conference audio (PR171–PR173) plus its 29-page official transcript (D267), and 330,084 indexed words of searchable OCR and speech text.',
+    criteriaLabel: 'Living Case File · Updated Dec 2026 (Release 09 · 58 Files)',
+    searchHint: '1952 Washington DC UFO, General Samford press conference, Andrews AFB 1952, Washington National Airport radar, DOW-UAP-D215, DOW-UAP-D267',
+    dossier: {
+      publishedDate: '2026-12-30',
+      publishedDisplay: 'December 30, 2026',
+      totalPagesLabel: '1,446 PDF pages',
+      totalAudioLabel: '79.5 min audio (3 parts)',
+      extractedWordsLabel: '330,084 indexed words',
+      phasesCaption: 'Chronological Breakdown of All 58 Release 09 Washington Wave Files (1952)',
+      phasesIntro: 'PURSUE Release 09 organizes the 1952 capital-area records into 20 Project Blue Book case files and July folders, 16 Flying Object Reports, 14 Air Intelligence Information Reports (AIIRs), 4 General Samford press conference records (1 transcript + 3 audio reels), and 4 special intelligence evaluations or multi-month compendiums. Grouping all 58 records by document date isolates the two peak July weekends from surrounding regional sightings.',
+      phases: [
+        {
+          phase: 'Pre-Wave & Multi-Year Compendiums',
+          dates: 'Jan 1 – Jul 18, 1952',
+          records: 9,
+          anchorIds: 'D277 (407p), D265 (228p), D266 (182p), D260',
+          summary: 'Multi-year USAF “Flying Saucers” administrative compendiums (March 1948–July 1952), Project Blue Book July 1952 folders, and early Maryland/Virginia/D.C. AIIRs.',
+        },
+        {
+          phase: 'First Weekend Radar–Visual Surge',
+          dates: 'Jul 19 – Jul 21, 1952',
+          records: 5,
+          anchorIds: 'D215 (11p), D216 (7p), D218, D235, D236',
+          summary: 'Washington National Airport, Washington ARTC, and Andrews AFB radar returns paired with conflicting visual accounts (00:05–05:30 local) and a Baltimore daylight report.',
+        },
+        {
+          phase: 'Mid-Wave Reports & SAC CIRVIS Flash',
+          dates: 'Jul 22 – Jul 25, 1952',
+          records: 6,
+          anchorIds: 'D238 (CIRVIS), D224, D226, D227, D237, D239',
+          summary: 'Strategic Air Command CIRVIS flash evaluation (D238) alongside Virginia and D.C. AIIRs and field flying-object reports ahead of the second weekend.',
+        },
+        {
+          phase: 'Second Weekend Peak',
+          dates: 'Jul 26 – Jul 28, 1952',
+          records: 12,
+          anchorIds: 'D225 (11p), D250 (19p), D251 (9p)',
+          summary: 'Renewed Washington ARTC and Andrews Approach Control radar tracks (20:00–23:00 local on July 26) plus Newport News/Langley AFB visual-radar case files.',
+        },
+        {
+          phase: 'Pentagon Press Conference & Aftermath',
+          dates: 'Jul 29 – Jul 31, 1952',
+          records: 8,
+          anchorIds: 'D267 (29p), PR171–PR173 (79.5m), D249',
+          summary: 'Maj. Gen. John A. Samford and Maj. Gen. Roger M. Ramey’s July 29 Pentagon briefing (official transcript + 3 full audio reels) addressing temperature inversions and interceptors.',
+        },
+        {
+          phase: 'August–September Follow-On Files',
+          dates: 'Aug 1 – Sep 12, 1952',
+          records: 18,
+          anchorIds: 'D214 (325p), D228, D261, D264, D232',
+          summary: '325-page July–August USAF Flying Discs compendium (D214) and 17 follow-on Blue Book and AIIR investigations across D.C., Virginia, and Maryland.',
+        },
+      ],
+      aftermathHeading: 'Institutional Aftermath Across Other PURSUE Releases (CIA OSI & Robertson Panel)',
+      aftermathIntro: 'The July 1952 Washington radar-visual wave did not end with General Samford’s press conference. Within weeks, senior intelligence officials opened a parallel CIA review—now declassified in PURSUE Releases 03 and 08—examining whether waves of reports could overload U.S. air-defense communications.',
+      aftermath: [
+        {
+          recordId: 'CIA-UAP-D026',
+          date: '1952-08-01',
+          release: 'Release 08',
+          agency: 'CIA',
+          href: '/documents/release-08-file-009-cia-uap-d026-summary-assessment-of-flying-saucers-1952/',
+          role: 'August 1952 CIA summary assessment drafted immediately after the Washington surge.',
+        },
+        {
+          recordId: 'CIA-UAP-D027',
+          date: '1952-08-14',
+          release: 'Release 08',
+          agency: 'CIA',
+          href: '/documents/release-08-file-001-cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952/',
+          role: 'CIA Office of Scientific Intelligence (OSI) briefing evaluating roughly 1,500 Air Force sightings.',
+        },
+        {
+          recordId: 'CIA-UAP-D024 & D025',
+          date: '1952-10-01',
+          release: 'Release 08',
+          agency: 'CIA',
+          href: '/documents/release-08-file-008-cia-uap-d025-proposal-to-consider-psychological-warfare-implications-of-ufo-related-issues-1952/',
+          role: 'Proposals approving UFO research in principle and weighing psychological-warfare risks of reporting waves.',
+        },
+        {
+          recordId: 'CIA-UAP-D028',
+          date: '1952-10-13',
+          release: 'Release 08',
+          agency: 'CIA',
+          href: '/documents/release-08-file-010-cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1952/',
+          role: 'National-security assessment warning that unscreened sighting volume could mask hostile aerial activity.',
+        },
+        {
+          recordId: 'CIA-UAP-002',
+          date: '1953-01-17',
+          release: 'Release 03',
+          agency: 'CIA',
+          href: '/documents/release-03-file-001-cia-uap-002-scientific-advisory-panel-on-unidentified-flying-objects-report-1952-1953/',
+          role: 'January 1953 CIA Robertson Panel report recommending public education and stripping UFO reports of “special status.”',
+        },
+      ],
+      evidenceBoundaryHeading: 'What the Primary 1952 Records Establish — and What They Do Not',
+      evidenceBoundaryConfirmed: 'The declassified files establish beyond dispute that civil air traffic controllers at Washington National Airport and military personnel at Andrews AFB logged unexplained radar targets on July 19–20 and July 26, 1952, prompting jet scrambles, Strategic Air Command CIRVIS alerts, and the largest Pentagon press briefing since World War II. Both the official transcript (DOW-UAP-D267) and all three archival audio reels (PR171–PR173) preserve Air Force officials acknowledging unresolved pilot and radar reports while advocating better scientific instrumentation such as diffraction-grating cameras and Schmidt telescopes.',
+      evidenceBoundaryLimits: 'The files do not validate extraterrestrial craft, nor do they contain raw 1952 radar scope photography or synchronized air-traffic controller audio. Individual AIIR forms (including DOW-UAP-D215) explicitly note conflicting witness accounts—some ground observers thought the lights were stars—and caution that reporter estimates reflect subjective impressions rather than confirmed flight performance. Researchers should also note a raw War.gov Release 09 metadata discrepancy on DOW-UAP-D261, whose file describes Hampton, Virginia while the official CSV enters Washington, D.C.',
+      glossaryLinks: [
+        { href: '/glossary/#aiir', label: 'AIIR (Air Intelligence Information Report)' },
+        { href: '/glossary/#cirvis', label: 'CIRVIS Flash Evaluation' },
+        { href: '/glossary/#project-blue-book', label: 'Project Blue Book' },
+        { href: '/glossary/#temperature-inversion', label: 'Temperature Inversion (Radar Ducting)' },
+        { href: '/glossary/#osi', label: 'CIA Office of Scientific Intelligence (OSI)' },
+        { href: '/glossary/#robertson-panel', label: 'CIA Robertson Panel (1953)' },
+      ],
+      externalSources: [
+        {
+          href: 'https://www.war.gov/UFO/',
+          label: 'Official War.gov/UFO PURSUE Portal',
+          note: 'Primary U.S. government source for all 58 Release 09 files.',
+        },
+        {
+          href: 'https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/',
+          label: 'Department of War Release 09 Announcement (Dec 11, 2026)',
+          note: 'Official government release notice detailing the ninth PURSUE tranche.',
+        },
+        {
+          href: 'https://www.archives.gov/research/topics/uaps',
+          label: 'National Archives (NARA) UAP Records Portal',
+          note: 'Federal archival context for Project Blue Book and Air Force Record Group 341.',
+        },
+      ],
+      faqs: [
+        {
+          q: 'What happened during the 1952 Washington, D.C. UFO wave according to declassified Air Force files?',
+          a: 'During July and August 1952, the Washington, D.C., Maryland, and Virginia airspace logged two weekend surges of unidentified radar returns and ground or aircrew visual reports around Washington National Airport and Andrews Air Force Base. Declassified Air Force files document scrambled interceptors, conflicting witness descriptions, and radar targets evaluated as atmospheric temperature inversions.',
+        },
+        {
+          q: 'How many 1952 Washington, D.C. UFO records were released in PURSUE Release 09?',
+          a: 'PURSUE Release 09 published 58 declassified 1952 Department of War records tied to the Washington, D.C., Maryland, and Virginia sighting wave on December 11, 2026. The package spans 55 scanned PDF files totaling 1,446 pages alongside 3 archival audio recordings totaling 79.5 minutes from Major General John A. Samford’s July 29, 1952 press conference.',
+        },
+        {
+          q: 'What did Major General John A. Samford say at the July 29, 1952 Pentagon press conference?',
+          a: 'At the July 29, 1952 Pentagon press conference recorded in DOW-UAP-D267 and audio files PR171 through PR173, Air Force Director of Intelligence Major General John A. Samford attributed the Washington radar returns primarily to temperature inversions. He stated that the Air Force found no pattern indicating a physical threat while calling for instrumented scientific data.',
+        },
+        {
+          q: 'How did the 1952 Washington, D.C. wave lead to the CIA Robertson Panel?',
+          a: 'The 1952 Washington, D.C. sighting surge overwhelmed Air Force reporting channels and triggered six CIA Office of Scientific Intelligence memoranda between August and October 1952 (CIA-UAP-D024 through D029). Those internal national-security and psychological-warfare reviews culminated in the January 1953 CIA Robertson Panel (CIA-UAP-002), which recommended public education to reduce communication-channel congestion.',
+        },
+      ],
+    },
   },
   {
     slug: 'aawsap-baass-skinwalker-files',

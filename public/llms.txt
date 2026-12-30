@@ -13,6 +13,7 @@ The site is designed for research, citation, and source review. Every record lin
 - Research Tools: https://ufo-declassified.com/tools/
 - What Did I See in the Sky? (Starlink & ADS-B Sky-Check): https://ufo-declassified.com/tools/sky-check/
 - Research Topics: https://ufo-declassified.com/topics/
+- Declassified UAP, Military & FOIA Glossary: https://ufo-declassified.com/glossary/
 - Source Agencies: https://ufo-declassified.com/agencies/
 - Analysis Articles: https://ufo-declassified.com/blog/
 - UFO Films, TV & Reports: https://ufo-declassified.com/culture/
@@ -121,6 +122,7 @@ Policy and institutions:
 
 Permanent, release-updated hubs that group primary records across tranches for high-interest UAP cases:
 
+- 1952 Washington, D.C. UFO Wave Case File (58 Release 09 Files + Gen. Samford Audio): https://ufo-declassified.com/topics/washington-dc-1952-ufo-wave/
 - AAWSAP, BAASS & Harry Reid SAP Case File (2008–2026): https://ufo-declassified.com/topics/aawsap-baass-skinwalker-files/
 - Triangular UAP Case File (2002–2026): https://ufo-declassified.com/topics/triangular-uap-case-file/
 - 1952 Tremonton, Utah UFO Film Case File: https://ufo-declassified.com/topics/tremonton-utah-ufo-film-1952/
