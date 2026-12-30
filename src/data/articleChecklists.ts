@@ -281,7 +281,7 @@ export const articleChecklists: Record<string, ArticleChecklist> = {
     title: 'Release 06 source-mix check',
     description: 'Navigate a batch that combines film, audio, contractor papers, and local reports.',
     items: [
-      'Confirm the October 2, 2026 release and the record’s source agency.',
+      'Confirm the September 18, 2026 release and the record’s source agency.',
       'Distinguish the Tremonton film, Ruppelt audio, AAWSAP paper, and Colorado case formats.',
       'Check whether a contractor paper documents research, an observation, or a verified physical result.',
     ],

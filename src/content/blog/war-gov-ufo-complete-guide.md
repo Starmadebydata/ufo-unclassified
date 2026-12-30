@@ -24,7 +24,7 @@ This updated guide covers all eight PURSUE batches (Releases 01–08), explains 
 | **Release 03** | June 12, 2026 | 72 | CIA 1953 Robertson Panel, Blue Book Special Report 14, Gemini 4 crew debriefings, Western U.S. orbs, 9 AARO videos | [Release 03 Analysis](/blog/war-gov-ufo-release-03-analysis/) |
 | **Release 04** | July 10, 2026 | 40 | 23 DOD UAP videos, Project Sign progress report (1948), 1949 Los Alamos conference, 2015 Pantex report, NASA STS-80 photos | [Release 04 First Look](/blog/war-gov-ufo-release-04-first-look/) |
 | **Release 05** | August 7, 2026 | 41 | 16 DOW videos (Gulf of Oman 2021, Pacific 2019), FBI FD-302 witness interviews with digital renderings, 1963 Bahia Brazil cables | [Release 05 Topic](/topics/pursue-release-05/) |
-| **Release 06** | October 2, 2026 | 75 | 1952 Tremonton Utah 16mm film (PR159), Capt. Ruppelt audio, 40+ AAWSAP DIRD physics papers, 8 Colorado local law enforcement files | [Release 06 First Look](/blog/war-gov-ufo-release-06-first-look/) |
+| **Release 06** | September 18, 2026 | 75 | 1952 Tremonton Utah 16mm film (PR159), Capt. Ruppelt audio, 40+ AAWSAP DIRD physics papers, 8 Colorado local law enforcement files | [Release 06 First Look](/blog/war-gov-ufo-release-06-first-look/) |
 | **Release 07** | October 23, 2026 | 28 | 2026 AARO Triangular UAP Memorandum for Record (`DOW-UAP-D176`), Utah Ranch/BAASS files (`D174`), FBI FD-302 (`FBI-UAP-D043`) | [Release 07 First Look](/blog/war-gov-ufo-release-07-first-look/) |
 | **Release 08** | November 20, 2026 | 43 | 3 CENTCOM IR/EO videos, 2023 AARO North America radar slide (`D165`), Harry Reid 2009 SAP letters (`D183`/`D185`), 1952 CIA memos, Kelly Johnson 1953 | [Release 08 First Look](/blog/war-gov-ufo-release-08-first-look/) |
 

@@ -28,7 +28,7 @@ The eight tranches did not follow a uniform template. Releases 01 through 05 lea
 | **Release 03** | June 12, 2026 | 72 | 18.3% | CIA 1953 Robertson Panel, Blue Book Special Report 14, Gemini 4 debriefings, Western U.S. orbs, 9 AARO videos |
 | **Release 04** | July 10, 2026 | 40 | 10.2% | 23 DOD/DVIDS UAP videos, 1948 Project Sign progress report, 1949 Los Alamos conference, NASA STS-80 images |
 | **Release 05** | August 7, 2026 | 41 | 10.4% | 16 DOW videos (Gulf of Oman 2021, Pacific 2019), FBI FD-302 interviews + digital renderings, 1963 Bahia Brazil cables |
-| **Release 06** | October 2, 2026 | 75 | 19.0% | 1952 Tremonton Utah 16mm film (`PR159`), Capt. Ruppelt audio, 40+ AAWSAP DIRD physics papers, 8 Colorado LLE files |
+| **Release 06** | September 18, 2026 | 75 | 19.0% | 1952 Tremonton Utah 16mm film (`PR159`), Capt. Ruppelt audio, 40+ AAWSAP DIRD physics papers, 8 Colorado LLE files |
 | **Release 07** | October 23, 2026 | 28 | 7.1% | PDF-only batch: 2026 AARO Triangular UAP Memo (`D176`), Utah Ranch / BAASS investigation (`D174`), FBI FD-302 (`D043`) |
 | **Release 08** | November 20, 2026 | 43 | 10.9% | 3 CENTCOM videos, AARO 2023 North America radar slide (`D165`), Senator Harry Reid SAP letters (`D183`/`D185`), 1952 CIA memos |
 | **Total** | **May–Nov 2026** | **394** | **100.0%** | **8 consecutive batches across 12 source groups** |

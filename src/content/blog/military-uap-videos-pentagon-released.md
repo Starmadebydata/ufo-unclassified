@@ -26,7 +26,7 @@ Before 2026, the largest official Pentagon UAP video confirmation consisted of j
 | **Release 03** | June 12, 2026 | 9 AARO case videos including Northeastern red orb & Western U.S. encounters | AARO IR/EO renditions | [Release 03 Analysis](/blog/war-gov-ufo-release-03-analysis/) |
 | **Release 04** | July 10, 2026 | 23 DOD/DVIDS military UAP video releases | Military sensor MP4 | [Release 04 First Look](/blog/war-gov-ufo-release-04-first-look/) |
 | **Release 05** | August 7, 2026 | 16 DOW videos (6-part Gulf of Oman 2021 cluster, 5-part Pacific 2019 series, 4 Middle East clips) + 1 FBI video | Multi-clip EO/IR | [Release 05 Hub](/topics/pursue-release-05/) |
-| **Release 06** | October 2, 2026 | 1952 Tremonton, Utah 16mm film (`PR159`), 15 military clips, 4 Colorado local law enforcement case videos | 16mm film, EO/IR, body/dash | [Tremonton Case File](/topics/tremonton-utah-ufo-film-1952/) |
+| **Release 06** | September 18, 2026 | 1952 Tremonton, Utah 16mm film (`PR159`), 15 military clips, 4 Colorado local law enforcement case videos | 16mm film, EO/IR, body/dash | [Tremonton Case File](/topics/tremonton-utah-ufo-film-1952/) |
 | **Release 07** | October 23, 2026 | 0 videos (PDF-only tranche: Triangular UAP MFR `D176`, Utah Ranch `D174`) | — | [Release 07 First Look](/blog/war-gov-ufo-release-07-first-look/) |
 | **Release 08** | November 20, 2026 | 3 new CENTCOM Middle East videos (`DOW-UAP-PR168`, `PR169`, `PR170`) | CENTCOM IR/EO | [Release 08 First Look](/blog/war-gov-ufo-release-08-first-look/) |
 

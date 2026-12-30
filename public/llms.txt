@@ -1,6 +1,6 @@
 # UFO Declassified
 
-UFO Declassified is an independent public archive of declassified UAP/UFO records released under the PURSUE initiative (Presidential Unsealing and Reporting System for UAP Encounters), beginning on May 8, 2026. It indexes all nine public tranches released to date: Release 01 (May 8, 2026), Release 02 (May 22, 2026), Release 03 (June 12, 2026), Release 04 (July 10, 2026), Release 05 (August 7, 2026), Release 06 (October 2, 2026), Release 07 (October 23, 2026), Release 08 (November 20, 2026), and Release 09 (December 11, 2026).
+UFO Declassified is an independent public archive of declassified UAP/UFO records released under the PURSUE initiative (Presidential Unsealing and Reporting System for UAP Encounters), beginning on May 8, 2026. It indexes all nine public tranches released to date: Release 01 (May 8, 2026), Release 02 (May 22, 2026), Release 03 (June 12, 2026), Release 04 (July 10, 2026), Release 05 (August 7, 2026), Release 06 (September 18, 2026), Release 07 (October 23, 2026), Release 08 (November 20, 2026), and Release 09 (December 11, 2026).
 
 The archive currently holds **475 document records** spanning **1947–2026**, drawn from 14 U.S. government and public source groups including the Department of War (DOW), FBI, NASA, CIA, Federal Aviation Administration (FAA), Local Law Enforcement (LLE), Department of Energy (DOE), Department of State (DOS), the Executive Office of the President (EOP), National Archives and Records Administration (NARA), ODNI, the Intelligence Community Assessment (ICA) process, USG, and other mixed-provenance records.
 
@@ -76,7 +76,7 @@ Release coverage:
 - PURSUE Release 09: A First Look at War.gov's Ninth UFO File Drop (81 Records): https://ufo-declassified.com/blog/war-gov-ufo-release-09-first-look/
 - PURSUE Release 08: A First Look at the November 20, 2026 Drop: https://ufo-declassified.com/blog/war-gov-ufo-release-08-first-look/
 - PURSUE Release 07: A First Look at the October 23, 2026 Drop: https://ufo-declassified.com/blog/war-gov-ufo-release-07-first-look/
-- PURSUE Release 06: A First Look at the October 2, 2026 Drop: https://ufo-declassified.com/blog/war-gov-ufo-release-06-first-look/
+- PURSUE Release 06: A First Look at War.gov's Sixth UFO File Drop: https://ufo-declassified.com/blog/war-gov-ufo-release-06-first-look/
 - War.gov/UFO: Complete Guide to the PURSUE Release Files: https://ufo-declassified.com/blog/war-gov-ufo-complete-guide/
 - PURSUE Release 04: A First Look at War.gov's Fourth UFO File Drop: https://ufo-declassified.com/blog/war-gov-ufo-release-04-first-look/
 - War.gov UFO Release 03: The New Files Are a Map of Evidence Gaps: https://ufo-declassified.com/blog/war-gov-ufo-release-03-analysis/
@@ -130,7 +130,7 @@ Permanent, release-updated hubs that group primary records across tranches for h
 - PURSUE Release 09 (December 11, 2026): https://ufo-declassified.com/topics/pursue-release-09/
 - PURSUE Release 08 (November 20, 2026): https://ufo-declassified.com/topics/pursue-release-08/
 - PURSUE Release 07 (October 23, 2026): https://ufo-declassified.com/topics/pursue-release-07/
-- PURSUE Release 06 (October 2, 2026): https://ufo-declassified.com/topics/pursue-release-06/
+- PURSUE Release 06 (September 18, 2026): https://ufo-declassified.com/topics/pursue-release-06/
 - PURSUE Release 05 (August 7, 2026): https://ufo-declassified.com/topics/pursue-release-05/
 - PURSUE Release 04 (July 10, 2026): https://ufo-declassified.com/topics/pursue-release-04/
 - PURSUE Release 03 (June 12, 2026): https://ufo-declassified.com/topics/pursue-release-03/
